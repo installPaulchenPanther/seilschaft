@@ -53,7 +53,9 @@ struct LernStart: View {
                     let gut = alle.filter { Wiederholung.reife(speicher.kartenStand($0.id)) == 2 }.count
                     let dran = faellig(t, jetzt: jetzt)
                     Button { runde = RundenStart(thema: t) } label: {
-                        HStack {
+                        HStack(spacing: 12) {
+                            ZeilenBild(clipID: alle.first(where: { !$0.clips.isEmpty })?.clips.first,
+                                       symbol: "rectangle.on.rectangle.angled", groesse: 50)
                             VStack(alignment: .leading, spacing: 2) {
                                 Text(t).font(.body.weight(.semibold)).foregroundStyle(Theme.text)
                                 Text("\(alle.count) Karten, \(gut) sitzen")
@@ -109,7 +111,7 @@ private struct Zahl: View {
     let text: String
     var body: some View {
         VStack(alignment: .leading, spacing: 2) {
-            Text("\(wert)").font(.system(.largeTitle, weight: .heavy).monospacedDigit()).foregroundStyle(Theme.text)
+            Text("\(wert)").font(.system(.largeTitle, weight: .bold).monospacedDigit()).foregroundStyle(Theme.text)
             Text(text.uppercased()).font(.caption.weight(.semibold)).tracking(0.8).foregroundStyle(Theme.textMuted)
         }
         .accessibilityElement(children: .combine)
@@ -184,7 +186,7 @@ struct LernRunde: View {
                     .background(b == .gut ? Theme.accent : Theme.surface,
                                 in: RoundedRectangle(cornerRadius: Theme.radiusM, style: .continuous))
                     .overlay(RoundedRectangle(cornerRadius: Theme.radiusM, style: .continuous)
-                        .strokeBorder(b == .gut ? Theme.accent : Theme.borderStark, lineWidth: 1))
+                        .strokeBorder(b == .gut ? Theme.accent : Theme.border, lineWidth: 1))
                 }
                 .buttonStyle(KachelDruck())
                 .accessibilityLabel("\(b.titel), wieder in \(Wiederholung.vorschau(stand, b, jetzt: .now))")
@@ -210,7 +212,7 @@ struct LernRunde: View {
         VStack(spacing: 16) {
             Spacer()
             Image(systemName: "checkmark.seal.fill").font(.system(size: 56)).foregroundStyle(Theme.success)
-            Text("Runde geschafft").font(.title.weight(.heavy)).foregroundStyle(Theme.text)
+            Text("Runde geschafft").font(.title.weight(.bold)).foregroundStyle(Theme.text)
             Text("\(erledigt) Karten wiederholt. Die nächsten kommen, wenn sie dran sind.")
                 .multilineTextAlignment(.center).foregroundStyle(Theme.textMuted)
             Spacer()
@@ -225,35 +227,43 @@ struct KartenAnsicht: View {
 
     var body: some View {
         ScrollView {
-            VStack(alignment: .leading, spacing: 14) {
-                Text(karte.thema.uppercased())
-                    .font(.caption.weight(.semibold)).tracking(1).foregroundStyle(Theme.accent)
-                MarkdownText.text(karte.frage)
-                    .font(.title2.weight(.heavy))
-                    .foregroundStyle(Theme.text)
-                    .fixedSize(horizontal: false, vertical: true)
-                if offen {
-                    Divider().overlay(Theme.border)
-                    MarkdownText.text(karte.antwort)
-                        .font(.title3)
-                        .lineSpacing(4)
+            VStack(alignment: .leading, spacing: 0) {
+                if let clip = karte.clips.first {
+                    Color.clear
+                        .frame(height: 150)
+                        .overlay { Vorschaubild(id: clip, symbol: "mountain.2") }
+                        .clipped()
+                        .accessibilityHidden(true)
+                }
+                VStack(alignment: .leading, spacing: 14) {
+                    Text(karte.thema.uppercased())
+                        .font(.caption.weight(.semibold)).tracking(1).foregroundStyle(Theme.accent)
+                    MarkdownText.text(karte.frage)
+                        .font(.title2.weight(.bold))
                         .foregroundStyle(Theme.text)
                         .fixedSize(horizontal: false, vertical: true)
-                        .transition(.opacity.combined(with: .offset(y: 8)))
-                    if !karte.clips.isEmpty { ClipLeiste(ids: karte.clips) }
-                } else {
-                    Text("Tippen zum Aufdecken")
-                        .font(.subheadline).foregroundStyle(Theme.textMuted)
+                    if offen {
+                        Rectangle().fill(Theme.border).frame(height: 1)
+                        MarkdownText.text(karte.antwort)
+                            .font(.title3)
+                            .lineSpacing(4)
+                            .foregroundStyle(Theme.text)
+                            .fixedSize(horizontal: false, vertical: true)
+                            .transition(.opacity.combined(with: .offset(y: 8)))
+                        if !karte.clips.isEmpty { ClipLeiste(ids: karte.clips, breite: 150, rand: 22) }
+                    } else {
+                        Text("Tippen zum Aufdecken")
+                            .font(.subheadline).foregroundStyle(Theme.textMuted)
+                    }
                 }
+                .padding(22)
+                .frame(maxWidth: .infinity, alignment: .leading)
             }
-            .padding(24)
-            .frame(maxWidth: .infinity, alignment: .leading)
         }
         .frame(maxHeight: .infinity)
-        .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: Theme.radiusL, style: .continuous))
-        .background(Theme.surface.opacity(0.7), in: RoundedRectangle(cornerRadius: Theme.radiusL, style: .continuous))
-        .overlay(RoundedRectangle(cornerRadius: Theme.radiusL, style: .continuous).strokeBorder(Theme.borderStark, lineWidth: 1))
-        .shadow(color: .black.opacity(0.5), radius: 20, y: 10)
+        .background(Theme.surface)
+        .clipShape(RoundedRectangle(cornerRadius: Theme.radiusL, style: .continuous))
+        .shadow(color: Theme.schatten, radius: 16, y: 6)
         .contentShape(Rectangle())
     }
 }

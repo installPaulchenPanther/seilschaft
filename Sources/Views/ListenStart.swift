@@ -31,30 +31,32 @@ struct ListenStart: View {
     }
 
     var body: some View {
-        List {
-            Section {
-                ForEach(listen) { l in
-                    NavigationLink(value: l) {
-                        let fertig = l.punkte.filter { speicher.hat($0) }.count
-                        VStack(alignment: .leading, spacing: 8) {
-                            HStack(alignment: .firstTextBaseline) {
-                                Text(l.titel).font(.headline).foregroundStyle(Theme.text)
-                                Spacer()
-                                Text("\(fertig) von \(l.punkte.count)")
-                                    .font(.subheadline.weight(.semibold).monospacedDigit())
-                                    .foregroundStyle(fertig == l.punkte.count ? Theme.success : Theme.textMuted)
-                            }
+        KopfSeite(bild: "kopf-listen", titel: "Listen", untertitel: "Packlisten und Können") {
+            Ueberschrift("Abhaken vor der Tour")
+            ZeilenGruppe(daten: listen, einzug: 86) { l in
+                NavigationLink(value: l) {
+                    let fertig = l.punkte.filter { speicher.hat($0) }.count
+                    HStack(spacing: 14) {
+                        FortschrittRing(fertig: fertig, gesamt: l.punkte.count, groesse: 58)
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text(l.titel).font(.headline).foregroundStyle(Theme.text)
                             Text(l.untertitel).font(.subheadline).foregroundStyle(Theme.textMuted)
-                            ProgressView(value: Double(fertig), total: Double(max(1, l.punkte.count)))
-                                .tint(fertig == l.punkte.count ? Theme.success : Theme.accent)
+                            Text(fertig == l.punkte.count ? "Alles erledigt" : "Noch \(l.punkte.count - fertig) offen")
+                                .font(.footnote.weight(.semibold))
+                                .foregroundStyle(fertig == l.punkte.count ? Theme.success : Theme.accent)
                         }
-                        .padding(.vertical, 8)
+                        Spacer(minLength: 8)
+                        Image(systemName: "chevron.right")
+                            .font(.footnote.weight(.semibold))
+                            .foregroundStyle(Theme.borderStark)
                     }
-                    .listRowBackground(Theme.surface)
+                    .padding(.horizontal, 14)
+                    .padding(.vertical, 12)
+                    .contentShape(Rectangle())
                 }
+                .buttonStyle(.plain)
             }
         }
-        .seite()
         .navigationTitle("Listen")
         .navigationDestination(for: Liste.self) { l in
             ChecklistenSeite(titel: l.titel, abschnitte: l.abschnitte, punkte: l.punkte)
@@ -73,22 +75,26 @@ struct ChecklistenSeite: View {
     var body: some View {
         let fertig = punkte.filter { speicher.hat($0) }.count
         ScrollView {
-            VStack(alignment: .leading, spacing: 24) {
-                VStack(alignment: .leading, spacing: 8) {
-                    Text("\(fertig) von \(punkte.count) erledigt")
-                        .font(.headline.monospacedDigit()).foregroundStyle(Theme.text)
-                    ProgressView(value: Double(fertig), total: Double(max(1, punkte.count)))
-                        .tint(fertig == punkte.count ? Theme.success : Theme.accent)
+            VStack(alignment: .leading, spacing: 12) {
+                Flaeche {
+                    HStack(spacing: 16) {
+                        FortschrittRing(fertig: fertig, gesamt: punkte.count)
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text("erledigt").font(.headline).foregroundStyle(Theme.text)
+                            Text(fertig == punkte.count ? "Alles dabei" : "Noch \(punkte.count - fertig) offen")
+                                .font(.subheadline).foregroundStyle(Theme.textMuted)
+                        }
+                    }
                 }
                 ForEach(abschnitte) { a in
-                    VStack(alignment: .leading, spacing: 12) {
+                    VStack(alignment: .leading, spacing: 8) {
                         if abschnitte.count > 1 { Ueberschrift(a.titel) }
-                        BloeckeAnsicht(bloecke: a.bloecke)
+                        Flaeche(padding: 14) { BloeckeAnsicht(bloecke: a.bloecke) }
                     }
                 }
             }
-            .padding(.horizontal, 20)
-            .padding(.vertical, 16)
+            .padding(.horizontal, 16)
+            .padding(.vertical, 12)
             .animation(Theme.feder, value: fertig)
         }
         .background(Theme.bg.ignoresSafeArea())

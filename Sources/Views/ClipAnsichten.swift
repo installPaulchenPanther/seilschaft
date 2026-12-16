@@ -8,20 +8,23 @@ struct ClipLeiste: View {
     @Environment(\.inhalt) private var inhalt
     @Environment(\.clipWaehlen) private var clipWaehlen
     let ids: [String]
+    var breite: CGFloat = 200
+    /// Seitenrand der umgebenden Ansicht, damit die Leiste bis an den Bildschirmrand läuft
+    var rand: CGFloat = 16
 
     var body: some View {
         ScrollView(.horizontal, showsIndicators: false) {
-            HStack(spacing: 12) {
+            HStack(alignment: .top, spacing: 10) {
                 ForEach(ids, id: \.self) { id in
                     if let c = inhalt.clip(id) {
-                        Button { clipWaehlen(c) } label: { ClipKachel(clip: c) }
+                        Button { clipWaehlen(c) } label: { ClipKachel(clip: c, breite: breite) }
                             .buttonStyle(KachelDruck())
                     }
                 }
             }
-            .padding(.horizontal, 20)
+            .padding(.horizontal, rand)
         }
-        .padding(.horizontal, -20)
+        .padding(.horizontal, -rand)
     }
 }
 
@@ -69,15 +72,14 @@ struct ClipKachel: View {
 struct Vorschaubild: View {
     @Environment(ClipBibliothek.self) private var bibliothek
     let id: String
+    /// Ersatzsymbol, solange das Clip-Paket nicht importiert ist
+    var symbol = "film"
 
     var body: some View {
         if let url = bibliothek.bild(id), let img = UIImage(contentsOfFile: url.path) {
             Image(uiImage: img).resizable().scaledToFill()
         } else {
-            ZStack {
-                Theme.surfaceDim
-                Image(systemName: "film").font(.title2).foregroundStyle(Theme.accent)
-            }
+            SymbolKachel(symbol: symbol)
         }
     }
 }
