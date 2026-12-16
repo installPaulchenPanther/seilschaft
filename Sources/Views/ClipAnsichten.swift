@@ -271,7 +271,8 @@ struct ClipsStart: View {
         .seite()
         .navigationTitle("Clips")
         .fileImporter(isPresented: $importOffen,
-                      allowedContentTypes: [UTType("public.tar-archive") ?? .data, .mpeg4Movie, .jpeg, .json],
+                      // Alle Dateien wählbar: OneDrive meldet .tar nicht immer als tar-Archiv, dann wäre sie ausgegraut.
+                      allowedContentTypes: [.item],
                       allowsMultipleSelection: true) { r in
             if case .success(let urls) = r { bibliothek.importiere(urls) }
         }

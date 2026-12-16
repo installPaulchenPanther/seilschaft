@@ -120,6 +120,10 @@ final class ClipBibliothek {
                 }
             }
             if let koordFehler { e.fehler = koordFehler.localizedDescription }
+            let endung = url.pathExtension.lowercased()
+            if e.fehler == nil, !["tar", "mp4", "jpg", "json"].contains(endung) {
+                e.fehler = "\(url.lastPathComponent) ist kein Clip-Paket. Bitte \"Seilschaft Clips.tar\" wählen."
+            }
             // Kopie von "Öffnen in Seilschaft" (Documents/Inbox) wieder löschen, sonst liegt das Paket doppelt da
             if url.path.contains("/Documents/Inbox/") { try? FileManager.default.removeItem(at: url) }
         }
