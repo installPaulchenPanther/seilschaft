@@ -1,0 +1,11 @@
+build/
+*.xcodeproj
+*.ipa
+.DS_Store
+# Clips, Videos und Vorschaubilder sind fremdes Material: nie ins Repo
+*.mp4
+*.tar
+*.vtt
+medien/
+replica/screens/
+replica/icon/*.png

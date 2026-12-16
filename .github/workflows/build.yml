@@ -1,0 +1,79 @@
+name: IPA bauen
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "Sources/**"
+      - "Resources/**"
+      - "Tests/**"
+      - "project.yml"
+      - ".github/workflows/build.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Logik-Tests (ohne Xcode-Projekt)
+        run: |
+          xcrun --sdk macosx swiftc Sources/Core/*.swift Tests/KernTest.swift -o /tmp/kern
+          /tmp/kern Resources/inhalt.json
+
+      - name: XcodeGen installieren
+        run: |
+          for i in 1 2 3; do
+            brew install xcodegen && exit 0
+            sleep $((i * 15))
+          done
+          exit 1
+
+      - name: Projekt erzeugen
+        run: xcodegen generate
+
+      - name: App bauen (unsigniert)
+        run: |
+          xcodebuild -project Seilschaft.xcodeproj -target Seilschaft \
+            -configuration Release -sdk iphoneos \
+            SYMROOT="$PWD/build" CURRENT_PROJECT_VERSION=${{ github.run_number }} \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            build > build.log 2>&1 || { grep -E "error:|fatal" build.log | head -n 80; tail -n 30 build.log; exit 1; }
+          grep "warning:" build.log | sort -u | head -n 20 || true
+
+      - name: IPA packen
+        run: |
+          mkdir Payload
+          cp -R build/Release-iphoneos/Seilschaft.app Payload/
+          codesign --force --sign - --timestamp=none --generate-entitlement-der Payload/Seilschaft.app
+          zip -qry -X Seilschaft.ipa Payload
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Seilschaft-ipa
+          path: Seilschaft.ipa
+
+      - name: Keine Clips im Bundle
+        run: |
+          if find Payload -iname "*.mp4" -o -iname "*.tar" | grep -q .; then echo "Clips im Bundle"; exit 1; fi
+          test -f Payload/Seilschaft.app/inhalt.json
+
+      - name: Release veröffentlichen
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: Seilschaft Build ${{ github.run_number }} (Version 0.${{ github.run_number }})
+          body: "Version 0.${{ github.run_number }}, Stand ${{ github.event.head_commit.message }}"
+          files: |
+            Seilschaft.ipa
+          fail_on_unmatched_files: true
+          make_latest: true

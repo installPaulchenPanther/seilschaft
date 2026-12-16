@@ -1,0 +1,4844 @@
+{
+ "version": 1,
+ "videos": {
+  "2En4ZjqdOg0": {
+   "titel": "Schmetterlingsknoten | 12 Knoten für die Berge | Knoten #11",
+   "kanal": "Österreichischer Alpenverein",
+   "dauer": 229
+  },
+  "2ZYPTMF3-Go": {
+   "titel": "Tourenplanung und Orientierung auf Hochtour | SicherAmBerg Hochtouren #02",
+   "kanal": "Österreichischer Alpenverein",
+   "dauer": 245
+  },
+  "2zEnouYS380": {
+   "titel": "Bandschlingen Klemmknoten | 12 Knoten für die Berge | Knoten #6",
+   "kanal": "Österreichischer Alpenverein",
+   "dauer": 206
+  },
+  "3ZL94gkSIbg": {
+   "titel": "Bulin | 12 Knoten für die Berge | Knoten #3",
+   "kanal": "Österreichischer Alpenverein",
+   "dauer": 175
+  },
+  "4IDn2r4MU5I": {
+   "titel": "Bewegungstechnik in Firn und Eis | SicherAmBerg Hochtouren #04",
+   "kanal": "Österreichischer Alpenverein",
+   "dauer": 375
+  },
+  "9ShNugKA6jA": {
+   "titel": "Ankerstich | 12 Knoten für die Berge | Knoten #9",
+   "kanal": "Österreichischer Alpenverein",
+   "dauer": 378
+  },
+  "AsGtTvFyoL4": {
+   "titel": "Fixpunkte im Firn: T-Anker mit Eispickel vs. Schneesitz - Hochtouren Tutorial (13/18) | LAB ICE",
+   "kanal": "ORTOVOX",
+   "dauer": 215
+  },
+  "Bf1je4tz64U": {
+   "titel": "Halbmastwurf (HMS) | 12 Knoten für die Berge | Knoten #7",
+   "kanal": "Österreichischer Alpenverein",
+   "dauer": 279
+  },
+  "CDid98Vh_sM": {
+   "titel": "Alpine & Mountaineering: 25. Ascending Fixed Lines | Climbing Tech Tips",
+   "kanal": "Climbing Tech Tips",
+   "dauer": 88
+  },
+  "EeTD4yigLcY": {
+   "titel": "Standplatz bauen & Sicherungen: Fixpunkte, Friends & Keile | Alpinklettern #04 | SicherAmBerg",
+   "kanal": "Österreichischer Alpenverein",
+   "dauer": 602
+  },
+  "JuEqVxLKUtM": {
+   "titel": "Das Weiche Auge  | 12 Knoten für die Berge | Knoten #4",
+   "kanal": "Österreichischer Alpenverein",
+   "dauer": 197
+  },
+  "LZ6Z9tLVVlY": {
+   "titel": "Weberknoten | 12 Knoten für die Berge | Knoten #12",
+   "kanal": "Österreichischer Alpenverein",
+   "dauer": 129
+  },
+  "Tt9NWS5sgd0": {
+   "titel": "Fixpunkte im Eis: Eissanduhr & Eisschraube setzen - eine Anleitung Tutorial (14/18) | LAB ICE",
+   "kanal": "ORTOVOX",
+   "dauer": 231
+  },
+  "U5H3S9bx5OI": {
+   "titel": "Hochtour: Sicherungstechnik im Fels | SicherAmBerg Hochtouren #08",
+   "kanal": "Österreichischer Alpenverein",
+   "dauer": 358
+  },
+  "XPy-183IoPw": {
+   "titel": "Mastwurf | 12 Knoten für die Berge | Knoten #8",
+   "kanal": "Österreichischer Alpenverein",
+   "dauer": 233
+  },
+  "fDnzlWWHpTE": {
+   "titel": "Achterknoten | 12 Knoten für die Berge | Knoten #2",
+   "kanal": "Österreichischer Alpenverein",
+   "dauer": 331
+  },
+  "fiR3RFjldiU": {
+   "titel": "Hochtouren: Sicherungstechnik in Firn & Eis | SicherAmBerg Hochtouren #07",
+   "kanal": "Österreichischer Alpenverein",
+   "dauer": 714
+  },
+  "jdpMW8D51BY": {
+   "titel": "Rettungstechniken beim Spaltensturz | SicherAmBerg Hochtouren #06",
+   "kanal": "Österreichischer Alpenverein",
+   "dauer": 1358
+  },
+  "k91mLcghznI": {
+   "titel": "Prusikknoten | 12 Knoten für die Berge | Knoten #5",
+   "kanal": "Österreichischer Alpenverein",
+   "dauer": 325
+  },
+  "kXNC59rplPw": {
+   "titel": "Die Gletscherseilschaft | SicherAmBerg Hochtouren #05",
+   "kanal": "Österreichischer Alpenverein",
+   "dauer": 235
+  },
+  "lcz8ZhYnLLo": {
+   "titel": "Selbstrettung via Prusik & Gardaklemme aus Gletscherspalte - Tutorial (17/18) | LAB ICE",
+   "kanal": "ORTOVOX",
+   "dauer": 338
+  },
+  "rRRJIK0hIxI": {
+   "titel": "Risiko Hochtouren? | SicherAmBerg Hochtouren #01",
+   "kanal": "Österreichischer Alpenverein",
+   "dauer": 400
+  },
+  "z2bG2odDRVI": {
+   "titel": "Der Sackstich | 12 Knoten für die Berge | Knoten #1",
+   "kanal": "Österreichischer Alpenverein",
+   "dauer": 273
+  },
+  "z8_A6QpuQIc": {
+   "titel": "Natürliche Fixpunkte beim Klettern nutzen: Sanduhren, Bäume & Felsen - Tutorial (24/43) | LAB ROCK",
+   "kanal": "ORTOVOX",
+   "dauer": 165
+  },
+  "zfmZOUFu-I0": {
+   "titel": "Spierenstich | 12 Knoten für die Berge | Knoten #10",
+   "kanal": "Österreichischer Alpenverein",
+   "dauer": 283
+  }
+ },
+ "notizen": [
+  {
+   "id": "knoten",
+   "titel": "Knoten Hochtouren",
+   "kurz": "Knoten",
+   "intro": [
+    {
+     "typ": "absatz",
+     "text": "Die wichtigen Knoten für Hochtouren und Alpinklettern: wie man sie knüpft und wann man sie braucht. Grundlage ist die Alpenverein-Reihe \"12 Knoten für die Berge\" ([YouTube](https://www.youtube.com/watch?v=z2bG2odDRVI)), ergänzt um Gardaklemme und Schleifknoten. Jeder Link öffnet das Video genau an der Stelle. Übersicht: Bergsport. Anwendung: [Ankerpunkte bauen](seil://notiz/anker), [Fixseilraupe](seil://notiz/fixseil), [Hochtouren Techniken](seil://notiz/technik)."
+    }
+   ],
+   "gruppen": [
+    {
+     "id": "knoten.48865ae09f",
+     "titel": "Welcher Knoten wann",
+     "abschnitte": [
+      {
+       "id": "knoten.48865ae09f.0",
+       "titel": "Welcher Knoten wann",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "tabelle",
+         "kopf": [
+          "Situation",
+          "Knoten"
+         ],
+         "zeilen": [
+          [
+           "Direkt in den Gurt einbinden (Fels, Grat)",
+           "Achterknoten gesteckt"
+          ],
+          [
+           "In die Gletscherseilschaft einbinden",
+           "Achterschlinge mit Dreiwege-Karabiner"
+          ],
+          [
+           "Bremsknoten in 2er- und 3er-Gletscherseilschaft",
+           "Schmetterlingsknoten (sonst Sackstichschlinge)"
+          ],
+          [
+           "Selbstsicherung am Stand",
+           "Mastwurf"
+          ],
+          [
+           "Partner sichern, ablassen",
+           "HMS"
+          ],
+          [
+           "HMS blockieren (Fixseil, Rettung)",
+           "Schleifknoten, gesichert mit Spierenstich"
+          ],
+          [
+           "Schlinge an Pickel, Gurt, Baum, Schlaghaken",
+           "Ankerstich"
+          ],
+          [
+           "Zentralpunkt, Seilende sichern, Abseilseile verbinden",
+           "Sackstich, Sackstichschlinge"
+          ],
+          [
+           "Aufprusiken, Selbstsicherung bei Rettung, Fixseil",
+           "Prusik"
+          ],
+          [
+           "Rücklaufsperre bei loser Rolle",
+           "gefädelter Prusik"
+          ],
+          [
+           "Klemmknoten mit Bandschlinge (Fixseil)",
+           "Bandschlingen-Klemmknoten"
+          ],
+          [
+           "Rücklaufsperre bei Selbstrettung ohne Klemme",
+           "Gardaklemme"
+          ],
+          [
+           "Seilverkürzung abbinden, Prusikschlinge schließen",
+           "Spierenstich, doppelter Spierenstich"
+          ],
+          [
+           "Standplatzschlinge für Bohrhaken",
+           "Weiches Auge (doppelter Bulin)"
+          ],
+          [
+           "Seilpuppe fixieren",
+           "Weberknoten"
+          ],
+          [
+           "Abseilenden sichern",
+           "einfacher Achterknoten"
+          ]
+         ]
+        }
+       ],
+       "clips": []
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "knoten.ca65bd12eb",
+     "titel": "Die Knoten einzeln",
+     "abschnitte": [
+      {
+       "id": "knoten.21667fc0b5",
+       "titel": "1. Sackstich und Sackstichschlinge",
+       "ebene": 3,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Einfachster Knoten, vielseitig. Immer kräftig festziehen. [Knüpfen ab 0:40](seil://clip/z2bG2odDRVI-40)",
+           "ebene": 0
+          },
+          {
+           "text": "Sackstichschlinge: Seil doppeln, alle vier Stränge festziehen, symmetrisch legen. [ab 1:24](seil://clip/z2bG2odDRVI-84)",
+           "ebene": 0
+          },
+          {
+           "text": "Wann: Zentralpunkt am Abseilstand (Ring 8 bis 10 cm) [ab 2:08](seil://clip/z2bG2odDRVI-128), Bremsknoten am Gletscher [ab 2:40](seil://clip/z2bG2odDRVI-160), zwei Abseilseile verbinden (Enden mindestens 30 cm) [ab 3:49](seil://clip/z2bG2odDRVI-229), Reepschnur am Gurt beim Aufprusiken, Schlinge verkürzen.",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "z2bG2odDRVI-40",
+        "z2bG2odDRVI-84",
+        "z2bG2odDRVI-128",
+        "z2bG2odDRVI-160",
+        "z2bG2odDRVI-229"
+       ]
+      },
+      {
+       "id": "knoten.707868e631",
+       "titel": "2. Achterknoten",
+       "ebene": 3,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Einfacher Achter: Seilenden beim Abseilen abbinden, Überstand mindestens 50 cm. [ab 1:10](seil://clip/fDnzlWWHpTE-70)",
+           "ebene": 0
+          },
+          {
+           "text": "**Gesteckter Achter**: Anseilknoten Nummer 1 beim direkten Einbinden, Überstand eine Handbreite. [ab 1:37](seil://clip/fDnzlWWHpTE-97)",
+           "ebene": 0
+          },
+          {
+           "text": "**Achterschlinge**: zum Einbinden in die Gletscherseilschaft, klein knüpfen, mit Dreiwege-Karabiner oder zwei gegengleichen Schraubern in den Gurt. Vorteil: man löst sich schnell für eine Spaltenbergung. [ab 3:36](seil://clip/fDnzlWWHpTE-216) und [Gletscher ab 4:34](seil://clip/fDnzlWWHpTE-274)",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "fDnzlWWHpTE-70",
+        "fDnzlWWHpTE-97",
+        "fDnzlWWHpTE-216",
+        "fDnzlWWHpTE-274"
+       ]
+      },
+      {
+       "id": "knoten.460857b6be",
+       "titel": "3. Bulin",
+       "ebene": 3,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Doppelter Bulin nur beim Sportklettern als Anseilknoten, **nicht auf Hochtour**. Der einfache Bulin kann sich lösen. [ab 2:22](seil://clip/3ZL94gkSIbg-142)",
+           "ebene": 0
+          },
+          {
+           "text": "Auf Hochtour braucht man ihn nur für das weiche Auge (siehe 4).",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "3ZL94gkSIbg-142"
+       ]
+      },
+      {
+       "id": "knoten.591488b73c",
+       "titel": "4. Weiches Auge",
+       "ebene": 3,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Vorbereitete Standplatzschlinge: 120-cm-Bandschlinge mit doppeltem Bulin. Goldstandard am Bohrhakenstand. [Knüpfen ab 0:53](seil://clip/JuEqVxLKUtM-53)",
+           "ebene": 0
+          },
+          {
+           "text": "Wann: Stand an zwei Bohrhaken, weiches Auge immer am **unteren** Haken. [ab 2:18](seil://clip/JuEqVxLKUtM-138)",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "JuEqVxLKUtM-53",
+        "JuEqVxLKUtM-138"
+       ]
+      },
+      {
+       "id": "knoten.bc875efd24",
+       "titel": "5. Prusik",
+       "ebene": 3,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Klemmknoten, der in **beide Richtungen** klemmt. Reepschnur 5 bis 6 mm, zwei, bei Bedarf drei Windungen. [Knüpfen ab 0:37](seil://clip/k91mLcghznI-37)",
+           "ebene": 0
+          },
+          {
+           "text": "Wann: Aufprusiken mit zwei 3-m-Reepschnüren [ab 1:37](seil://clip/k91mLcghznI-97), Absturzsicherung beim Abseilen mit Kurzprusik [ab 2:42](seil://clip/k91mLcghznI-162), Lastübertragung und Selbstsicherung bei der Spaltenrettung [ab 3:10](seil://clip/k91mLcghznI-190), Aufstieg am Fixseil.",
+           "ebene": 0
+          },
+          {
+           "text": "**Gefädelter Prusik**: mit nur einem Reepschnurstrang, alle Windungen in dieselbe Richtung. [ab 3:38](seil://clip/k91mLcghznI-218) Wann: Rücklaufsperre bei der losen Rolle, muss blind sitzen. [ab 4:48](seil://clip/k91mLcghznI-288)",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "k91mLcghznI-37",
+        "k91mLcghznI-97",
+        "k91mLcghznI-162",
+        "k91mLcghznI-190",
+        "k91mLcghznI-218",
+        "k91mLcghznI-288"
+       ]
+      },
+      {
+       "id": "knoten.60f6c059ba",
+       "titel": "6. Bandschlingen-Klemmknoten",
+       "ebene": 3,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Klemmknoten mit Bandschlinge, drei bis vier Windungen, **klemmt nur in eine Richtung** (in Richtung der Windungen). [Knüpfen ab 0:48](seil://clip/2zEnouYS380-48)",
+           "ebene": 0
+          },
+          {
+           "text": "Wann: Aufstieg am Fixseil [ab 2:04](seil://clip/2zEnouYS380-124), Körperflaschenzug für den Nachsteiger [ab 2:36](seil://clip/2zEnouYS380-156).",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "2zEnouYS380-48",
+        "2zEnouYS380-124",
+        "2zEnouYS380-156"
+       ]
+      },
+      {
+       "id": "knoten.7b14c4e46c",
+       "titel": "7. Halbmastwurf (HMS)",
+       "ebene": 3,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Dynamischer Bremsknoten, funktioniert in beide Richtungen. Nur im HMS-Karabiner (birnenförmig, mit Verschluss). [Knüpfen ab 0:52](seil://clip/Bf1je4tz64U-52), einhändig [ab 1:35](seil://clip/Bf1je4tz64U-95)",
+           "ebene": 0
+          },
+          {
+           "text": "Wann: Nachsteiger und Vorsteiger sichern, schnellste Methode in Mehrseillängen [ab 2:52](seil://clip/Bf1je4tz64U-172), Ablassen [ab 4:07](seil://clip/Bf1je4tz64U-247), Fixseil, Gletscher-Pickelsicherung.",
+           "ebene": 0
+          },
+          {
+           "text": "**Bremsseil nie loslassen**, der HMS blockiert nicht von selbst.",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "Bf1je4tz64U-52",
+        "Bf1je4tz64U-95",
+        "Bf1je4tz64U-172",
+        "Bf1je4tz64U-247"
+       ]
+      },
+      {
+       "id": "knoten.9b2e5dcc91",
+       "titel": "8. Mastwurf",
+       "ebene": 3,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Der Knoten für die **Selbstsicherung am Stand**. Länge verstellbar, ohne den Karabiner zu öffnen. [Knüpfen ab 0:41](seil://clip/XPy-183IoPw-41)",
+           "ebene": 0
+          },
+          {
+           "text": "Einhändig rechts [ab 1:28](seil://clip/XPy-183IoPw-88) und links [ab 2:33](seil://clip/XPy-183IoPw-153). Muss blind sitzen.",
+           "ebene": 0
+          },
+          {
+           "text": "Wann: Selbstsicherung am Stand [ab 3:15](seil://clip/XPy-183IoPw-195), Fixseil oben und unten fixieren ([Fixseilraupe](seil://notiz/fixseil)), Stand am Grat, Lastseil im Fixpunkt einhängen.",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "XPy-183IoPw-41",
+        "XPy-183IoPw-88",
+        "XPy-183IoPw-153",
+        "XPy-183IoPw-195"
+       ]
+      },
+      {
+       "id": "knoten.65f9db5d40",
+       "titel": "9. Ankerstich",
+       "ebene": 3,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Schnelle Fixierung einer Schlinge, zieht sich unter Last zusammen. [Knüpfen ab 0:34](seil://clip/9ShNugKA6jA-34)",
+           "ebene": 0
+          },
+          {
+           "text": "Wann: Schlaghaken abbinden [ab 1:53](seil://clip/9ShNugKA6jA-113), Bäume [ab 2:13](seil://clip/9ShNugKA6jA-133), Abseil- und Selbstsicherungsschlinge am Gurt [ab 2:37](seil://clip/9ShNugKA6jA-157), **T-Anker** [ab 3:21](seil://clip/9ShNugKA6jA-201), Südtiroler Stand [ab 5:13](seil://clip/9ShNugKA6jA-313), Seilklemme oder Reepschnur am Gurt bei der Selbstrettung.",
+           "ebene": 0
+          },
+          {
+           "text": "Variante ohne Durchfädeln, direkt in den Karabiner: [ab 4:27](seil://clip/9ShNugKA6jA-267)",
+           "ebene": 0
+          },
+          {
+           "text": "**Nicht** an Sanduhren, dort wandert er an die dünnste Stelle.",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "9ShNugKA6jA-34",
+        "9ShNugKA6jA-113",
+        "9ShNugKA6jA-133",
+        "9ShNugKA6jA-157",
+        "9ShNugKA6jA-201",
+        "9ShNugKA6jA-313",
+        "9ShNugKA6jA-267"
+       ]
+      },
+      {
+       "id": "knoten.ea56086a93",
+       "titel": "10. Spierenstich und doppelter Spierenstich",
+       "ebene": 3,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Verbindungsknoten, zieht sich unter Last zu, Überstand eine Handbreite. [Knüpfen ab 0:44](seil://clip/zfmZOUFu-I0-44)",
+           "ebene": 0
+          },
+          {
+           "text": "Wann: Seilverkürzung abbinden am Grat [ab 1:47](seil://clip/zfmZOUFu-I0-107), Schleifknoten sichern, Prusikschlinge schließen.",
+           "ebene": 0
+          },
+          {
+           "text": "Doppelter Spierenstich für dauerhafte Verbindungen, z.B. fixer Abseilstand. [ab 2:29](seil://clip/zfmZOUFu-I0-149)",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "zfmZOUFu-I0-44",
+        "zfmZOUFu-I0-107",
+        "zfmZOUFu-I0-149"
+       ]
+      },
+      {
+       "id": "knoten.b7ffacc790",
+       "titel": "11. Schmetterlingsknoten",
+       "ebene": 3,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Bremsknoten am Gletscher: bremst stärker als eine Sackstichschlinge und lässt sich nach Belastung leichter lösen. [Knüpfen ab 0:43](seil://clip/2En4ZjqdOg0-43)",
+           "ebene": 0
+          },
+          {
+           "text": "Wann: drei Knoten in 2er- und 3er-Seilschaften, in der Mitte und je 1,5 m daneben. [ab 1:38](seil://clip/2En4ZjqdOg0-98)",
+           "ebene": 0
+          },
+          {
+           "text": "Schnellere Variante über den Handrücken: [ab 2:13](seil://clip/2En4ZjqdOg0-133)",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "2En4ZjqdOg0-43",
+        "2En4ZjqdOg0-98",
+        "2En4ZjqdOg0-133"
+       ]
+      },
+      {
+       "id": "knoten.b1dc29e3ae",
+       "titel": "12. Weberknoten",
+       "ebene": 3,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Einfache Verbindung, löst sich leicht. Nur, wenn er unter Zug bleibt. [Knüpfen ab 0:40](seil://clip/LZ6Z9tLVVlY-40)",
+           "ebene": 0
+          },
+          {
+           "text": "Wann: Seilpuppe am Rücken fixieren. [ab 1:39](seil://clip/LZ6Z9tLVVlY-99)",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "LZ6Z9tLVVlY-40",
+        "LZ6Z9tLVVlY-99"
+       ]
+      },
+      {
+       "id": "knoten.b9098a6643",
+       "titel": "Gardaklemme (nicht in der Reihe)",
+       "ebene": 3,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Rücklaufsperre mit zwei **baugleichen Schnappkarabinern**: Seil durch beide, dann noch einmal nur durch den vorderen, sodass es zwischen beiden herausläuft.",
+           "ebene": 0
+          },
+          {
+           "text": "Wann: Selbstrettung ohne Seilklemme (Münchhausentechnik). [Hochtouren #06 ab 17:34](seil://clip/jdpMW8D51BY-1054) und [ORTOVOX 17 ab 3:52](seil://clip/lcz8ZhYnLLo-232)",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "jdpMW8D51BY-1054",
+        "lcz8ZhYnLLo-232"
+       ]
+      },
+      {
+       "id": "knoten.723c9f2e5f",
+       "titel": "Schleifknoten (nicht in der Reihe)",
+       "ebene": 3,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Blockiert die HMS, lässt sich unter Last wieder lösen. Immer mit Spierenstich über beide Stränge sichern.",
+           "ebene": 0
+          },
+          {
+           "text": "Wann: Fixseil oben abbinden, Lastübergabe bei der Rettung. [Hochtouren #07 ab 5:29](seil://clip/fiR3RFjldiU-329) (nur englische Untertitel)",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "fiR3RFjldiU-329"
+       ]
+      }
+     ],
+     "hatUnter": true
+    },
+    {
+     "id": "knoten.8bd5d9673c",
+     "titel": "Üben",
+     "abschnitte": [
+      {
+       "id": "knoten.8bd5d9673c.0",
+       "titel": "Üben",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Mastwurf, HMS, Prusik und gefädelten Prusik blind und mit Handschuhen.",
+           "ebene": 0
+          },
+          {
+           "text": "Achterschlinge und Schmetterlingsknoten vor jeder Gletschertour wiederholen.",
+           "ebene": 0
+          },
+          {
+           "text": "Vor jeder Belastung: Knotenbild prüfen, Verschluss prüfen, Partnercheck.",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": []
+      }
+     ],
+     "hatUnter": false
+    }
+   ]
+  },
+  {
+   "id": "anker",
+   "titel": "Ankerpunkte bauen",
+   "kurz": "Fixpunkte",
+   "intro": [
+    {
+     "typ": "absatz",
+     "text": "Wie man Fixpunkte und Standplätze in Firn, Eis und Fels baut. Jeder Punkt hat einen Link, der das Video genau an der passenden Stelle öffnet. Quellen: Alpenverein (SicherAmBerg Hochtouren #07 und #08, Alpinklettern #04, \"12 Knoten für die Berge\") und ORTOVOX Safety Academy (LAB ICE 13 und 14, LAB ROCK 24). Übersicht: Bergsport. Knoten dazu: [Knoten Hochtouren](seil://notiz/knoten). Einsatz am Fixseil: [Fixseilraupe](seil://notiz/fixseil)."
+    }
+   ],
+   "gruppen": [
+    {
+     "id": "anker.2386fa9423",
+     "titel": "Grundsätze",
+     "abschnitte": [
+      {
+       "id": "anker.2386fa9423.0",
+       "titel": "Grundsätze",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Im Firn ist es am schwierigsten, einen Fixpunkt zu bauen, im Fels am leichtesten. [ORTOVOX 13 ab 0:11](seil://clip/AsGtTvFyoL4-11)",
+           "ebene": 0
+          },
+          {
+           "text": "**Zwei Fixpunkte** für Redundanz, wenn möglich. Ein einzelner sehr guter Punkt (Eisschraube in bestem Eis, Bohrhaken auf Hochtour) reicht im Ausnahmefall. [ORTOVOX 14 ab 1:35](seil://clip/Tt9NWS5sgd0-95) und [Hochtouren #08 ab 4:00](seil://clip/U5H3S9bx5OI-240)",
+           "ebene": 0
+          },
+          {
+           "text": "Ein Stand an nur einem Fixpunkt muss gut begründet sein. [Alpinklettern #04 ab 7:43](seil://clip/EeTD4yigLcY-463)",
+           "ebene": 0
+          },
+          {
+           "text": "Winkel zwischen den Schlingensträngen **höchstens 90°**, besser spitz. [Alpinklettern #04 ab 6:11](seil://clip/EeTD4yigLcY-371)",
+           "ebene": 0
+          },
+          {
+           "text": "Nur Verschlusskarabiner am Stand. Selbstsicherung mit Mastwurf, Partnersicherung mit HMS.",
+           "ebene": 0
+          },
+          {
+           "text": "Bei Firn und Schnee lieber mehr Zeit lassen und sauber arbeiten. [ORTOVOX 13 ab 3:09](seil://clip/AsGtTvFyoL4-189)",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "AsGtTvFyoL4-11",
+        "Tt9NWS5sgd0-95",
+        "U5H3S9bx5OI-240",
+        "EeTD4yigLcY-463",
+        "EeTD4yigLcY-371",
+        "AsGtTvFyoL4-189"
+       ]
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "anker.d7c8d43028",
+     "titel": "Firn und Schnee",
+     "abschnitte": [
+      {
+       "id": "anker.d7c8d43028.0",
+       "titel": "Firn und Schnee",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "absatz",
+         "text": "**T-Anker** (zuverlässigster Fixpunkt im Firn)"
+        },
+        {
+         "typ": "nummern",
+         "punkte": [
+          {
+           "text": "Schacht quer zur Zugrichtung graben, rund 50 cm tief, mindestens 30 bis 40 cm. [ORTOVOX 13 ab 0:37](seil://clip/AsGtTvFyoL4-37)",
+           "ebene": 0
+          },
+          {
+           "text": "Schmalen Schlitz in Zugrichtung für die Schlinge graben.",
+           "ebene": 0
+          },
+          {
+           "text": "120-cm-Bandschlinge mit **Ankerstich** im Schwerpunkt des Pickels befestigen. [Ankerstich ab 3:21](seil://clip/9ShNugKA6jA-201)",
+           "ebene": 0
+          },
+          {
+           "text": "Pickel mit Haue nach unten in den Schacht legen, mit dem Fuß tief hineintreten.",
+           "ebene": 0
+          },
+          {
+           "text": "Schacht zuschütten und festtreten, Schlinge flach nach vorne herausführen. **Vor dem Pickel nichts weggraben.** [Hochtouren #07 ab 4:10](seil://clip/fiR3RFjldiU-250)",
+           "ebene": 0
+          },
+          {
+           "text": "Verschlusskarabiner in die Schlinge. Zusätzlich kann man sich vor den T-Anker darauf stellen. [ORTOVOX 13 ab 2:03](seil://clip/AsGtTvFyoL4-123)",
+           "ebene": 0
+          },
+          {
+           "text": "Ersatz für den Pickel: Ski oder Rucksack. [ORTOVOX 13 ab 1:49](seil://clip/AsGtTvFyoL4-109)",
+           "ebene": 1
+          }
+         ]
+        },
+        {
+         "typ": "absatz",
+         "text": "**Sitzende Pickelsicherung** (1 bis 2 Personen nachholen): Pickel ganz einrammen, 60-cm-Schlinge am Kopf, davor setzen. [Hochtouren #07 ab 1:06](seil://clip/fiR3RFjldiU-66)"
+        },
+        {
+         "typ": "absatz",
+         "text": "**Stehende Pickelsicherung** (Erster schon im flachen Gelände): Pickel senkrecht, Seil über Karabiner am Kopf umlenken, auf den Pickel stellen. [Hochtouren #07 ab 2:46](seil://clip/fiR3RFjldiU-166)"
+        },
+        {
+         "typ": "absatz",
+         "text": "**Schneesitz** (kurze steile Hänge, Körpersicherung): in eine Verflachung setzen, Fersen einrammen, Karabiner am Hüftgurt, eng nachsichern. [ORTOVOX 13 ab 2:29](seil://clip/AsGtTvFyoL4-149)"
+        }
+       ],
+       "clips": [
+        "AsGtTvFyoL4-37",
+        "9ShNugKA6jA-201",
+        "fiR3RFjldiU-250",
+        "AsGtTvFyoL4-123",
+        "AsGtTvFyoL4-109",
+        "fiR3RFjldiU-66",
+        "fiR3RFjldiU-166",
+        "AsGtTvFyoL4-149"
+       ]
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "anker.ad04a516ba",
+     "titel": "Eis",
+     "abschnitte": [
+      {
+       "id": "anker.ad04a516ba.0",
+       "titel": "Eis",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "absatz",
+         "text": "**Eisschraube**"
+        },
+        {
+         "typ": "nummern",
+         "punkte": [
+          {
+           "text": "Morsches Eis wegkratzen bis ins kompakte Eis. [ORTOVOX 14 ab 0:20](seil://clip/Tt9NWS5sgd0-20)",
+           "ebene": 0
+          },
+          {
+           "text": "Rechtwinklig zur Oberfläche ansetzen, fünf bis sechs Drehungen aus dem Handgelenk, bis sie \"beißt\".",
+           "ebene": 0
+          },
+          {
+           "text": "Zügig eindrehen, bis die Lasche aufliegt. Ein kompakter Bohrkern muss herauskommen. Kommt nichts, war es eine Luftblase.",
+           "ebene": 0
+          },
+          {
+           "text": "Länge auf Hochtour 17 bis 19 cm. [Hochtouren #07 ab 8:49](seil://clip/fiR3RFjldiU-529)",
+           "ebene": 0
+          }
+         ]
+        },
+        {
+         "typ": "absatz",
+         "text": "**Stand im Eis**: zwei Schrauben, wie Bohrhaken im Fels verbinden (Reihenschaltung, siehe unten). [ORTOVOX 14 ab 1:35](seil://clip/Tt9NWS5sgd0-95)"
+        },
+        {
+         "typ": "absatz",
+         "text": "**Eissanduhr (Abalakov)** zum Abseilen, ausschmelzsicher und materialsparend"
+        },
+        {
+         "typ": "nummern",
+         "punkte": [
+          {
+           "text": "Lange Eisschraube im 60°-Winkel eindrehen. [ORTOVOX 14 ab 1:55](seil://clip/Tt9NWS5sgd0-115)",
+           "ebene": 0
+          },
+          {
+           "text": "Im Abstand einer Schraubenlänge das zweite Loch, ebenfalls 60°, sodass sich beide Kanäle hinten treffen.",
+           "ebene": 0
+          },
+          {
+           "text": "Reepschnur 5, besser 6 mm, einschieben, mit dem Fädelhaken herausfischen, mit Sackstich verbinden. [ORTOVOX 14 ab 2:43](seil://clip/Tt9NWS5sgd0-163)",
+           "ebene": 0
+          },
+          {
+           "text": "Alpenverein-Version mit Schraube ab 19 cm: [Hochtouren #07 ab 10:21](seil://clip/fiR3RFjldiU-621)",
+           "ebene": 1
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "Tt9NWS5sgd0-20",
+        "fiR3RFjldiU-529",
+        "Tt9NWS5sgd0-95",
+        "Tt9NWS5sgd0-115",
+        "Tt9NWS5sgd0-163",
+        "fiR3RFjldiU-621"
+       ]
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "anker.ad346b7b53",
+     "titel": "Fels",
+     "abschnitte": [
+      {
+       "id": "anker.ad346b7b53.0",
+       "titel": "Fels",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "absatz",
+         "text": "**Bohrhaken**: zuverlässigste Fixpunkte. Klebehaken mit einem Karabiner auf Drehen testen. [Alpinklettern #04 ab 0:27](seil://clip/EeTD4yigLcY-27) Auf Hochtour reicht ein einzelner Bohrhaken als Stand. [Hochtouren #08 ab 4:00](seil://clip/U5H3S9bx5OI-240)"
+        },
+        {
+         "typ": "absatz",
+         "text": "**Normalhaken (Schlaghaken)**: Haltekraft kaum einschätzbar. [Alpinklettern #04 ab 1:18](seil://clip/EeTD4yigLcY-78) Abbinden mit Ankerstich gegen Hebelwirkung. [Ankerstich ab 1:53](seil://clip/9ShNugKA6jA-113)"
+        },
+        {
+         "typ": "absatz",
+         "text": "**Klemmkeile und Friends**: Keile in sich verengenden Rissen setzen und mit Ruck testen. Friends auch in parallelen Rissen. [Alpinklettern #04 ab 1:49](seil://clip/EeTD4yigLcY-109)"
+        },
+        {
+         "typ": "absatz",
+         "text": "**Reihenverankerung mit weichem Auge** (Standard, sobald ein Bohrhaken da ist)"
+        },
+        {
+         "typ": "nummern",
+         "punkte": [
+          {
+           "text": "Weiches Auge vor der Tour aus einer 120-cm-Bandschlinge mit doppeltem Bulin vorbereiten. [Weiches Auge ab 0:53](seil://clip/JuEqVxLKUtM-53)",
+           "ebene": 0
+          },
+          {
+           "text": "Am Stand: weiches Auge mit Verschlusskarabiner in den **unteren** Bohrhaken. [Alpinklettern #04 ab 4:01](seil://clip/EeTD4yigLcY-241)",
+           "ebene": 0
+          },
+          {
+           "text": "Selbstsicherung mit Mastwurf ins weiche Auge, dann \"Stand\" rufen.",
+           "ebene": 0
+          },
+          {
+           "text": "Zweiten Karabiner in den oberen Haken, Schlinge mit Sackstich fast gespannt verkürzen. [Weiches Auge ab 2:18](seil://clip/JuEqVxLKUtM-138)",
+           "ebene": 0
+          },
+          {
+           "text": "Prinzip: Der untere Punkt trägt alles, der obere ist nur Hintersicherung. [Alpinklettern #04 ab 3:22](seil://clip/EeTD4yigLcY-202)",
+           "ebene": 1
+          }
+         ]
+        },
+        {
+         "typ": "absatz",
+         "text": "**Fixierte Ausgleichsverankerung** (an Normalhaken, Keilen, Friends, ohne Bohrhaken): zwei Punkte mit 120-cm-Schlinge, mehr Punkte mit 5-m-Reepschnur. Schnur lotrecht nach unten ziehen, Zentralpunkt mit Sackstichschlinge. [Alpinklettern #04 ab 5:00](seil://clip/EeTD4yigLcY-300)"
+        },
+        {
+         "typ": "absatz",
+         "text": "**Südtiroler Stand** (schnell, wenig Material, gut an Schlaghaken): Schlinge mit Ankerstich am ersten Haken, durch den zweiten führen, Ankerstich im Zentralkarabiner. [Alpinklettern #04 ab 6:28](seil://clip/EeTD4yigLcY-388) und [Ankerstich ab 5:13](seil://clip/9ShNugKA6jA-313)"
+        },
+        {
+         "typ": "absatz",
+         "text": "**Felskopf und Felsblock**: rissfrei, deutlich ausgeprägt, genug Masse. Schlinge tief legen, eventuell mit Sackstich fixieren. [Alpinklettern #04 ab 7:50](seil://clip/EeTD4yigLcY-470) und [ORTOVOX 24 ab 0:46](seil://clip/z8_A6QpuQIc-46) Seil nur um den Felskopf legen (ohne Stand) nur, wenn kein freier Sturz möglich ist. [Hochtouren #08 ab 2:40](seil://clip/U5H3S9bx5OI-160)"
+        },
+        {
+         "typ": "absatz",
+         "text": "**Sanduhr**: rissfrei, an der dünnsten Stelle mindestens 10 cm. **Nicht mit Ankerstich**, sondern ringförmig um die Basis legen. [Alpinklettern #04 ab 8:19](seil://clip/EeTD4yigLcY-499) und [ORTOVOX 24 ab 1:23](seil://clip/z8_A6QpuQIc-83)"
+        },
+        {
+         "typ": "absatz",
+         "text": "**Baum**: lebend, ab rund 15 cm Durchmesser, möglichst tief mit Ankerstich abbinden. [Alpinklettern #04 ab 8:54](seil://clip/EeTD4yigLcY-534) Große Bäume oder Blöcke auch mit dem Kletterseil umrunden und mit Sackstichschlinge abbinden. [Alpinklettern #04 ab 9:19](seil://clip/EeTD4yigLcY-559)"
+        },
+        {
+         "typ": "absatz",
+         "text": "**Standplatz am Grat** mit 120-cm-Schlinge, Selbstsicherung mit Mastwurf, Nachsteiger mit HMS. [Hochtouren #08 ab 3:21](seil://clip/U5H3S9bx5OI-201)"
+        }
+       ],
+       "clips": [
+        "EeTD4yigLcY-27",
+        "U5H3S9bx5OI-240",
+        "EeTD4yigLcY-78",
+        "9ShNugKA6jA-113",
+        "EeTD4yigLcY-109",
+        "JuEqVxLKUtM-53",
+        "EeTD4yigLcY-241",
+        "JuEqVxLKUtM-138",
+        "EeTD4yigLcY-202",
+        "EeTD4yigLcY-300",
+        "EeTD4yigLcY-388",
+        "9ShNugKA6jA-313",
+        "EeTD4yigLcY-470",
+        "z8_A6QpuQIc-46",
+        "U5H3S9bx5OI-160",
+        "EeTD4yigLcY-499",
+        "z8_A6QpuQIc-83",
+        "EeTD4yigLcY-534",
+        "EeTD4yigLcY-559",
+        "U5H3S9bx5OI-201"
+       ]
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "anker.6669d719b9",
+     "titel": "Welcher Fixpunkt wann",
+     "abschnitte": [
+      {
+       "id": "anker.6669d719b9.0",
+       "titel": "Welcher Fixpunkt wann",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "tabelle",
+         "kopf": [
+          "Untergrund",
+          "Erste Wahl",
+          "Alternative"
+         ],
+         "zeilen": [
+          [
+           "Firn, Schnee",
+           "T-Anker",
+           "Sitzende oder stehende Pickelsicherung, Schneesitz"
+          ],
+          [
+           "Eis",
+           "Zwei Eisschrauben",
+           "Eine sehr gute Schraube, Eissanduhr zum Abseilen"
+          ],
+          [
+           "Fels mit Bohrhaken",
+           "Reihenverankerung mit weichem Auge",
+           "Einzelner Bohrhaken auf Hochtour"
+          ],
+          [
+           "Fels ohne Bohrhaken",
+           "Ausgleichsverankerung, Südtiroler Stand",
+           "Felskopf, Sanduhr, Baum"
+          ]
+         ]
+        }
+       ],
+       "clips": []
+      }
+     ],
+     "hatUnter": false
+    }
+   ]
+  },
+  {
+   "id": "fixseil",
+   "titel": "Fixseilraupe",
+   "kurz": "Fixseilraupe",
+   "intro": [
+    {
+     "typ": "absatz",
+     "text": "**Kurz gesagt: Seil irgendwo fix festmachen, dann prusiken alle daran rauf.** So wird die Technik meistens beschrieben, auch wenn der Name \"Fixseilraupe\" selten fällt. In Videos und Merkblättern heißt sie oft einfach \"Fixseil\" oder \"Aufstieg am Fixseil\"."
+    },
+    {
+     "typ": "absatz",
+     "text": "Mit der Fixseilraupe bringt man eine Gruppe schnell und gesichert über eine Steilstufe, im Aufstieg und im Abstieg. Ein Seil wird oben (und bei Bedarf unten) fixiert, alle hängen sich mit Prusik oder Seilklemme ein und steigen einzeln daran entlang. Die Gruppe zieht wie eine Raupe Stufe für Stufe weiter. Übersicht: Bergsport. Knoten dazu: [Knoten Hochtouren](seil://notiz/knoten). Fixpunkte dazu: [Ankerpunkte bauen](seil://notiz/anker)."
+    },
+    {
+     "typ": "absatz",
+     "text": "Quellen: Alpenverein Hochtouren #07 (Fixseil ab 5:08), Alpenverein \"12 Knoten für die Berge\", Auszug aus einem Bergführerskript ([silo.tips](https://silo.tips/download/technik-gleichzeitiges-steigen-mit-straffem-kurzem-abstand-2-3m-ohne-handschling)). Ein Video, das genau \"Fixseilraupe\" heißt, gibt es auf YouTube nicht (Suche am 16.12.2026 auch mit \"Fixseil aufprusiken\" und \"Seilletzter nachsichern\"). Das passende Video ist das Alpenverein-Video #07 ab 5:08 (Fixseil). Die Variante mit zwei Mastwürfen ist die Kursvariante."
+    },
+    {
+     "typ": "absatz",
+     "text": "Schriftliche Quelle mit dem Namen: DAV Panorama 3/2018, \"Sinnvoll sichern auf Hochtour\" ([PDF](https://www.alpenverein.de/files/Panorama-3-2018-Sicherheitsforschung-Sichern-auf-Hochtour_30323.pdf)). Dort zählt die Fixseilraupe zum \"Sichern über Fixpunkte (Stand zu Stand oder Fixseilraupe)\", sinnvoll im schweren Fels oder Eis. Bei mehr als drei Personen ist sie laut Artikel eine sinnvolle Alternative zur Seilweiche. Ablauf dort: Der Seilschaftsführer steigt bis zum Stand vor, die Nachsteiger sichern sich mit Prusik oder Seilklemmen am fixierten Seil. Die Methode bietet große Sicherheit, braucht aber viel Zeit und Erfahrung."
+    }
+   ],
+   "gruppen": [
+    {
+     "id": "fixseil.9d17049b93",
+     "titel": "Wann",
+     "abschnitte": [
+      {
+       "id": "fixseil.9d17049b93.0",
+       "titel": "Wann",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Gruppe mit **mehr als drei Personen** im schweren Fels oder Eis (DAV Panorama 3/2018). Bei zwei oder drei Personen reicht Stand zu Stand mit Nachsichern.",
+           "ebene": 0
+          },
+          {
+           "text": "Kurze, steile oder heikle Stelle (Steilstufe, Firnflanke, Bergschrund), über die mehrere Personen müssen. [Video #07 ab 5:08](seil://clip/fiR3RFjldiU-308)",
+           "ebene": 0
+          },
+          {
+           "text": "Lohnt sich vor allem bei größeren Seilschaften, weil der Aufbau Zeit kostet. [Video #07 ab 8:15](seil://clip/fiR3RFjldiU-495)",
+           "ebene": 0
+          },
+          {
+           "text": "Seil am besten in der Falllinie. Läuft es schräg, braucht es auch unten einen Fixpunkt. Bei Querungen kommen Zwischensicherungen dazu, und alle müssen wissen, wie man umhängt (Bergführerskript).",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "fiR3RFjldiU-308",
+        "fiR3RFjldiU-495"
+       ]
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "fixseil.b9bd401f93",
+     "titel": "Material",
+     "abschnitte": [
+      {
+       "id": "fixseil.b9bd401f93.0",
+       "titel": "Material",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Fixpunkt oben: T-Anker, Eisschraube, Eissanduhr, Felskopf oder Bohrhaken (siehe [Ankerpunkte bauen](seil://notiz/anker))",
+           "ebene": 0
+          },
+          {
+           "text": "Je Person: 3-m-Reepschnur für den Prusik oder eine Seilklemme an einer 60-cm-Schlinge, Verschlusskarabiner",
+           "ebene": 0
+          },
+          {
+           "text": "Am Fixpunkt: HMS-Karabiner oder Verschlusskarabiner",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": []
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "fixseil.0772443d99",
+     "titel": "Ablauf im Aufstieg",
+     "abschnitte": [
+      {
+       "id": "fixseil.0772443d99.0",
+       "titel": "Ablauf im Aufstieg",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "nummern",
+         "punkte": [
+          {
+           "text": "**Der Erfahrenste steigt vor**, ohne Sicherung von oben, und baut oben einen soliden Fixpunkt. [Video #07 ab 3:54](seil://clip/fiR3RFjldiU-234)",
+           "ebene": 0
+          },
+          {
+           "text": "**Seil oben fixieren.** Zwei Varianten, siehe unten.",
+           "ebene": 0
+          },
+          {
+           "text": "**Seil gespannt halten.** Der Letzte bleibt unten auf Zug, damit das Fixseil nicht durchhängt. [Video #07 ab 6:05](seil://clip/fiR3RFjldiU-365)",
+           "ebene": 0
+          },
+          {
+           "text": "**Die anderen steigen mit Prusik auf.** 3-m-Reepschnur, Prusik auf das Fixseil, mit Verschlusskarabiner oder Ankerstich in den Anseilring, lose Enden mit Sackstichschlinge sichern. [Video #07 ab 6:10](seil://clip/fiR3RFjldiU-370) Statt Reepschnur geht auch eine Bandschlinge mit Bandschlingen-Klemmknoten. [Knoten #6 ab 2:04](seil://clip/2zEnouYS380-124)",
+           "ebene": 0
+          },
+          {
+           "text": "Alternativ eine **Seilklemme** an einer 60-cm-Schlinge mit Ankerstich am Gurt. **Abstand zwischen den Personen mindestens 5 m.** [Video #07 ab 6:37](seil://clip/fiR3RFjldiU-397) Gleicher Aufbau mit Steigklemme an einer Schlinge, auf Englisch: [Climbing Tech Tips ab 0:18](seil://clip/CDid98Vh_sM-18). Dort auch der Tipp, das Seil unter der Klemme nachzuziehen, damit kein Schlappseil entsteht. [ab 1:06](seil://clip/CDid98Vh_sM-66)",
+           "ebene": 0
+          },
+          {
+           "text": "**Der Seilletzte wird nachgesichert.** Wie, hängt von der Variante unten ab. Beim Alpenverein: Abbindung lösen, Letzten mit HMS nachholen. [Video #07 ab 6:58](seil://clip/fiR3RFjldiU-418)",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "fiR3RFjldiU-234",
+        "fiR3RFjldiU-365",
+        "fiR3RFjldiU-370",
+        "2zEnouYS380-124",
+        "fiR3RFjldiU-397",
+        "CDid98Vh_sM-18",
+        "CDid98Vh_sM-66",
+        "fiR3RFjldiU-418"
+       ]
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "fixseil.cca2ee197a",
+     "titel": "Variante A: HMS mit Schleifknoten (Alpenverein #07)",
+     "abschnitte": [
+      {
+       "id": "fixseil.cca2ee197a.0",
+       "titel": "Variante A: HMS mit Schleifknoten (Alpenverein #07)",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Seil am Fixpunkt mit **HMS** einhängen und mit **Schleifknoten** abbinden, das Ende mit **Spierenstich** sichern. [Video #07 ab 5:29](seil://clip/fiR3RFjldiU-329)",
+           "ebene": 0
+          },
+          {
+           "text": "Wenn alle oben sind: Spierenstich öffnen, Schleifknoten lösen. Der Letzte wird mit der HMS nachgesichert. [Video #07 ab 6:58](seil://clip/fiR3RFjldiU-418)",
+           "ebene": 0
+          },
+          {
+           "text": "Bequemer: Seilrollenklemme statt HMS, dann lässt sich der Letzte leicht nachholen. [Video #07 ab 7:24](seil://clip/fiR3RFjldiU-444)",
+           "ebene": 0
+          },
+          {
+           "text": "Vorteil: Der Letzte ist von oben gesichert und kann sofort nachgeholt werden.",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "fiR3RFjldiU-329",
+        "fiR3RFjldiU-418",
+        "fiR3RFjldiU-444"
+       ]
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "fixseil.37a478c1c2",
+     "titel": "Variante B: Mastwurf oben und Mastwurf unten",
+     "abschnitte": [
+      {
+       "id": "fixseil.37a478c1c2.0",
+       "titel": "Variante B: Mastwurf oben und Mastwurf unten",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "absatz",
+         "text": "Kursvariante. Das Seil ist an beiden Enden statisch fixiert und liegt wie ein Geländer gespannt über der Steilstufe."
+        },
+        {
+         "typ": "nummern",
+         "punkte": [
+          {
+           "text": "**Oben**: Seil mit **Mastwurf** in den Verschlusskarabiner am Fixpunkt. Der Mastwurf lässt sich ohne Öffnen des Karabiners nachziehen, so kann man das Seil spannen. [Mastwurf ab 0:41](seil://clip/XPy-183IoPw-41)",
+           "ebene": 0
+          },
+          {
+           "text": "**Unten**: Seil mit **Mastwurf** in einen unteren Fixpunkt (oder der Letzte bleibt eingebunden und steht stabil). Seil über diesen Mastwurf straff ziehen. Nötig vor allem, wenn das Seil schräg läuft.",
+           "ebene": 0
+          },
+          {
+           "text": "Alle in der Mitte steigen mit Prusik oder Seilklemme auf, mindestens 5 m Abstand.",
+           "ebene": 0
+          },
+          {
+           "text": "**Der Letzte** löst den unteren Mastwurf, hängt sich selbst mit Prusik ins Fixseil und steigt auf. Das Seil ist oben weiter fixiert, sein Prusik hält einen Sturz.",
+           "ebene": 0
+          },
+          {
+           "text": "**Raupe weiter**: Für die nächste Stufe steigt der Erste wieder vor und baut den nächsten Fixpunkt. Der bisherige obere Fixpunkt wird zum unteren. Dort fixiert der Letzte das Seil wieder mit Mastwurf. So arbeitet sich die Gruppe Stufe für Stufe hoch.",
+           "ebene": 0
+          }
+         ]
+        },
+        {
+         "typ": "absatz",
+         "text": "Warum Mastwurf: schnell, einhändig möglich, Länge verstellbar, ohne den Karabiner zu öffnen. [Mastwurf einhändig ab 1:28](seil://clip/XPy-183IoPw-88) Nachteil gegenüber Variante A: Der Letzte kann nicht von oben nachgesichert werden. Er sichert sich selbst mit dem Prusik."
+        }
+       ],
+       "clips": [
+        "XPy-183IoPw-41",
+        "XPy-183IoPw-88"
+       ]
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "fixseil.27a5521fb0",
+     "titel": "Ablauf im Abstieg",
+     "abschnitte": [
+      {
+       "id": "fixseil.27a5521fb0.0",
+       "titel": "Ablauf im Abstieg",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Oben Fixpunkt bauen, der Erste wird mit HMS abgelassen. Danach wird die HMS oben mit Schleifknoten abgebunden. Unten hält der Erste das Seil auf Spannung. [Video #07 ab 7:40](seil://clip/fiR3RFjldiU-460)",
+           "ebene": 0
+          },
+          {
+           "text": "Alle anderen steigen mit **Prusik** am Fixseil ab. **Keine Seilklemme im Abstieg**, sie läuft nur in eine Richtung. [Video #07 ab 8:02](seil://clip/fiR3RFjldiU-482)",
+           "ebene": 0
+          },
+          {
+           "text": "Beim Prusik im Abstieg besteht die Gefahr, dass man ihn bei einem Sturz mitschiebt. Alternative laut Bergführerskript: eine Seilbremse (z.B. Bremsring). Die Bremskraft lässt sich dann von unten über die Seilspannung regeln.",
+           "ebene": 0
+          },
+          {
+           "text": "Der Letzte baut oben ab und steigt ungesichert ab. Deshalb ist der Letzte im Abstieg der Erfahrenste.",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "fiR3RFjldiU-460",
+        "fiR3RFjldiU-482"
+       ]
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "fixseil.d39440c2d8",
+     "titel": "Achtung",
+     "abschnitte": [
+      {
+       "id": "fixseil.d39440c2d8.0",
+       "titel": "Achtung",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Fixpunkt oben muss für die ganze Gruppe halten: T-Anker statt sitzender Pickelsicherung.",
+           "ebene": 0
+          },
+          {
+           "text": "Immer nur Verschlusskarabiner, Verschluss prüfen, bevor die Last kommt.",
+           "ebene": 0
+          },
+          {
+           "text": "Nie zwei Personen gleichzeitig zwischen denselben Fixpunkten, wenn der Abstand unter 5 m ist.",
+           "ebene": 0
+          },
+          {
+           "text": "Prusik vor dem Belasten testen (zwei bis drei Windungen, sauberes Knotenbild). [Prusik ab 0:37](seil://clip/k91mLcghznI-37)",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "k91mLcghznI-37"
+       ]
+      }
+     ],
+     "hatUnter": false
+    }
+   ]
+  },
+  {
+   "id": "technik",
+   "titel": "Hochtouren Techniken",
+   "kurz": "Techniken",
+   "intro": [
+    {
+     "typ": "absatz",
+     "text": "Was man auf Hochtour wissen und können muss. Grundlage: Playlist \"SicherAmBerg Hochtouren\" des Österreichischen Alpenvereins ([YouTube](https://youtube.com/playlist?list=PLVvDUrPM_IwXVZxnMnbKwlwUyhcfItsdO), ausgewertet am 15.12.2026). Jeder Punkt hat einen Link, der das Video genau an der Stelle öffnet, wo die Technik beginnt. Die Videos ersetzen keinen Kurs: Spaltenbergung und Standplatzbau nur unter Anleitung üben. Ausrüstung: [Hochtouren Ausrüstung](seil://notiz/ausruestung). Übersicht: Bergsport."
+    }
+   ],
+   "gruppen": [
+    {
+     "id": "technik.f649697e9b",
+     "titel": "Videos der Playlist",
+     "abschnitte": [
+      {
+       "id": "technik.f649697e9b.0",
+       "titel": "Videos der Playlist",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "tabelle",
+         "kopf": [
+          "Nr.",
+          "Titel",
+          "Länge"
+         ],
+         "zeilen": [
+          [
+           "00",
+           "[Trailer](https://www.youtube.com/watch?v=dJEbJmZrV54)",
+           "1:57"
+          ],
+          [
+           "01",
+           "[Risiko Hochtouren?](https://www.youtube.com/watch?v=rRRJIK0hIxI)",
+           "6:40"
+          ],
+          [
+           "02",
+           "[Tourenplanung und Orientierung](https://www.youtube.com/watch?v=2ZYPTMF3-Go)",
+           "4:06"
+          ],
+          [
+           "03",
+           "[Ausrüstung & Material](https://www.youtube.com/watch?v=71-US12EtzI)",
+           "7:13"
+          ],
+          [
+           "04",
+           "[Bewegungstechnik in Firn und Eis](https://www.youtube.com/watch?v=4IDn2r4MU5I)",
+           "6:15"
+          ],
+          [
+           "05",
+           "[Die Gletscherseilschaft](https://www.youtube.com/watch?v=kXNC59rplPw)",
+           "3:55"
+          ],
+          [
+           "06",
+           "[Rettungstechniken beim Spaltensturz](https://www.youtube.com/watch?v=jdpMW8D51BY)",
+           "22:38"
+          ],
+          [
+           "07",
+           "[Sicherungstechnik in Firn & Eis](https://www.youtube.com/watch?v=fiR3RFjldiU)",
+           "11:54"
+          ],
+          [
+           "08",
+           "[Sicherungstechnik im Fels](https://www.youtube.com/watch?v=U5H3S9bx5OI)",
+           "5:58"
+          ]
+         ]
+        }
+       ],
+       "clips": []
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "technik.08f70aefc8",
+     "titel": "1. Risiken kennen (#01)",
+     "abschnitte": [
+      {
+       "id": "technik.08f70aefc8.0",
+       "titel": "1. Risiken kennen (#01)",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Haupttodesursache ist der **Absturz**, nicht der Spaltensturz. Ursache meist fehlende oder falsche Partnersicherung. [Video #01 ab 1:12](seil://clip/rRRJIK0hIxI-72)",
+           "ebene": 0
+          },
+          {
+           "text": "Gletscherseilschaft nur im flachen bis mäßig steilen Gelände. Sobald Absturz- oder Mitreißgefahr besteht: Seilschaft auflösen und anders sichern. [Video #01 ab 1:42](seil://clip/rRRJIK0hIxI-102)",
+           "ebene": 0
+          },
+          {
+           "text": "Die meisten Unfälle passieren am Übergang von leicht zu schwer, dazu kommen zu wenig Fitness, falsche Selbsteinschätzung und schlechte Planung. [Video #01 ab 1:57](seil://clip/rRRJIK0hIxI-117)",
+           "ebene": 0
+          },
+          {
+           "text": "**Neuschnee nach Kaltfront**: Lawinengefahr, obwohl keine Lawinenausrüstung und kein Lawinenbericht dabei sind. Neuschnee, Wind und Durchfeuchtung prüfen. [Video #01 ab 2:27](seil://clip/rRRJIK0hIxI-147)",
+           "ebene": 0
+          },
+          {
+           "text": "**Wächten**: Bruchlinie liegt oft mehrere Meter hinter dem Rand. Großen Abstand halten. [Video #01 ab 3:00](seil://clip/rRRJIK0hIxI-180)",
+           "ebene": 0
+          },
+          {
+           "text": "**Seracs (Eislawinen)**: brechen zu jeder Tages- und Nachtzeit. Meiden oder schnell queren. [Video #01 ab 3:33](seil://clip/rRRJIK0hIxI-213)",
+           "ebene": 0
+          },
+          {
+           "text": "**Steinschlag** nimmt durch Ausaperung und tauenden Permafrost zu. [Video #01 ab 3:58](seil://clip/rRRJIK0hIxI-238)",
+           "ebene": 0
+          },
+          {
+           "text": "**Wetter**: Niederschlag und Nebel. [Video #01 ab 4:24](seil://clip/rRRJIK0hIxI-264) Kälte, Hitze und Wind. [Video #01 ab 4:48](seil://clip/rRRJIK0hIxI-288)",
+           "ebene": 0
+          },
+          {
+           "text": "**Gewitter**: Metall weg, auf den Rucksack hocken, besser vorher absteigen. Umdrehen ist in Ordnung. [Video #01 ab 5:51](seil://clip/rRRJIK0hIxI-351)",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "rRRJIK0hIxI-72",
+        "rRRJIK0hIxI-102",
+        "rRRJIK0hIxI-117",
+        "rRRJIK0hIxI-147",
+        "rRRJIK0hIxI-180",
+        "rRRJIK0hIxI-213",
+        "rRRJIK0hIxI-238",
+        "rRRJIK0hIxI-264",
+        "rRRJIK0hIxI-288",
+        "rRRJIK0hIxI-351"
+       ]
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "technik.1217d8e0f6",
+     "titel": "2. Tourenplanung und Orientierung (#02)",
+     "abschnitte": [
+      {
+       "id": "technik.1217d8e0f6.0",
+       "titel": "2. Tourenplanung und Orientierung (#02)",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "absatz",
+         "text": "Fünf Fragen vor jeder Tour [Video #02 ab 0:43](seil://clip/2ZYPTMF3-Go-43):"
+        },
+        {
+         "typ": "nummern",
+         "punkte": [
+          {
+           "text": "**Wetter**: Wärmegewitter, Kaltfront mit Schnee, Sicht, Wind? Bergwetter gezielt abfragen. [Video #02 ab 0:49](seil://clip/2ZYPTMF3-Go-49)",
+           "ebene": 0
+          },
+          {
+           "text": "**Gruppe**: Kondition, Technik, Psyche, Leistungsunterschiede, Erwartungen? [Video #02 ab 1:26](seil://clip/2ZYPTMF3-Go-86)",
+           "ebene": 0
+          },
+          {
+           "text": "**Verhältnisse**: Blankeis oder Firn, Spalten offen oder zu, Zustieg? Beim Hüttenwirt, in Tourenportalen oder auf Webcams nachsehen. Passt der Zeitplan? [Video #02 ab 1:40](seil://clip/2ZYPTMF3-Go-100)",
+           "ebene": 0
+          },
+          {
+           "text": "**Tour**: Schwierigkeit in Fels und Eis, Länge, Höhenmeter, Schlüsselstellen, Weg auch im Dunkeln? [Video #02 ab 2:10](seil://clip/2ZYPTMF3-Go-130)",
+           "ebene": 0
+          },
+          {
+           "text": "**Ausrüstung**: vollständig, funktionstüchtig, passend zur Tour? [Video #02 ab 2:36](seil://clip/2ZYPTMF3-Go-156)",
+           "ebene": 0
+          }
+         ]
+        },
+        {
+         "typ": "absatz",
+         "text": "Orientierung: Smartphone mit Offline-Karte und Track, GPS-Uhr als Backup (bei Nässe besser), Powerbank, immer auch Papierkarte und Höhenmesser. [Video #02 ab 2:57](seil://clip/2ZYPTMF3-Go-177)"
+        }
+       ],
+       "clips": [
+        "2ZYPTMF3-Go-43",
+        "2ZYPTMF3-Go-49",
+        "2ZYPTMF3-Go-86",
+        "2ZYPTMF3-Go-100",
+        "2ZYPTMF3-Go-130",
+        "2ZYPTMF3-Go-156",
+        "2ZYPTMF3-Go-177"
+       ]
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "technik.30e9a5deb5",
+     "titel": "3. Gehen in Firn und Eis (#04)",
+     "abschnitte": [
+      {
+       "id": "technik.30e9a5deb5.0",
+       "titel": "3. Gehen in Firn und Eis (#04)",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "absatz",
+         "text": "Ohne Steigeisen (weicher Schnee, aufgeweichter Firn, flaches griffiges Eis) [Video #04 ab 0:28](seil://clip/4IDn2r4MU5I-28):"
+        },
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Mäßig steil: mit Stöcken in Serpentinen. Mit dem Bergfuß Höhe gewinnen, Talfuß nachpendeln. [Video #04 ab 0:40](seil://clip/4IDn2r4MU5I-40)",
+           "ebene": 0
+          },
+          {
+           "text": "Querungen leicht ansteigend, Abstieg meist direkt in der Falllinie. [Video #04 ab 0:50](seil://clip/4IDn2r4MU5I-50)",
+           "ebene": 0
+          },
+          {
+           "text": "Steil: Diagonalaufstieg im **Dreiertakt** (Pickel in der Berghand zuerst, dann die Füße). [Video #04 ab 0:59](seil://clip/4IDn2r4MU5I-59)",
+           "ebene": 0
+          },
+          {
+           "text": "Steile Querung: Gesicht zum Hang, vorderes Bein seitlich ausspreizen, Pickel in der vorderen Hand. [Video #04 ab 1:22](seil://clip/4IDn2r4MU5I-82)",
+           "ebene": 0
+          },
+          {
+           "text": "Harter Firn, kurze Stellen: Stufen mit dem **Sichelschlag** treten (bergseitige Sohlenkante, Kerbe nach innen geneigt). [Video #04 ab 1:36](seil://clip/4IDn2r4MU5I-96)",
+           "ebene": 0
+          },
+          {
+           "text": "Bei hartem Firn und Eis **früh** Steigeisen anziehen. [Video #04 ab 1:50](seil://clip/4IDn2r4MU5I-110)",
+           "ebene": 0
+          }
+         ]
+        },
+        {
+         "typ": "absatz",
+         "text": "Mit Steigeisen:"
+        },
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "**Vertikalzackentechnik** (Eckensteintechnik): Gelenke leicht gebeugt, Füße hüftbreit, Zehen nach außen. Je steiler, desto mehr zeigt der Talfuß bergab, damit alle Zacken greifen. [Video #04 ab 2:14](seil://clip/4IDn2r4MU5I-134)",
+           "ebene": 0
+          },
+          {
+           "text": "**Frontalzackentechnik**: im sehr steilen Gelände, vordere 2 bis 4 Zackenpaare dosiert einschlagen, Fersen hängen. Waden ermüden schnell, also flache Stellen nutzen. [Video #04 ab 2:44](seil://clip/4IDn2r4MU5I-164)",
+           "ebene": 0
+          },
+          {
+           "text": "**Abstieg** mit Steigeisen: Hüfte stärker beugen, alle Vertikalzacken greifen lassen, Schwerpunkt über den Füßen. [Video #04 ab 5:10](seil://clip/4IDn2r4MU5I-310)",
+           "ebene": 0
+          }
+         ]
+        },
+        {
+         "typ": "absatz",
+         "text": "Pickeltechniken:"
+        },
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "**Spazierstockpickel** (harter Firn und Eis bis rund 40°): Hand umschließt den Kopf, Haue nach hinten. Zweiertakt, bei mehr Steilheit Dreiertakt. Im tiefen Schnee Schaft tief einrammen. [Video #04 ab 3:05](seil://clip/4IDn2r4MU5I-185)",
+           "ebene": 0
+          },
+          {
+           "text": "**Stützpickel** (40 bis 55°, mit Frontalzacken): Haue nach vorne, Pickel zwischen Brust und Hüfte in den Firn drücken, zweite Hand stützt. [Video #04 ab 3:38](seil://clip/4IDn2r4MU5I-218)",
+           "ebene": 0
+          },
+          {
+           "text": "**Ankertechnik** (noch steiler oder eisiger): Pickel am Schaftende halten, mit langem Arm und Schwung aus dem Handgelenk in Mulden schlagen, unter Zug nach unten hochsteigen. [Video #04 ab 4:07](seil://clip/4IDn2r4MU5I-247)",
+           "ebene": 0
+          },
+          {
+           "text": "**Sturz bremsen**: in Bauchlage, Beine talwärts, Schaft mit der zweiten Hand fixieren, Haue in den Firn drücken. **Füße in die Luft**, sonst verhaken die Steigeisen und man überschlägt sich. [Video #04 ab 4:40](seil://clip/4IDn2r4MU5I-280)",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "4IDn2r4MU5I-28",
+        "4IDn2r4MU5I-40",
+        "4IDn2r4MU5I-50",
+        "4IDn2r4MU5I-59",
+        "4IDn2r4MU5I-82",
+        "4IDn2r4MU5I-96",
+        "4IDn2r4MU5I-110",
+        "4IDn2r4MU5I-134",
+        "4IDn2r4MU5I-164",
+        "4IDn2r4MU5I-310",
+        "4IDn2r4MU5I-185",
+        "4IDn2r4MU5I-218",
+        "4IDn2r4MU5I-247",
+        "4IDn2r4MU5I-280"
+       ]
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "technik.d093794aba",
+     "titel": "4. Gletscherseilschaft (#05)",
+     "abschnitte": [
+      {
+       "id": "technik.d093794aba.0",
+       "titel": "4. Gletscherseilschaft (#05)",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Auf schneebedeckten Gletschern immer anseilen. [Video #05 ab 0:31](seil://clip/kXNC59rplPw-31)",
+           "ebene": 0
+          },
+          {
+           "text": "Ideal sind 4 bis 6 Personen. Weniger Personen heißt mehr Mitreißgefahr. [Video #05 ab 0:51](seil://clip/kXNC59rplPw-51)",
+           "ebene": 0
+          },
+          {
+           "text": "**Seildisziplin**: möglichst kein Schlappseil, Gehen und Sichern passieren gleichzeitig. [Video #05 ab 1:08](seil://clip/kXNC59rplPw-68)",
+           "ebene": 0
+          },
+          {
+           "text": "Einbinden: kurze Achterschlinge ins Seil, mit Dreiwege-Karabiner in den Anseilring. **Partnercheck** immer. [Video #05 ab 1:21](seil://clip/kXNC59rplPw-81)",
+           "ebene": 0
+          },
+          {
+           "text": "**Seilabstand 8, 10, 12**: mindestens 8 m bei vier, 10 m bei drei, 12 m bei zwei Personen. [Video #05 ab 1:44](seil://clip/kXNC59rplPw-104)",
+           "ebene": 0
+          },
+          {
+           "text": "Bei 2er- und 3er-Seilschaften: **3 Bremsknoten** in der Seilmitte, Abstand 1,5 m. Am besten Schmetterlingsknoten, sonst Sackstichschlinge. [Video #05 ab 2:05](seil://clip/kXNC59rplPw-125)",
+           "ebene": 0
+          },
+          {
+           "text": "Restseil tragen Erster und Letzter im Rucksack. [Video #05 ab 2:26](seil://clip/kXNC59rplPw-146)",
+           "ebene": 0
+          },
+          {
+           "text": "Ab 6 Personen: Seil mit der Ziehharmonika-Methode verteilen. [Video #05 ab 2:33](seil://clip/kXNC59rplPw-153)",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "kXNC59rplPw-31",
+        "kXNC59rplPw-51",
+        "kXNC59rplPw-68",
+        "kXNC59rplPw-81",
+        "kXNC59rplPw-104",
+        "kXNC59rplPw-125",
+        "kXNC59rplPw-146",
+        "kXNC59rplPw-153"
+       ]
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "technik.fc7bb1b9d5",
+     "titel": "5. Spaltenbergung (#06)",
+     "abschnitte": [
+      {
+       "id": "technik.fc7bb1b9d5.0",
+       "titel": "5. Spaltenbergung (#06)",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "absatz",
+         "text": "Ein Spaltensturz heißt nicht sofort Bergrettung. Rufen, wenn die Rettung scheitert oder jemand verletzt ist (Alpinnotruf 140). [Video #06 ab 0:36](seil://clip/jdpMW8D51BY-36)"
+        },
+        {
+         "typ": "absatz",
+         "text": "**Mannschaftszug** (ab 4 Personen, einfachste Methode) [Video #06 ab 0:53](seil://clip/jdpMW8D51BY-53)"
+        },
+        {
+         "typ": "nummern",
+         "punkte": [
+          {
+           "text": "Retter (Seilzweiter) knüpft mit 3-m-Reepschnur einen gesteckten Prusik vor seinem Anseilknoten, Enden mit Sackstich in den Anseilring. Prusik etwa armlang. [Video #06 ab 1:19](seil://clip/jdpMW8D51BY-79)",
+           "ebene": 0
+          },
+          {
+           "text": "Erst dann vom Anseilknoten lösen und gesichert zum Spaltenrand gehen, Prusik mitziehen.",
+           "ebene": 0
+          },
+          {
+           "text": "Kontakt zum Gestürzten, dann mit klaren Rufen und Handzeichen koordiniert ziehen. Unkoordiniertes Ziehen kann den Gestürzten verletzen. [Video #06 ab 1:57](seil://clip/jdpMW8D51BY-117)",
+           "ebene": 0
+          }
+         ]
+        },
+        {
+         "typ": "absatz",
+         "text": "**Lose Rolle** (3 Personen, einfacher Flaschenzug) [Video #06 ab 2:32](seil://clip/jdpMW8D51BY-152)"
+        },
+        {
+         "typ": "nummern",
+         "punkte": [
+          {
+           "text": "Sturz halten, Schlussmann bleibt auf Zug, Retter baut **T-Anker**. [Video #06 ab 2:49](seil://clip/jdpMW8D51BY-169)",
+           "ebene": 0
+          },
+          {
+           "text": "Kurzprusik vor dem Anseilknoten mit Verschlusskarabiner an die 120-cm-Schlinge des Ankers, Prusik weit nach vorne schieben, Last langsam übergeben. [Video #06 ab 3:21](seil://clip/jdpMW8D51BY-201)",
+           "ebene": 0
+          },
+          {
+           "text": "Schlussmann sichert sich mit 1-m-Reepschnur (Prusik) und kommt zum Anker. [Video #06 ab 3:53](seil://clip/jdpMW8D51BY-233) Unterwegs öffnet er die Bremsknoten, hängt sich mit 120-cm-Schlinge in den Zentralpunkt und lehnt sich als Backup nach hinten. [Video #06 ab 4:45](seil://clip/jdpMW8D51BY-285)",
+           "ebene": 0
+          },
+          {
+           "text": "Variante **Seilrollenklemme**: Retter sichert sich mit 3-m-Reepschnur per Prusik am unbelasteten Strang, hängt seinen Anseilkarabiner in den Zentralpunkt und geht zum Spaltenrand. [Video #06 ab 5:47](seil://clip/jdpMW8D51BY-347)",
+           "ebene": 0
+          },
+          {
+           "text": "Klemme am Spaltenrand einlegen. **Zahn zieht**: die Zähne zeigen in Zugrichtung, der Strang zum Gestürzten läuft, der Strang zum Anker blockiert. [Video #06 ab 6:55](seil://clip/jdpMW8D51BY-415) Schlinge mit Karabiner ablassen, alle ziehen, der Gestürzte zieht am eigenen Seil mit. [Video #06 ab 7:41](seil://clip/jdpMW8D51BY-461)",
+           "ebene": 0
+          },
+          {
+           "text": "Variante **ohne Klemme** (gefädelter Prusik): Selbstsicherung wie oben, loser Verschlusskarabiner hinab. [Video #06 ab 8:18](seil://clip/jdpMW8D51BY-498) Rücklaufsperre mit gefädeltem Prusik auf dem Strang aus der Spalte. [Video #06 ab 9:52](seil://clip/jdpMW8D51BY-592)",
+           "ebene": 0
+          }
+         ]
+        },
+        {
+         "typ": "absatz",
+         "text": "**Selbstrettung** (2er- und 3er-Seilschaft, erste Wahl) [Video #06 ab 11:15](seil://clip/jdpMW8D51BY-675)"
+        },
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Stufe 1 **Aufprusiken** bis zum Spaltenrand, Stufe 2 **Münchhausentechnik** über den Rand.",
+           "ebene": 0
+          },
+          {
+           "text": "Mit Seilklemmen: 60-cm-Schlinge mit Ankerstich am Gurt, Tibloc in Stirnhöhe. Seilrollenklemme darunter, daran 120-cm-Schlinge als Trittschlinge. Abwechselnd aufstehen und Tibloc schieben, hinsetzen und Klemme nachschieben. [Video #06 ab 11:36](seil://clip/jdpMW8D51BY-696)",
+           "ebene": 0
+          },
+          {
+           "text": "Umbau Münchhausen: Trittschlinge weg, Seilrollenklemme direkt in den Anseilring (Rücklaufsperre), auslaufendes Seil über einen Karabiner am Tibloc umlenken. Becken hochziehen, an der Spaltenwand abstemmen, Seil Schritt für Schritt aus dem Rand befreien. [Video #06 ab 12:38](seil://clip/jdpMW8D51BY-758)",
+           "ebene": 0
+          },
+          {
+           "text": "Bremsknoten überwinden mit Klemmen, beim Aufprusiken: Kurzprusik mit Karabiner in die Bremsknoten-Schlinge, Tibloc über den Knoten umsetzen, Knoten lösen. [Video #06 ab 13:35](seil://clip/jdpMW8D51BY-815) Nahe am Rand: 120-cm-Schlinge als Trittschlinge in den Bremsknoten. [Video #06 ab 14:52](seil://clip/jdpMW8D51BY-892)",
+           "ebene": 0
+          },
+          {
+           "text": "Ohne Klemmen (Reepschnur und Prusik): 3-m-Reepschnur als Prusik in Stirnhöhe, dahinter Sackstich mit Schnappkarabiner (gleich zu Beginn einhängen), armlang in den Anseilring. Zweite 3-m-Reepschnur als Trittschlinge. [Video #06 ab 16:05](seil://clip/jdpMW8D51BY-965)",
+           "ebene": 0
+          },
+          {
+           "text": "Umbau Münchhausen ohne Klemmen: **Gardaknoten** mit zwei baugleichen Schnappern als Rücklaufsperre. [Video #06 ab 17:34](seil://clip/jdpMW8D51BY-1054)",
+           "ebene": 0
+          },
+          {
+           "text": "Bremsknoten überwinden ohne Klemmen, beim Aufprusiken [Video #06 ab 18:37](seil://clip/jdpMW8D51BY-1117), nahe am Rand [Video #06 ab 20:25](seil://clip/jdpMW8D51BY-1225).",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "jdpMW8D51BY-36",
+        "jdpMW8D51BY-53",
+        "jdpMW8D51BY-79",
+        "jdpMW8D51BY-117",
+        "jdpMW8D51BY-152",
+        "jdpMW8D51BY-169",
+        "jdpMW8D51BY-201",
+        "jdpMW8D51BY-233",
+        "jdpMW8D51BY-285",
+        "jdpMW8D51BY-347",
+        "jdpMW8D51BY-415",
+        "jdpMW8D51BY-461",
+        "jdpMW8D51BY-498",
+        "jdpMW8D51BY-592",
+        "jdpMW8D51BY-675",
+        "jdpMW8D51BY-696",
+        "jdpMW8D51BY-758",
+        "jdpMW8D51BY-815",
+        "jdpMW8D51BY-892",
+        "jdpMW8D51BY-965",
+        "jdpMW8D51BY-1054",
+        "jdpMW8D51BY-1117",
+        "jdpMW8D51BY-1225"
+       ]
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "technik.00f4140adf",
+     "titel": "6. Sicherung in Firn und Eis (#07)",
+     "abschnitte": [
+      {
+       "id": "technik.00f4140adf.0",
+       "titel": "6. Sicherung in Firn und Eis (#07)",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "absatz",
+         "text": "Ausführlicher: [Ankerpunkte bauen](seil://notiz/anker) (alle Fixpunkte) und [Fixseilraupe](seil://notiz/fixseil) (Gruppe am Fixseil)."
+        },
+        {
+         "typ": "absatz",
+         "text": "Das Video #07 hat nur englische Untertitel. Die Begriffe sind übersetzt."
+        },
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Fixpunkte im Firn baut man mit dem Pickel. Klassischer Pickel mit geradem Schaft ab 55 cm ist besser als ein gebogenes Eisgerät. [Video #07 ab 0:45](seil://clip/fiR3RFjldiU-45)",
+           "ebene": 0
+          },
+          {
+           "text": "**Sitzende Pickelsicherung**: Pickel so tief einrammen, dass nur der Kopf herausschaut, 60-cm-Schlinge mit Verschlusskarabiner, davor setzen, Kopf am unteren Rücken. Nachsichern mit HMS oder Seilrollenklemme. Für 1 bis höchstens 2 Personen. Nachsteiger mit rund 3 m Abstand. [Video #07 ab 1:06](seil://clip/fiR3RFjldiU-66)",
+           "ebene": 0
+          },
+          {
+           "text": "**Stehende Pickelsicherung**: wenn der Erste schon auf flachem Gelände ist. Pickel senkrecht, Haue quer zur Zugrichtung, Seil über Karabiner im Pickelkopf umlenken, mit beiden Füßen auf dem Pickel stehen, HMS am Gurt. [Video #07 ab 2:46](seil://clip/fiR3RFjldiU-166)",
+           "ebene": 0
+          },
+          {
+           "text": "Der Seilerste geht ungesichert vor und baut den Fixpunkt. Deshalb geht der Erfahrenste vorne. [Video #07 ab 3:54](seil://clip/fiR3RFjldiU-234)",
+           "ebene": 0
+          },
+          {
+           "text": "**T-Anker** (stärkster Fixpunkt im Firn): Schacht rund 50 cm tief quer zur Zugrichtung, Schlitz für die 120-cm-Schlinge in Zugrichtung. Schlinge mit Ankerstich im Schwerpunkt des Pickels, Haue nach unten, Schlinge flach herausführen, zuschütten und festtreten. **Vor dem Pickel nichts weggraben.** [Video #07 ab 4:10](seil://clip/fiR3RFjldiU-250)",
+           "ebene": 0
+          },
+          {
+           "text": "**Fixseil** (größere Gruppen): Erster baut Anker (T-Anker oder Eisschraube). [Video #07 ab 5:08](seil://clip/fiR3RFjldiU-308) Seil mit HMS fixieren und mit Schleifknoten und Spierenstich abbinden, Letzter hält Zug. [Video #07 ab 5:29](seil://clip/fiR3RFjldiU-329)",
+           "ebene": 0
+          },
+          {
+           "text": "Aufstieg am Fixseil mit Prusik (3-m-Reepschnur), mindestens 5 m Abstand. [Video #07 ab 6:10](seil://clip/fiR3RFjldiU-370) Alternativ Seilklemme an 60-cm-Schlinge. [Video #07 ab 6:37](seil://clip/fiR3RFjldiU-397) Letzten nachholen: Abbindung lösen, mit HMS nachsichern. [Video #07 ab 6:58](seil://clip/fiR3RFjldiU-418)",
+           "ebene": 0
+          },
+          {
+           "text": "Fixseil im Abstieg: Erster wird mit HMS abgelassen, dann abbinden. Abstieg nur mit Prusik, **keine Seilklemme**. [Video #07 ab 7:40](seil://clip/fiR3RFjldiU-460)",
+           "ebene": 0
+          },
+          {
+           "text": "**Eisschrauben**: morsches Eis mit dem Pickel wegkratzen, Schraube rechtwinklig zur Oberfläche, Länge 17 bis 19 cm. [Video #07 ab 8:49](seil://clip/fiR3RFjldiU-529)",
+           "ebene": 0
+          },
+          {
+           "text": "**Tibloc-Technik** (gleichzeitig gesichert steigen): Erster steigt eine Seillänge, setzt Eisschraube, Tibloc als Rücklaufsperre mit ovalem HMS-Karabiner, der das Seil im Tibloc umschließt. Spätestens beim Erreichen des Tiblocs baut der Erste einen festen Stand. [Video #07 ab 9:13](seil://clip/fiR3RFjldiU-553)",
+           "ebene": 0
+          },
+          {
+           "text": "**Abalakov-Eissanduhr** zum Abseilen: Schraube ab 19 cm, zwei Löcher im Winkel von rund 60°, die sich am Ende treffen, Reepschnur mit Fädelhaken durchziehen und abknoten. Hält wie eine Eisschraube. [Video #07 ab 10:21](seil://clip/fiR3RFjldiU-621)",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "fiR3RFjldiU-45",
+        "fiR3RFjldiU-66",
+        "fiR3RFjldiU-166",
+        "fiR3RFjldiU-234",
+        "fiR3RFjldiU-250",
+        "fiR3RFjldiU-308",
+        "fiR3RFjldiU-329",
+        "fiR3RFjldiU-370",
+        "fiR3RFjldiU-397",
+        "fiR3RFjldiU-418",
+        "fiR3RFjldiU-460",
+        "fiR3RFjldiU-529",
+        "fiR3RFjldiU-553",
+        "fiR3RFjldiU-621"
+       ]
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "technik.f68e68d3f8",
+     "titel": "7. Sicherung im Fels (#08)",
+     "abschnitte": [
+      {
+       "id": "technik.f68e68d3f8.0",
+       "titel": "7. Sicherung im Fels (#08)",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "absatz",
+         "text": "Das Video #08 hat nur englische Untertitel. Die Begriffe sind übersetzt."
+        },
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Umbinden am Grat: Gletscherseilschaft auflösen. [Video #08 ab 0:38](seil://clip/U5H3S9bx5OI-38) Erster und Letzter mit gestecktem Achterknoten, Mittlerer 3 m vor dem Letzten mit 50-cm-Sackstichschlinge und Dreiwege-Karabiner. [Video #08 ab 0:46](seil://clip/U5H3S9bx5OI-46)",
+           "ebene": 0
+          },
+          {
+           "text": "**Seilverkürzung**: Erster nimmt rund die Hälfte des Seils in Ringen über die Schulter und bindet sie ab. Die Ringe dürfen nicht abrutschen und nicht einschnüren. Muss man sicher können. [Video #08 ab 1:23](seil://clip/U5H3S9bx5OI-83)",
+           "ebene": 0
+          },
+          {
+           "text": "**Seiltransport**: kein Sturzrisiko, alle gehen eng beisammen, Seil in Schlingen in der Hand. [Video #08 ab 1:56](seil://clip/U5H3S9bx5OI-116) Wird es schwieriger, bleiben die Nachsteiger stehen oder setzen sich, der Erste steigt vor. [Video #08 ab 2:10](seil://clip/U5H3S9bx5OI-130)",
+           "ebene": 0
+          },
+          {
+           "text": "**Sicherung über Felskopf**: Seil um einen Felskopf legen, Bremswirkung nur durch Reibung. Nur wenn kein freier Sturz möglich ist und kein Schlappseil entsteht. Sicherer Stand des Sichernden ist entscheidend. [Video #08 ab 2:40](seil://clip/U5H3S9bx5OI-160)",
+           "ebene": 0
+          },
+          {
+           "text": "**Standplatz**: 120-cm-Schlinge als Fixpunkt, Selbstsicherung mit Mastwurf, Nachsteiger mit HMS. [Video #08 ab 3:21](seil://clip/U5H3S9bx5OI-201) Auf Hochtour reicht ein einzelner Bohrhaken als Stand. [Video #08 ab 4:00](seil://clip/U5H3S9bx5OI-240)",
+           "ebene": 0
+          },
+          {
+           "text": "**Laufendes Seil**: alle klettern gleichzeitig, Seil läuft über Felszacken oder Schlingen als Zwischensicherung, der Letzte nimmt die Schlingen mit. Nur bis Schwierigkeit III+, gleiches Tempo, kein Schlappseil. [Video #08 ab 4:19](seil://clip/U5H3S9bx5OI-259)",
+           "ebene": 0
+          },
+          {
+           "text": "Am Grat wechselt man ständig zwischen Seiltransport, laufendem Seil und Standplatzsicherung. [Video #08 ab 5:04](seil://clip/U5H3S9bx5OI-304)",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "U5H3S9bx5OI-38",
+        "U5H3S9bx5OI-46",
+        "U5H3S9bx5OI-83",
+        "U5H3S9bx5OI-116",
+        "U5H3S9bx5OI-130",
+        "U5H3S9bx5OI-160",
+        "U5H3S9bx5OI-201",
+        "U5H3S9bx5OI-240",
+        "U5H3S9bx5OI-259",
+        "U5H3S9bx5OI-304"
+       ]
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "technik.f89c108230",
+     "titel": "Können-Checkliste",
+     "abschnitte": [
+      {
+       "id": "technik.f89c108230.0",
+       "titel": "Können-Checkliste",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "absatz",
+         "text": "Knoten (blind und mit Handschuhen), ausführlich in [Knoten Hochtouren](seil://notiz/knoten)"
+        },
+        {
+         "typ": "check",
+         "punkte": [
+          {
+           "text": "Achterknoten gesteckt, Achterschlinge ([#05 ab 1:21](seil://clip/kXNC59rplPw-81), [#08 ab 0:46](seil://clip/U5H3S9bx5OI-46))",
+           "ebene": 0,
+           "id": "technik.2dbe0132be"
+          },
+          {
+           "text": "Sackstich und Sackstichschlinge ([#06 ab 1:19](seil://clip/jdpMW8D51BY-79))",
+           "ebene": 0,
+           "id": "technik.dd68e00504"
+          },
+          {
+           "text": "Schmetterlingsknoten als Bremsknoten ([#05 ab 2:05](seil://clip/kXNC59rplPw-125))",
+           "ebene": 0,
+           "id": "technik.92dd76e58e"
+          },
+          {
+           "text": "Prusik gesteckt ([#06 ab 1:19](seil://clip/jdpMW8D51BY-79)) und gefädelt ([#06 ab 9:52](seil://clip/jdpMW8D51BY-592))",
+           "ebene": 0,
+           "id": "technik.3bbdb49688"
+          },
+          {
+           "text": "Ankerstich ([#06 ab 11:36](seil://clip/jdpMW8D51BY-696)), Mastwurf und HMS ([#08 ab 3:21](seil://clip/U5H3S9bx5OI-201))",
+           "ebene": 0,
+           "id": "technik.0504c05501"
+          },
+          {
+           "text": "HMS mit Schleifknoten und Spierenstich abbinden ([#07 ab 5:29](seil://clip/fiR3RFjldiU-329))",
+           "ebene": 0,
+           "id": "technik.b7fcbde058"
+          },
+          {
+           "text": "Gardaknoten ([#06 ab 17:34](seil://clip/jdpMW8D51BY-1054))",
+           "ebene": 0,
+           "id": "technik.a4c7f751a5"
+          }
+         ]
+        },
+        {
+         "typ": "absatz",
+         "text": "Gehen"
+        },
+        {
+         "typ": "check",
+         "punkte": [
+          {
+           "text": "Gehen ohne Steigeisen: Serpentinen, Diagonalaufstieg, Sichelschlag ([#04 ab 0:28](seil://clip/4IDn2r4MU5I-28))",
+           "ebene": 0,
+           "id": "technik.d71256175c"
+          },
+          {
+           "text": "Vertikal- und Frontalzackentechnik, auch im Abstieg ([#04 ab 2:14](seil://clip/4IDn2r4MU5I-134))",
+           "ebene": 0,
+           "id": "technik.ae1de5b275"
+          },
+          {
+           "text": "Spazierstock-, Stütz- und Ankerpickel ([#04 ab 3:05](seil://clip/4IDn2r4MU5I-185))",
+           "ebene": 0,
+           "id": "technik.a9ee275595"
+          },
+          {
+           "text": "Sturz mit Pickel bremsen, Füße hoch ([#04 ab 4:40](seil://clip/4IDn2r4MU5I-280))",
+           "ebene": 0,
+           "id": "technik.370c9cb288"
+          }
+         ]
+        },
+        {
+         "typ": "absatz",
+         "text": "Seil und Sicherung"
+        },
+        {
+         "typ": "check",
+         "punkte": [
+          {
+           "text": "Gletscherseilschaft einrichten: 8-10-12, Bremsknoten, Partnercheck ([#05 ab 1:21](seil://clip/kXNC59rplPw-81))",
+           "ebene": 0,
+           "id": "technik.edcc73ef6c"
+          },
+          {
+           "text": "T-Anker bauen ([#07 ab 4:10](seil://clip/fiR3RFjldiU-250)), Eisschraube setzen ([#07 ab 8:49](seil://clip/fiR3RFjldiU-529)), Abalakov bohren ([#07 ab 10:21](seil://clip/fiR3RFjldiU-621))",
+           "ebene": 0,
+           "id": "technik.69f871ed7c"
+          },
+          {
+           "text": "Sitzende ([#07 ab 1:06](seil://clip/fiR3RFjldiU-66)) und stehende Pickelsicherung ([#07 ab 2:46](seil://clip/fiR3RFjldiU-166))",
+           "ebene": 0,
+           "id": "technik.53aade942d"
+          },
+          {
+           "text": "Fixseil einrichten und daran steigen ([#07 ab 5:08](seil://clip/fiR3RFjldiU-308))",
+           "ebene": 0,
+           "id": "technik.e5eed0b88a"
+          },
+          {
+           "text": "Seilverkürzung ([#08 ab 1:23](seil://clip/U5H3S9bx5OI-83)), Felskopfsicherung ([#08 ab 2:40](seil://clip/U5H3S9bx5OI-160)), Standplatz ([#08 ab 3:21](seil://clip/U5H3S9bx5OI-201)), laufendes Seil ([#08 ab 4:19](seil://clip/U5H3S9bx5OI-259))",
+           "ebene": 0,
+           "id": "technik.bbe8999de7"
+          }
+         ]
+        },
+        {
+         "typ": "absatz",
+         "text": "Rettung"
+        },
+        {
+         "typ": "check",
+         "punkte": [
+          {
+           "text": "Mannschaftszug anleiten ([#06 ab 0:53](seil://clip/jdpMW8D51BY-53))",
+           "ebene": 0,
+           "id": "technik.33fb7f86e5"
+          },
+          {
+           "text": "Lose Rolle mit Seilrollenklemme ([#06 ab 5:47](seil://clip/jdpMW8D51BY-347)) und mit gefädeltem Prusik ([#06 ab 8:18](seil://clip/jdpMW8D51BY-498))",
+           "ebene": 0,
+           "id": "technik.fa8b962cfa"
+          },
+          {
+           "text": "Selbstrettung mit Klemmen ([#06 ab 11:36](seil://clip/jdpMW8D51BY-696)) und mit Reepschnüren ([#06 ab 16:05](seil://clip/jdpMW8D51BY-965))",
+           "ebene": 0,
+           "id": "technik.7b72c56993"
+          },
+          {
+           "text": "Bremsknoten überwinden ([#06 ab 13:35](seil://clip/jdpMW8D51BY-815))",
+           "ebene": 0,
+           "id": "technik.5453b8984a"
+          }
+         ]
+        },
+        {
+         "typ": "absatz",
+         "text": "Planung"
+        },
+        {
+         "typ": "check",
+         "punkte": [
+          {
+           "text": "Die 5 Planungsfragen vor jeder Tour beantworten ([#02 ab 0:43](seil://clip/2ZYPTMF3-Go-43))",
+           "ebene": 0,
+           "id": "technik.e94c0f041c"
+          },
+          {
+           "text": "Track auf Handy und Uhr laden, Papierkarte mitnehmen ([#02 ab 2:57](seil://clip/2ZYPTMF3-Go-177))",
+           "ebene": 0,
+           "id": "technik.5a1c1bfa95"
+          }
+         ]
+        }
+       ],
+       "clips": [
+        "kXNC59rplPw-81",
+        "U5H3S9bx5OI-46",
+        "jdpMW8D51BY-79",
+        "kXNC59rplPw-125",
+        "jdpMW8D51BY-592",
+        "jdpMW8D51BY-696",
+        "U5H3S9bx5OI-201",
+        "fiR3RFjldiU-329",
+        "jdpMW8D51BY-1054",
+        "4IDn2r4MU5I-28",
+        "4IDn2r4MU5I-134",
+        "4IDn2r4MU5I-185",
+        "4IDn2r4MU5I-280",
+        "fiR3RFjldiU-250",
+        "fiR3RFjldiU-529",
+        "fiR3RFjldiU-621",
+        "fiR3RFjldiU-66",
+        "fiR3RFjldiU-166",
+        "fiR3RFjldiU-308",
+        "U5H3S9bx5OI-83",
+        "U5H3S9bx5OI-160",
+        "U5H3S9bx5OI-259",
+        "jdpMW8D51BY-53",
+        "jdpMW8D51BY-347",
+        "jdpMW8D51BY-498",
+        "jdpMW8D51BY-965",
+        "jdpMW8D51BY-815",
+        "2ZYPTMF3-Go-43",
+        "2ZYPTMF3-Go-177"
+       ]
+      }
+     ],
+     "hatUnter": false
+    }
+   ]
+  },
+  {
+   "id": "ausruestung",
+   "titel": "Hochtouren Ausrüstung",
+   "kurz": "Ausrüstung",
+   "intro": [
+    {
+     "typ": "absatz",
+     "text": "Packliste für eine klassische Hochtour (Gletscher, Firn, kombinierter Grat). Grundlage: Playlist \"SicherAmBerg Hochtouren\" des Österreichischen Alpenvereins ([YouTube](https://youtube.com/playlist?list=PLVvDUrPM_IwXVZxnMnbKwlwUyhcfItsdO), 9 Videos, ausgewertet am 15.12.2026), vor allem #03 Ausrüstung und Material. Die Mengen beim Rettungsmaterial stammen aus #06 und #07. Punkte mit \"Ergänzung\" stehen nicht in den Videos. Techniken dazu: [Hochtouren Techniken](seil://notiz/technik). Übersicht: Bergsport."
+    }
+   ],
+   "gruppen": [
+    {
+     "id": "ausruestung.33c66e4b7a",
+     "titel": "Persönliche Ausrüstung am Körper",
+     "abschnitte": [
+      {
+       "id": "ausruestung.33c66e4b7a.0",
+       "titel": "Persönliche Ausrüstung am Körper",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "check",
+         "punkte": [
+          {
+           "text": "**Hochtourenschuhe**, die wirklich passen. Zwei Typen:",
+           "ebene": 0,
+           "id": "ausruestung.cf0edc973a"
+          },
+          {
+           "text": "bedingt steigeisenfest: weichere Sohle, rollt besser ab, nur mit Kombi-Steigeisen",
+           "ebene": 1
+          },
+          {
+           "text": "steigeisenfest: steife Sohle mit Rand vorne und hinten, auch für Bügelsteigeisen, besser in kombinierten Routen",
+           "ebene": 1
+          },
+          {
+           "text": "Westalpen: Schuh mit integrierter Gamasche ist wärmer und dichter",
+           "ebene": 1
+          },
+          {
+           "text": "**Steigeisen** aus Stahl, 10 oder 12 Zacken, mit Antistollplatte, auf den Schuh angepasst. Kombi-Bindung ist der Standard. Alu-Steigeisen nur für Schnee und Firn (Skihochtour). Vertikale Frontalzacken sind für Eisklettern gebaut und für klassische Hochtouren ungeeignet.",
+           "ebene": 0,
+           "id": "ausruestung.9b32bcd92f"
+          },
+          {
+           "text": "**Pickel**, 55 bis 65 cm, gerader oder leicht gebogener Schaft, Stahlhaue, ohne Handschlaufe. Für T-Anker und Pickelsicherung ist ein gerader Schaft ab 55 cm deutlich besser.",
+           "ebene": 0,
+           "id": "ausruestung.283605ff0c"
+          },
+          {
+           "text": "**Helm**",
+           "ebene": 0,
+           "id": "ausruestung.90c17fe82f"
+          },
+          {
+           "text": "**Hüftgurt** ohne Polster, leicht, Beinschlaufen zum Öffnen (Anziehen mit Steigeisen)",
+           "ebene": 0,
+           "id": "ausruestung.555e122289"
+          },
+          {
+           "text": "**Teleskopstöcke** für flaches und mäßig steiles Gelände",
+           "ebene": 0,
+           "id": "ausruestung.2dd479cbf4"
+          }
+         ]
+        }
+       ],
+       "clips": []
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "ausruestung.3517093647",
+     "titel": "Persönliches Material am Gurt (pro Person)",
+     "abschnitte": [
+      {
+       "id": "ausruestung.3517093647.0",
+       "titel": "Persönliches Material am Gurt (pro Person)",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "check",
+         "punkte": [
+          {
+           "text": "1 Dreiwege-Verschlusskarabiner zum Anseilen",
+           "ebene": 0,
+           "id": "ausruestung.cb810ac933"
+          },
+          {
+           "text": "1 Seilrollenklemme (für Spaltenbergung und Selbstrettung)",
+           "ebene": 0,
+           "id": "ausruestung.759c6316e8"
+          },
+          {
+           "text": "1 Tibloc oder ähnliche kleine Seilklemme",
+           "ebene": 0,
+           "id": "ausruestung.5ba6dcc435"
+          },
+          {
+           "text": "2 Reepschnüre je 3 m, 5 bis 6 mm, am besten mit Kern aus Dyneema oder Aramid (Kevlar). Eine für die Selbstsicherung, eine als Trittschlinge.",
+           "ebene": 0,
+           "id": "ausruestung.304a0b75d2"
+          },
+          {
+           "text": "1 Kurzprusik, rund 1 m Reepschnur",
+           "ebene": 0,
+           "id": "ausruestung.a5a7f9fa6f"
+          },
+          {
+           "text": "1 Bandschlinge 60 cm (Zwischensicherung, Pickelsicherung, Seilklemme am Gurt)",
+           "ebene": 0,
+           "id": "ausruestung.c78c5a940d"
+          },
+          {
+           "text": "2 Bandschlingen 120 cm (T-Anker, Selbstsicherung, Trittschlinge, Standplatz)",
+           "ebene": 0,
+           "id": "ausruestung.23882c04c2"
+          },
+          {
+           "text": "3 bis 4 Verschlusskarabiner, davon mindestens einer HMS und einer oval (für die Tibloc-Technik)",
+           "ebene": 0,
+           "id": "ausruestung.6b16cfda06"
+          },
+          {
+           "text": "2 baugleiche Schnappkarabiner (für den Gardaknoten) und 1 weiterer Schnapper",
+           "ebene": 0,
+           "id": "ausruestung.ba5b3aca09"
+          },
+          {
+           "text": "1 Eisschraube pro Person, rund 19 cm (17 bis 19 cm), Alu-Schaft spart Gewicht",
+           "ebene": 0,
+           "id": "ausruestung.976fbb54e8"
+          },
+          {
+           "text": "Ergänzung: Abalakov-Fädelhaken für Eissanduhren",
+           "ebene": 0,
+           "id": "ausruestung.9427a47c65"
+          }
+         ]
+        }
+       ],
+       "clips": []
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "ausruestung.30c6b232a9",
+     "titel": "Seilschaft (gemeinsam)",
+     "abschnitte": [
+      {
+       "id": "ausruestung.30c6b232a9.0",
+       "titel": "Seilschaft (gemeinsam)",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "check",
+         "punkte": [
+          {
+           "text": "Einfachseil rund 9 mm, 50 m, imprägniert. Reicht für 2er- und 3er-Seilschaften, große Gletscherseilschaften und Abseilstellen bis 25 m.",
+           "ebene": 0,
+           "id": "ausruestung.be57a821c7"
+          }
+         ]
+        }
+       ],
+       "clips": []
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "ausruestung.95d4056b2c",
+     "titel": "Rucksack",
+     "abschnitte": [
+      {
+       "id": "ausruestung.95d4056b2c.0",
+       "titel": "Rucksack",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "check",
+         "punkte": [
+          {
+           "text": "Leichter Rucksack, rund 30 l, liegt nah am Körper, mit Pickelhalter",
+           "ebene": 0,
+           "id": "ausruestung.e85518c7ed"
+          }
+         ]
+        }
+       ],
+       "clips": []
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "ausruestung.0ee28f9a88",
+     "titel": "Notfall und Orientierung (laut #02 Pflicht)",
+     "abschnitte": [
+      {
+       "id": "ausruestung.0ee28f9a88.0",
+       "titel": "Notfall und Orientierung (laut #02 Pflicht)",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "check",
+         "punkte": [
+          {
+           "text": "Erste-Hilfe-Set, Inhalt in [Erste-Hilfe-Set Berg](seil://notiz/erstehilfe)",
+           "ebene": 0,
+           "id": "ausruestung.755392ecad"
+          },
+          {
+           "text": "Biwaksack",
+           "ebene": 0,
+           "id": "ausruestung.bf63ce2a86"
+          },
+          {
+           "text": "Smartphone mit Offline-Karte und Track der Route",
+           "ebene": 0,
+           "id": "ausruestung.5c4f13a630"
+          },
+          {
+           "text": "GPS-Uhr oder GPS-Gerät als Backup (funktioniert bei Nässe besser als ein Touchscreen)",
+           "ebene": 0,
+           "id": "ausruestung.6d33fb5dd9"
+          },
+          {
+           "text": "Kleine Powerbank mit Kabel",
+           "ebene": 0,
+           "id": "ausruestung.9505b2e729"
+          },
+          {
+           "text": "Stirnlampe",
+           "ebene": 0,
+           "id": "ausruestung.31fc786b22"
+          },
+          {
+           "text": "Papierkarte (\"da geht der Saft nie aus\") und Höhenmesser",
+           "ebene": 0,
+           "id": "ausruestung.54eb1cd4ea"
+          },
+          {
+           "text": "Ergänzung: Kompass",
+           "ebene": 0,
+           "id": "ausruestung.ed6e4ae88e"
+          }
+         ]
+        }
+       ],
+       "clips": []
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "ausruestung.ac68a127bd",
+     "titel": "Bekleidung",
+     "abschnitte": [
+      {
+       "id": "ausruestung.ac68a127bd.0",
+       "titel": "Bekleidung",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "check",
+         "punkte": [
+          {
+           "text": "Wasserdichte Hardshelljacke (Gore-Tex o.ä.), auch im Sommer",
+           "ebene": 0,
+           "id": "ausruestung.5272226ccd"
+          },
+          {
+           "text": "Ergänzung: Hardshellhose, Isolationsjacke (Daune oder Kunstfaser), Funktionsunterwäsche, Fleece, Mütze, Buff",
+           "ebene": 0,
+           "id": "ausruestung.f8bc7e6b7d"
+          },
+          {
+           "text": "Ergänzung: Handschuhe in zwei Stärken (dünne für Karabiner und Seil, warme für Kälte)",
+           "ebene": 0,
+           "id": "ausruestung.0850bd977c"
+          },
+          {
+           "text": "Ergänzung: Gamaschen, wenn der Schuh keine integrierte hat",
+           "ebene": 0,
+           "id": "ausruestung.6aa985c15a"
+          }
+         ]
+        }
+       ],
+       "clips": []
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "ausruestung.1cee4f8afd",
+     "titel": "Sonne, Essen, Sonstiges",
+     "abschnitte": [
+      {
+       "id": "ausruestung.1cee4f8afd.0",
+       "titel": "Sonne, Essen, Sonstiges",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "check",
+         "punkte": [
+          {
+           "text": "Trinken. Bei Hitze deutlich mehr als gedacht.",
+           "ebene": 0,
+           "id": "ausruestung.f91027010a"
+          },
+          {
+           "text": "Ergänzung: Gletscherbrille Kategorie 4, Sonnencreme LSF 50, Lippenschutz",
+           "ebene": 0,
+           "id": "ausruestung.531d46d6b7"
+          },
+          {
+           "text": "Ergänzung: Proviant für einen langen Tag, Hüttenschlafsack, Ausweis, Alpenvereinsausweis, Bargeld für die Hütte",
+           "ebene": 0,
+           "id": "ausruestung.86892c9eb5"
+          }
+         ]
+        }
+       ],
+       "clips": []
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "ausruestung.4ffb7ed31d",
+     "titel": "Vor dem Packen prüfen",
+     "abschnitte": [
+      {
+       "id": "ausruestung.4ffb7ed31d.0",
+       "titel": "Vor dem Packen prüfen",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Passt jede Steigeisen-Bindung zum Schuh, sind die Zacken scharf?",
+           "ebene": 0
+          },
+          {
+           "text": "Seilklemmen richtig herum einlegbar (Zahn zieht)?",
+           "ebene": 0
+          },
+          {
+           "text": "Reepschnüre und Bandschlingen ohne Schäden?",
+           "ebene": 0
+          },
+          {
+           "text": "Akkus von Handy, GPS-Uhr, Stirnlampe und Powerbank voll?",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": []
+      }
+     ],
+     "hatUnter": false
+    }
+   ]
+  },
+  {
+   "id": "erstehilfe",
+   "titel": "Erste-Hilfe-Set Berg",
+   "kurz": "Erste Hilfe",
+   "intro": [
+    {
+     "typ": "absatz",
+     "text": "Packliste für ein Erste-Hilfe-Set auf Hochtouren, Klettersteigen und Mehrtagestouren. Grundlage: Video \"Mein perfektes Erste-Hilfe-Set für Bergsteigen, Wandern, Hochtouren und Co.\" von AlpenAcademy ([YouTube](https://www.youtube.com/watch?v=I6IjFZhgGZs), 15:36, ausgewertet am 15.12.2026). Punkte mit \"Ergänzung\" stehen nicht im Video. Übersicht: Bergsport."
+    }
+   ],
+   "gruppen": [
+    {
+     "id": "erstehilfe.f73f5d7824",
+     "titel": "Grundregel",
+     "abschnitte": [
+      {
+       "id": "erstehilfe.f73f5d7824.0",
+       "titel": "Grundregel",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "absatz",
+         "text": "Das Set soll vier Dinge abdecken (13:38): alles, was **blutet**, alles, was **kalt** ist, alles, was **heiß** ist, und alles, was **stark schmerzt**. Auf Hochtouren braucht es die große Fassung, weil Steigeisen, Pickel und Stürze schwere Verletzungen machen können (13:59)."
+        }
+       ],
+       "clips": []
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "erstehilfe.4eccaa54f5",
+     "titel": "Packliste (große Fassung, Hochtour und Mehrtagestour)",
+     "abschnitte": [
+      {
+       "id": "erstehilfe.4eccaa54f5.0",
+       "titel": "Packliste (große Fassung, Hochtour und Mehrtagestour)",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "absatz",
+         "text": "Hülle"
+        },
+        {
+         "typ": "check",
+         "punkte": [
+          {
+           "text": "Wasserdichter Packsack, rund 2 l. Das ganze Set wiegt im Video 450 g.",
+           "ebene": 0,
+           "id": "erstehilfe.514d97c089"
+          }
+         ]
+        },
+        {
+         "typ": "absatz",
+         "text": "Blutung und Wunden"
+        },
+        {
+         "typ": "check",
+         "punkte": [
+          {
+           "text": "2 Israeli Bandages (Notfallverband mit Druckkörper). Zwei, weil Steinschlag oft mehr als eine Verletzung macht.",
+           "ebene": 0,
+           "id": "erstehilfe.3eb042bea2"
+          },
+          {
+           "text": "2 Mullbinden (günstiger Ersatz, auch für kleine Wunden)",
+           "ebene": 0,
+           "id": "erstehilfe.9d947b90d7"
+          },
+          {
+           "text": "Wundauflagen in mehreren Größen, reichlich",
+           "ebene": 0,
+           "id": "erstehilfe.eba7318308"
+          },
+          {
+           "text": "3 große sterile Folien-Wundpflaster (\"zweite Haut\") für großflächige Schürfwunden. Nicht für stark blutende Wunden.",
+           "ebene": 0,
+           "id": "erstehilfe.a84e6aba62"
+          },
+          {
+           "text": "Kleine Pflastertüte: fertige Pflaster in mehreren Größen und ein Stück Pflaster zum Zuschneiden",
+           "ebene": 0,
+           "id": "erstehilfe.bcce123b0a"
+          },
+          {
+           "text": "Steri-Strips (Wundnahtstreifen) in mehreren Größen, lieber zu viele",
+           "ebene": 0,
+           "id": "erstehilfe.e95473edac"
+          },
+          {
+           "text": "Wunddesinfektion: Spray (z.B. Octenisept) oder einzeln verpackte Desinfektionstücher. Tücher laufen nicht aus.",
+           "ebene": 0,
+           "id": "erstehilfe.aab7bae90b"
+          },
+          {
+           "text": "Rollenpflaster (Leukoplast) zum Abkleben von Binden",
+           "ebene": 0,
+           "id": "erstehilfe.daa7a8efe2"
+          }
+         ]
+        },
+        {
+         "typ": "absatz",
+         "text": "Verbände und Ruhigstellen"
+        },
+        {
+         "typ": "check",
+         "punkte": [
+          {
+           "text": "Dreiecktuch",
+           "ebene": 0,
+           "id": "erstehilfe.7e77255629"
+          },
+          {
+           "text": "Selbsthaftende Fixierbinde (auch für Gelenk- und Fußverbände)",
+           "ebene": 0,
+           "id": "erstehilfe.211be5ea93"
+          },
+          {
+           "text": "Ergänzung: SAM-Splint (formbare Schiene). Im Video bewusst nicht dabei, für Unterarmbrüche aber sinnvoll.",
+           "ebene": 0,
+           "id": "erstehilfe.d19311f021"
+          }
+         ]
+        },
+        {
+         "typ": "absatz",
+         "text": "Kälte und Hitze"
+        },
+        {
+         "typ": "check",
+         "punkte": [
+          {
+           "text": "Rettungsdecke im Set und eine zweite in jedem Rucksack. Sie reißt schnell und ersetzt notfalls Dreiecktuch, Armschlinge oder Sonnenschutz.",
+           "ebene": 0,
+           "id": "erstehilfe.dac5de630e"
+          },
+          {
+           "text": "Biwaksack (laut Alpenverein Pflicht auf Hochtour, siehe [Hochtouren Ausrüstung](seil://notiz/ausruestung))",
+           "ebene": 0,
+           "id": "erstehilfe.f979999b92"
+          }
+         ]
+        },
+        {
+         "typ": "absatz",
+         "text": "Werkzeug und Schutz"
+        },
+        {
+         "typ": "check",
+         "punkte": [
+          {
+           "text": "Kleine Schere (eine große ist nicht nötig)",
+           "ebene": 0,
+           "id": "erstehilfe.719ab8aa48"
+          },
+          {
+           "text": "Zeckenzange (ersetzt die Pinzette). Zecken innerhalb von 24 Stunden entfernen.",
+           "ebene": 0,
+           "id": "erstehilfe.27a250906e"
+          },
+          {
+           "text": "Beatmungstuch für die Wiederbelebung. Die meisten Todesfälle am Berg sind Herz-Kreislauf-Notfälle.",
+           "ebene": 0,
+           "id": "erstehilfe.40a63fae9a"
+          },
+          {
+           "text": "Mindestens 2 Paar Einmalhandschuhe, übereinander anziehen, dann ist nach einer blutigen Versorgung sofort ein sauberes Paar drunter.",
+           "ebene": 0,
+           "id": "erstehilfe.012a909cbb"
+          }
+         ]
+        },
+        {
+         "typ": "absatz",
+         "text": "Energie und Medikamente"
+        },
+        {
+         "typ": "check",
+         "punkte": [
+          {
+           "text": "Traubenzucker. Unter die Zunge legen, wirkt schnell bei Erschöpfung.",
+           "ebene": 0,
+           "id": "erstehilfe.1540905c0e"
+          },
+          {
+           "text": "Medikamente nur für sich selbst und nur bekannte, die man schon vertragen hat:",
+           "ebene": 0,
+           "id": "erstehilfe.961bd12bd7"
+          },
+          {
+           "text": "gegen Durchfall",
+           "ebene": 1
+          },
+          {
+           "text": "gegen Erbrechen",
+           "ebene": 1
+          },
+          {
+           "text": "gegen Schmerzen",
+           "ebene": 1
+          }
+         ]
+        },
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Fremden nie Medikamente geben. Allergien können die Lage massiv verschlechtern.",
+           "ebene": 0
+          }
+         ]
+        },
+        {
+         "typ": "absatz",
+         "text": "Ergänzungen (nicht im Video)"
+        },
+        {
+         "typ": "check",
+         "punkte": [
+          {
+           "text": "Blasenpflaster und Tape für Füße",
+           "ebene": 0,
+           "id": "erstehilfe.e5f0ee0828"
+          },
+          {
+           "text": "Sonnencreme LSF 50 und Lippenschutz (Höhe, Gletscher)",
+           "ebene": 0,
+           "id": "erstehilfe.2a0001f81b"
+          },
+          {
+           "text": "Notrufnummern im Handy: Alpinnotruf Österreich 140, Euro-Notruf 112",
+           "ebene": 0,
+           "id": "erstehilfe.32a71305dc"
+          }
+         ]
+        }
+       ],
+       "clips": []
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "erstehilfe.4ea7651a3e",
+     "titel": "Kleine Fassung (allein, kurze Wanderung)",
+     "abschnitte": [
+      {
+       "id": "erstehilfe.4ea7651a3e.0",
+       "titel": "Kleine Fassung (allein, kurze Wanderung)",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "check",
+         "punkte": [
+          {
+           "text": "Traubenzucker",
+           "ebene": 0,
+           "id": "erstehilfe.47348dbbe9"
+          },
+          {
+           "text": "Rettungsdecke (Kälte und Hitze)",
+           "ebene": 0,
+           "id": "erstehilfe.f75574741c"
+          },
+          {
+           "text": "Etwas gegen Blutung (Israeli Bandage oder Mullbinde mit Wundauflage)",
+           "ebene": 0,
+           "id": "erstehilfe.7052db77aa"
+          }
+         ]
+        }
+       ],
+       "clips": []
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "erstehilfe.dbfc577cf3",
+     "titel": "Pflege",
+     "abschnitte": [
+      {
+       "id": "erstehilfe.dbfc577cf3.0",
+       "titel": "Pflege",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "Ablaufdatum bei Medizinprodukten mit echtem Verfall regelmäßig prüfen. Dreiecktuch und Binden aus Stoff werden laut Video nicht schlecht.",
+           "ebene": 0
+          },
+          {
+           "text": "Nach jeder Verwendung sofort nachfüllen.",
+           "ebene": 0
+          }
+         ]
+        }
+       ],
+       "clips": []
+      }
+     ],
+     "hatUnter": false
+    }
+   ]
+  }
+ ],
+ "karten": [
+  {
+   "id": "k.29aef7d5be",
+   "thema": "Welcher Knoten wann",
+   "frage": "Mit welchem Knoten binden Sie sich direkt in den Gurt ein (Fels, Grat)?",
+   "antwort": "Gesteckter Achterknoten, Überstand eine Handbreite. [Achter ab 1:37](seil://clip/fDnzlWWHpTE-97)",
+   "clips": [
+    "fDnzlWWHpTE-97"
+   ]
+  },
+  {
+   "id": "k.70cee4c82a",
+   "thema": "Welcher Knoten wann",
+   "frage": "Wie binden Sie sich in die Gletscherseilschaft ein?",
+   "antwort": "Kleine Achterschlinge ins Seil, mit Dreiwege-Karabiner (oder zwei gegengleichen Schraubern) in den Anseilring. [Achterschlinge ab 3:36](seil://clip/fDnzlWWHpTE-216)",
+   "clips": [
+    "fDnzlWWHpTE-216"
+   ]
+  },
+  {
+   "id": "k.021687a5f4",
+   "thema": "Welcher Knoten wann",
+   "frage": "Welcher Knoten ist der Bremsknoten in der 2er- und 3er-Gletscherseilschaft?",
+   "antwort": "Schmetterlingsknoten, sonst Sackstichschlinge. Er bremst stärker und lässt sich nach Belastung leichter lösen. [Schmetterling ab 0:43](seil://clip/2En4ZjqdOg0-43)",
+   "clips": [
+    "2En4ZjqdOg0-43"
+   ]
+  },
+  {
+   "id": "k.bc0fcc3ed4",
+   "thema": "Welcher Knoten wann",
+   "frage": "Mit welchem Knoten sichern Sie sich selbst am Stand?",
+   "antwort": "Mastwurf. Länge verstellbar, ohne den Karabiner zu öffnen. [Mastwurf ab 3:15](seil://clip/XPy-183IoPw-195)",
+   "clips": [
+    "XPy-183IoPw-195"
+   ]
+  },
+  {
+   "id": "k.31cba00d32",
+   "thema": "Welcher Knoten wann",
+   "frage": "Mit welchem Knoten sichern Sie den Partner oder lassen ihn ab?",
+   "antwort": "Halbmastwurf (HMS) im HMS-Karabiner. Bremsseil nie loslassen. [HMS ab 2:52](seil://clip/Bf1je4tz64U-172)",
+   "clips": [
+    "Bf1je4tz64U-172"
+   ]
+  },
+  {
+   "id": "k.94627eef6a",
+   "thema": "Welcher Knoten wann",
+   "frage": "Wie blockieren Sie eine HMS (Fixseil, Rettung)?",
+   "antwort": "Schleifknoten, gesichert mit Spierenstich über beide Stränge. [Schleifknoten ab 5:29](seil://clip/fiR3RFjldiU-329)",
+   "clips": [
+    "fiR3RFjldiU-329"
+   ]
+  },
+  {
+   "id": "k.57db7a6df1",
+   "thema": "Welcher Knoten wann",
+   "frage": "Welcher Knoten befestigt eine Schlinge an Pickel, Baum oder Schlaghaken?",
+   "antwort": "Ankerstich. Nicht an Sanduhren, dort wandert er an die dünnste Stelle. [Ankerstich ab 0:34](seil://clip/9ShNugKA6jA-34)",
+   "clips": [
+    "9ShNugKA6jA-34"
+   ]
+  },
+  {
+   "id": "k.e328114fc4",
+   "thema": "Welcher Knoten wann",
+   "frage": "Welcher Klemmknoten klemmt in beide Richtungen?",
+   "antwort": "Prusik, Reepschnur 5 bis 6 mm, zwei (bei Bedarf drei) Windungen. [Prusik ab 0:37](seil://clip/k91mLcghznI-37)",
+   "clips": [
+    "k91mLcghznI-37"
+   ]
+  },
+  {
+   "id": "k.8b99060a58",
+   "thema": "Welcher Knoten wann",
+   "frage": "Welcher Knoten ist die Rücklaufsperre bei der losen Rolle ohne Klemme?",
+   "antwort": "Gefädelter Prusik, alle Windungen in dieselbe Richtung. Muss blind sitzen. [ab 4:48](seil://clip/k91mLcghznI-288)",
+   "clips": [
+    "k91mLcghznI-288"
+   ]
+  },
+  {
+   "id": "k.3f976483c6",
+   "thema": "Welcher Knoten wann",
+   "frage": "In welche Richtung klemmt der Bandschlingen-Klemmknoten?",
+   "antwort": "Nur in eine Richtung, in Richtung der Windungen (drei bis vier Windungen). [ab 0:48](seil://clip/2zEnouYS380-48)",
+   "clips": [
+    "2zEnouYS380-48"
+   ]
+  },
+  {
+   "id": "k.ff7eb1f8ae",
+   "thema": "Welcher Knoten wann",
+   "frage": "Was ist die Rücklaufsperre bei der Selbstrettung ohne Seilklemme?",
+   "antwort": "Gardaklemme mit zwei baugleichen Schnappkarabinern. [Hochtouren #06 ab 17:34](seil://clip/jdpMW8D51BY-1054)",
+   "clips": [
+    "jdpMW8D51BY-1054"
+   ]
+  },
+  {
+   "id": "k.a3811f474e",
+   "thema": "Welcher Knoten wann",
+   "frage": "Womit binden Sie eine Seilverkürzung ab oder schließen eine Prusikschlinge?",
+   "antwort": "Spierenstich, für dauerhafte Verbindungen doppelter Spierenstich. [ab 1:47](seil://clip/zfmZOUFu-I0-107)",
+   "clips": [
+    "zfmZOUFu-I0-107"
+   ]
+  },
+  {
+   "id": "k.09fac07c77",
+   "thema": "Welcher Knoten wann",
+   "frage": "Was ist das weiche Auge und wo kommt es hin?",
+   "antwort": "120-cm-Bandschlinge mit doppeltem Bulin. Am Bohrhakenstand immer in den unteren Haken. [ab 2:18](seil://clip/JuEqVxLKUtM-138)",
+   "clips": [
+    "JuEqVxLKUtM-138"
+   ]
+  },
+  {
+   "id": "k.936cf4d19d",
+   "thema": "Welcher Knoten wann",
+   "frage": "Wozu dient der Weberknoten?",
+   "antwort": "Seilpuppe am Rücken fixieren. Hält nur unter Zug. [ab 1:39](seil://clip/LZ6Z9tLVVlY-99)",
+   "clips": [
+    "LZ6Z9tLVVlY-99"
+   ]
+  },
+  {
+   "id": "k.b0ad918120",
+   "thema": "Welcher Knoten wann",
+   "frage": "Wie sichern Sie die Abseilenden?",
+   "antwort": "Einfacher Achterknoten, Überstand mindestens 50 cm. [ab 1:10](seil://clip/fDnzlWWHpTE-70)",
+   "clips": [
+    "fDnzlWWHpTE-70"
+   ]
+  },
+  {
+   "id": "k.16f8066420",
+   "thema": "Welcher Knoten wann",
+   "frage": "Warum kein Bulin als Anseilknoten auf Hochtour?",
+   "antwort": "Der einfache Bulin kann sich lösen. Doppelter Bulin nur beim Sportklettern. [ab 2:22](seil://clip/3ZL94gkSIbg-142)",
+   "clips": [
+    "3ZL94gkSIbg-142"
+   ]
+  },
+  {
+   "id": "k.d1e7c45c47",
+   "thema": "Welcher Knoten wann",
+   "frage": "Wie lang müssen die Enden beim Verbinden zweier Abseilseile mit Sackstich sein?",
+   "antwort": "Mindestens 30 cm. [ab 3:49](seil://clip/z2bG2odDRVI-229)",
+   "clips": [
+    "z2bG2odDRVI-229"
+   ]
+  },
+  {
+   "id": "k.7bf9770f9c",
+   "thema": "Zahlen und Regeln",
+   "frage": "Seilabstand 8, 10, 12: was bedeutet das?",
+   "antwort": "Mindestens 8 m bei vier, 10 m bei drei, 12 m bei zwei Personen. [#05 ab 1:44](seil://clip/kXNC59rplPw-104)",
+   "clips": [
+    "kXNC59rplPw-104"
+   ]
+  },
+  {
+   "id": "k.2173759c07",
+   "thema": "Zahlen und Regeln",
+   "frage": "Wie viele Bremsknoten in der 2er- und 3er-Seilschaft und in welchem Abstand?",
+   "antwort": "Drei Bremsknoten in der Seilmitte, Abstand 1,5 m. [#05 ab 2:05](seil://clip/kXNC59rplPw-125)",
+   "clips": [
+    "kXNC59rplPw-125"
+   ]
+  },
+  {
+   "id": "k.2021464c04",
+   "thema": "Zahlen und Regeln",
+   "frage": "Wie groß ist die ideale Gletscherseilschaft?",
+   "antwort": "4 bis 6 Personen. Weniger Personen heißt mehr Mitreißgefahr. [#05 ab 0:51](seil://clip/kXNC59rplPw-51)",
+   "clips": [
+    "kXNC59rplPw-51"
+   ]
+  },
+  {
+   "id": "k.8be80d6720",
+   "thema": "Zahlen und Regeln",
+   "frage": "Wie groß darf der Winkel zwischen den Schlingensträngen am Stand höchstens sein?",
+   "antwort": "Höchstens 90°, besser spitz. [Alpinklettern #04 ab 6:11](seil://clip/EeTD4yigLcY-371)",
+   "clips": [
+    "EeTD4yigLcY-371"
+   ]
+  },
+  {
+   "id": "k.e1e912c5be",
+   "thema": "Zahlen und Regeln",
+   "frage": "Seilrollenklemme einlegen: was heißt \"Zahn zieht\"?",
+   "antwort": "Die Zähne zeigen in Zugrichtung. Der Strang zum Gestürzten läuft, der Strang zum Anker blockiert. [#06 ab 6:55](seil://clip/jdpMW8D51BY-415)",
+   "clips": [
+    "jdpMW8D51BY-415"
+   ]
+  },
+  {
+   "id": "k.942ec69e7d",
+   "thema": "Zahlen und Regeln",
+   "frage": "Wie tief wird der Schacht für den T-Anker gegraben?",
+   "antwort": "Rund 50 cm, mindestens 30 bis 40 cm, quer zur Zugrichtung. [ORTOVOX 13 ab 0:37](seil://clip/AsGtTvFyoL4-37)",
+   "clips": [
+    "AsGtTvFyoL4-37"
+   ]
+  },
+  {
+   "id": "k.c67de6de6d",
+   "thema": "Zahlen und Regeln",
+   "frage": "Was dürfen Sie vor dem T-Anker nie tun?",
+   "antwort": "Vor dem Pickel nichts weggraben. Schlinge flach nach vorne herausführen. [#07 ab 4:10](seil://clip/fiR3RFjldiU-250)",
+   "clips": [
+    "fiR3RFjldiU-250"
+   ]
+  },
+  {
+   "id": "k.68250359f6",
+   "thema": "Zahlen und Regeln",
+   "frage": "Welche Länge haben Eisschrauben auf Hochtour?",
+   "antwort": "17 bis 19 cm, rechtwinklig zur Oberfläche, morsches Eis vorher wegkratzen. [#07 ab 8:49](seil://clip/fiR3RFjldiU-529)",
+   "clips": [
+    "fiR3RFjldiU-529"
+   ]
+  },
+  {
+   "id": "k.dad0cfe230",
+   "thema": "Zahlen und Regeln",
+   "frage": "Woran erkennen Sie, dass die Eisschraube gut sitzt?",
+   "antwort": "Ein kompakter Bohrkern kommt heraus. Kommt nichts, war es eine Luftblase. [ORTOVOX 14 ab 0:20](seil://clip/Tt9NWS5sgd0-20)",
+   "clips": [
+    "Tt9NWS5sgd0-20"
+   ]
+  },
+  {
+   "id": "k.791fb912a4",
+   "thema": "Zahlen und Regeln",
+   "frage": "In welchem Winkel bohren Sie die Löcher der Abalakov-Eissanduhr?",
+   "antwort": "Rund 60°, Abstand eine Schraubenlänge, die Kanäle treffen sich hinten. Schraube ab 19 cm. [ORTOVOX 14 ab 1:55](seil://clip/Tt9NWS5sgd0-115)",
+   "clips": [
+    "Tt9NWS5sgd0-115"
+   ]
+  },
+  {
+   "id": "k.7926320b51",
+   "thema": "Zahlen und Regeln",
+   "frage": "Welchen Abstand halten Personen am Fixseil mindestens?",
+   "antwort": "Mindestens 5 m. [#07 ab 6:37](seil://clip/fiR3RFjldiU-397)",
+   "clips": [
+    "fiR3RFjldiU-397"
+   ]
+  },
+  {
+   "id": "k.4e734b8ced",
+   "thema": "Zahlen und Regeln",
+   "frage": "Warum keine Seilklemme im Abstieg am Fixseil?",
+   "antwort": "Sie läuft nur in eine Richtung. Im Abstieg nur Prusik. [#07 ab 8:02](seil://clip/fiR3RFjldiU-482)",
+   "clips": [
+    "fiR3RFjldiU-482"
+   ]
+  },
+  {
+   "id": "k.ceefbc556c",
+   "thema": "Zahlen und Regeln",
+   "frage": "Wie dick muss eine Sanduhr an der dünnsten Stelle sein, und wie legen Sie die Schlinge?",
+   "antwort": "Mindestens 10 cm, rissfrei. Schlinge ringförmig um die Basis, nicht mit Ankerstich. [Alpinklettern #04 ab 8:19](seil://clip/EeTD4yigLcY-499)",
+   "clips": [
+    "EeTD4yigLcY-499"
+   ]
+  },
+  {
+   "id": "k.f740c12e3b",
+   "thema": "Zahlen und Regeln",
+   "frage": "Ab welchem Durchmesser taugt ein Baum als Fixpunkt?",
+   "antwort": "Lebend, ab rund 15 cm, möglichst tief mit Ankerstich abbinden. [Alpinklettern #04 ab 8:54](seil://clip/EeTD4yigLcY-534)",
+   "clips": [
+    "EeTD4yigLcY-534"
+   ]
+  },
+  {
+   "id": "k.117174fd3b",
+   "thema": "Zahlen und Regeln",
+   "frage": "Bis zu welcher Schwierigkeit geht laufendes Seil?",
+   "antwort": "Bis III+, gleiches Tempo, kein Schlappseil. [#08 ab 4:19](seil://clip/U5H3S9bx5OI-259)",
+   "clips": [
+    "U5H3S9bx5OI-259"
+   ]
+  },
+  {
+   "id": "k.acdbcdc66e",
+   "thema": "Zahlen und Regeln",
+   "frage": "Für wie viele Personen reicht die sitzende Pickelsicherung?",
+   "antwort": "Für 1 bis höchstens 2 Personen, Nachsteiger mit rund 3 m Abstand. [#07 ab 1:06](seil://clip/fiR3RFjldiU-66)",
+   "clips": [
+    "fiR3RFjldiU-66"
+   ]
+  },
+  {
+   "id": "k.1cad43d174",
+   "thema": "Zahlen und Regeln",
+   "frage": "Welche Nummer hat der Alpinnotruf in Österreich?",
+   "antwort": "140, Euro-Notruf 112.",
+   "clips": []
+  },
+  {
+   "id": "k.eb34f039c0",
+   "thema": "Fixpunkte",
+   "frage": "Welcher Fixpunkt ist im Firn erste Wahl?",
+   "antwort": "T-Anker. Alternativen: sitzende oder stehende Pickelsicherung, Schneesitz. [ORTOVOX 13 ab 0:37](seil://clip/AsGtTvFyoL4-37)",
+   "clips": [
+    "AsGtTvFyoL4-37"
+   ]
+  },
+  {
+   "id": "k.94473409fb",
+   "thema": "Fixpunkte",
+   "frage": "Welcher Fixpunkt ist im Eis erste Wahl?",
+   "antwort": "Zwei Eisschrauben, verbunden wie Bohrhaken (Reihenschaltung). [ORTOVOX 14 ab 1:35](seil://clip/Tt9NWS5sgd0-95)",
+   "clips": [
+    "Tt9NWS5sgd0-95"
+   ]
+  },
+  {
+   "id": "k.8bcd13f083",
+   "thema": "Fixpunkte",
+   "frage": "Welcher Stand ist Standard, sobald ein Bohrhaken da ist?",
+   "antwort": "Reihenverankerung mit weichem Auge: unterer Punkt trägt alles, oberer ist Hintersicherung. [Alpinklettern #04 ab 3:22](seil://clip/EeTD4yigLcY-202)",
+   "clips": [
+    "EeTD4yigLcY-202"
+   ]
+  },
+  {
+   "id": "k.55caccaf08",
+   "thema": "Fixpunkte",
+   "frage": "Welcher Stand passt an Normalhaken, Keilen und Friends ohne Bohrhaken?",
+   "antwort": "Fixierte Ausgleichsverankerung oder Südtiroler Stand. [Alpinklettern #04 ab 5:00](seil://clip/EeTD4yigLcY-300)",
+   "clips": [
+    "EeTD4yigLcY-300"
+   ]
+  },
+  {
+   "id": "k.8e476b47ac",
+   "thema": "Fixpunkte",
+   "frage": "Wann reicht ein einzelner Fixpunkt?",
+   "antwort": "Im Ausnahmefall bei einem sehr guten Punkt: Eisschraube in bestem Eis oder Bohrhaken auf Hochtour. Muss gut begründet sein. [#08 ab 4:00](seil://clip/U5H3S9bx5OI-240)",
+   "clips": [
+    "U5H3S9bx5OI-240"
+   ]
+  },
+  {
+   "id": "k.89f41040d8",
+   "thema": "Fixpunkte",
+   "frage": "Was ersetzt den Pickel beim T-Anker?",
+   "antwort": "Ski oder Rucksack. [ORTOVOX 13 ab 1:49](seil://clip/AsGtTvFyoL4-109)",
+   "clips": [
+    "AsGtTvFyoL4-109"
+   ]
+  },
+  {
+   "id": "k.80c04b2fd1",
+   "thema": "Fixseilraupe",
+   "frage": "Fixseilraupe in einem Satz?",
+   "antwort": "Seil oben (und bei Bedarf unten) fix festmachen, alle steigen mit Prusik oder Seilklemme einzeln daran entlang. [#07 ab 5:08](seil://clip/fiR3RFjldiU-308)",
+   "clips": [
+    "fiR3RFjldiU-308"
+   ]
+  },
+  {
+   "id": "k.f699469fab",
+   "thema": "Fixseilraupe",
+   "frage": "Ab welcher Gruppengröße lohnt sich die Fixseilraupe?",
+   "antwort": "Bei mehr als drei Personen im schweren Fels oder Eis. Bei zwei oder drei reicht Stand zu Stand.",
+   "clips": []
+  },
+  {
+   "id": "k.3556e6131d",
+   "thema": "Fixseilraupe",
+   "frage": "Kursvariante: wie wird das Seil fixiert?",
+   "antwort": "Oben Mastwurf in den Verschlusskarabiner am Fixpunkt, unten Mastwurf in einen unteren Fixpunkt, Seil gespannt wie ein Geländer. [Mastwurf ab 0:41](seil://clip/XPy-183IoPw-41)",
+   "clips": [
+    "XPy-183IoPw-41"
+   ]
+  },
+  {
+   "id": "k.21ec033114",
+   "thema": "Fixseilraupe",
+   "frage": "Kursvariante: wie kommt der Letzte hoch?",
+   "antwort": "Er löst den unteren Mastwurf, hängt sich mit Prusik ins Fixseil und steigt auf. Sein Prusik hält einen Sturz.",
+   "clips": []
+  },
+  {
+   "id": "k.9c63062295",
+   "thema": "Fixseilraupe",
+   "frage": "Alpenverein-Variante: wie wird das Seil oben fixiert?",
+   "antwort": "HMS am Fixpunkt, mit Schleifknoten abgebunden, Ende mit Spierenstich gesichert. Der Letzte wird mit der HMS nachgesichert. [#07 ab 5:29](seil://clip/fiR3RFjldiU-329)",
+   "clips": [
+    "fiR3RFjldiU-329"
+   ]
+  },
+  {
+   "id": "k.afccf8d126",
+   "thema": "Fixseilraupe",
+   "frage": "Wer geht im Abstieg am Fixseil als Letzter?",
+   "antwort": "Der Erfahrenste. Er baut oben ab und steigt ungesichert ab.",
+   "clips": []
+  },
+  {
+   "id": "k.541bde3e33",
+   "thema": "Spaltenbergung",
+   "frage": "Ab wie vielen Personen geht der Mannschaftszug?",
+   "antwort": "Ab 4 Personen, einfachste Methode. [#06 ab 0:53](seil://clip/jdpMW8D51BY-53)",
+   "clips": [
+    "jdpMW8D51BY-53"
+   ]
+  },
+  {
+   "id": "k.edc57b9101",
+   "thema": "Spaltenbergung",
+   "frage": "Was macht der Retter beim Mannschaftszug zuerst?",
+   "antwort": "Gesteckten Prusik mit 3-m-Reepschnur vor dem Anseilknoten, Enden in den Anseilring. Erst dann vom Anseilknoten lösen. [#06 ab 1:19](seil://clip/jdpMW8D51BY-79)",
+   "clips": [
+    "jdpMW8D51BY-79"
+   ]
+  },
+  {
+   "id": "k.55889d1bf5",
+   "thema": "Spaltenbergung",
+   "frage": "Lose Rolle: was baut der Retter, während der Schlussmann auf Zug bleibt?",
+   "antwort": "Einen T-Anker. [#06 ab 2:49](seil://clip/jdpMW8D51BY-169)",
+   "clips": [
+    "jdpMW8D51BY-169"
+   ]
+  },
+  {
+   "id": "k.bd0f284144",
+   "thema": "Spaltenbergung",
+   "frage": "Was ist in der 2er- und 3er-Seilschaft die erste Wahl beim Spaltensturz?",
+   "antwort": "Selbstrettung: Aufprusiken bis zum Rand, dann Münchhausentechnik über den Rand. [#06 ab 11:15](seil://clip/jdpMW8D51BY-675)",
+   "clips": [
+    "jdpMW8D51BY-675"
+   ]
+  },
+  {
+   "id": "k.cd51d8f5ee",
+   "thema": "Gehen und Risiken",
+   "frage": "Was ist die Haupttodesursache auf Hochtour?",
+   "antwort": "Der Absturz, nicht der Spaltensturz. Meist fehlende oder falsche Partnersicherung. [#01 ab 1:12](seil://clip/rRRJIK0hIxI-72)",
+   "clips": [
+    "rRRJIK0hIxI-72"
+   ]
+  },
+  {
+   "id": "k.e189aec3fb",
+   "thema": "Gehen und Risiken",
+   "frage": "Wann lösen Sie die Gletscherseilschaft auf?",
+   "antwort": "Sobald Absturz- oder Mitreißgefahr besteht. Dann anders sichern. [#01 ab 1:42](seil://clip/rRRJIK0hIxI-102)",
+   "clips": [
+    "rRRJIK0hIxI-102"
+   ]
+  },
+  {
+   "id": "k.7f7a0b5662",
+   "thema": "Gehen und Risiken",
+   "frage": "Sturz mit dem Pickel bremsen: was ist mit den Füßen?",
+   "antwort": "Füße in die Luft, sonst verhaken die Steigeisen und Sie überschlagen sich. [#04 ab 4:40](seil://clip/4IDn2r4MU5I-280)",
+   "clips": [
+    "4IDn2r4MU5I-280"
+   ]
+  },
+  {
+   "id": "k.8282e2fbb7",
+   "thema": "Gehen und Risiken",
+   "frage": "Welche Pickeltechnik bis rund 40°, welche von 40 bis 55°?",
+   "antwort": "Bis 40° Spazierstockpickel, von 40 bis 55° Stützpickel mit Frontalzacken. [#04 ab 3:05](seil://clip/4IDn2r4MU5I-185)",
+   "clips": [
+    "4IDn2r4MU5I-185"
+   ]
+  },
+  {
+   "id": "k.4ca232cb93",
+   "thema": "Gehen und Risiken",
+   "frage": "Wo liegt bei Wächten die Bruchlinie?",
+   "antwort": "Oft mehrere Meter hinter dem Rand. Großen Abstand halten. [#01 ab 3:00](seil://clip/rRRJIK0hIxI-180)",
+   "clips": [
+    "rRRJIK0hIxI-180"
+   ]
+  },
+  {
+   "id": "k.33e94a1dc5",
+   "thema": "Gehen und Risiken",
+   "frage": "Welche fünf Fragen stellen Sie vor jeder Tour?",
+   "antwort": "Wetter, Gruppe, Verhältnisse, Tour, Ausrüstung. [#02 ab 0:43](seil://clip/2ZYPTMF3-Go-43)",
+   "clips": [
+    "2ZYPTMF3-Go-43"
+   ]
+  },
+  {
+   "id": "k.8c2b738347",
+   "thema": "Gehen und Risiken",
+   "frage": "Das Erste-Hilfe-Set deckt vier Dinge ab. Welche?",
+   "antwort": "Alles, was blutet, was kalt ist, was heiß ist und was stark schmerzt.",
+   "clips": []
+  }
+ ],
+ "clips": [
+  {
+   "id": "2En4ZjqdOg0-133",
+   "video": "2En4ZjqdOg0",
+   "start": 133,
+   "abschnitt": "Schmetterlingsknoten",
+   "text": "Schnellere Variante über den Handrücken",
+   "notiz": "knoten",
+   "ort": "knoten.b7ffacc790"
+  },
+  {
+   "id": "2En4ZjqdOg0-43",
+   "video": "2En4ZjqdOg0",
+   "start": 43,
+   "abschnitt": "Schmetterlingsknoten",
+   "text": "Knüpfen",
+   "notiz": "knoten",
+   "ort": "knoten.b7ffacc790"
+  },
+  {
+   "id": "2En4ZjqdOg0-98",
+   "video": "2En4ZjqdOg0",
+   "start": 98,
+   "abschnitt": "Schmetterlingsknoten",
+   "text": "Je 1,5 m daneben",
+   "notiz": "knoten",
+   "ort": "knoten.b7ffacc790"
+  },
+  {
+   "id": "2ZYPTMF3-Go-100",
+   "video": "2ZYPTMF3-Go",
+   "start": 100,
+   "abschnitt": "Tourenplanung und Orientierung (#02)",
+   "text": "Verhältnisse",
+   "notiz": "technik",
+   "ort": "technik.1217d8e0f6.0"
+  },
+  {
+   "id": "2ZYPTMF3-Go-130",
+   "video": "2ZYPTMF3-Go",
+   "start": 130,
+   "abschnitt": "Tourenplanung und Orientierung (#02)",
+   "text": "Tour",
+   "notiz": "technik",
+   "ort": "technik.1217d8e0f6.0"
+  },
+  {
+   "id": "2ZYPTMF3-Go-156",
+   "video": "2ZYPTMF3-Go",
+   "start": 156,
+   "abschnitt": "Tourenplanung und Orientierung (#02)",
+   "text": "Ausrüstung",
+   "notiz": "technik",
+   "ort": "technik.1217d8e0f6.0"
+  },
+  {
+   "id": "2ZYPTMF3-Go-177",
+   "video": "2ZYPTMF3-Go",
+   "start": 177,
+   "abschnitt": "Tourenplanung und Orientierung (#02)",
+   "text": "Orientierung",
+   "notiz": "technik",
+   "ort": "technik.1217d8e0f6.0"
+  },
+  {
+   "id": "2ZYPTMF3-Go-43",
+   "video": "2ZYPTMF3-Go",
+   "start": 43,
+   "abschnitt": "Tourenplanung und Orientierung (#02)",
+   "text": "Fünf Fragen vor jeder Tour",
+   "notiz": "technik",
+   "ort": "technik.1217d8e0f6.0"
+  },
+  {
+   "id": "2ZYPTMF3-Go-49",
+   "video": "2ZYPTMF3-Go",
+   "start": 49,
+   "abschnitt": "Tourenplanung und Orientierung (#02)",
+   "text": "Wetter",
+   "notiz": "technik",
+   "ort": "technik.1217d8e0f6.0"
+  },
+  {
+   "id": "2ZYPTMF3-Go-86",
+   "video": "2ZYPTMF3-Go",
+   "start": 86,
+   "abschnitt": "Tourenplanung und Orientierung (#02)",
+   "text": "Gruppe",
+   "notiz": "technik",
+   "ort": "technik.1217d8e0f6.0"
+  },
+  {
+   "id": "2zEnouYS380-124",
+   "video": "2zEnouYS380",
+   "start": 124,
+   "abschnitt": "Bandschlingen-Klemmknoten",
+   "text": "Aufstieg am Fixseil",
+   "notiz": "knoten",
+   "ort": "knoten.60f6c059ba"
+  },
+  {
+   "id": "2zEnouYS380-156",
+   "video": "2zEnouYS380",
+   "start": 156,
+   "abschnitt": "Bandschlingen-Klemmknoten",
+   "text": "Körperflaschenzug für den Nachsteiger",
+   "notiz": "knoten",
+   "ort": "knoten.60f6c059ba"
+  },
+  {
+   "id": "2zEnouYS380-48",
+   "video": "2zEnouYS380",
+   "start": 48,
+   "abschnitt": "Bandschlingen-Klemmknoten",
+   "text": "Knüpfen",
+   "notiz": "knoten",
+   "ort": "knoten.60f6c059ba"
+  },
+  {
+   "id": "3ZL94gkSIbg-142",
+   "video": "3ZL94gkSIbg",
+   "start": 142,
+   "abschnitt": "Bulin",
+   "text": "Der einfache Bulin kann sich lösen",
+   "notiz": "knoten",
+   "ort": "knoten.460857b6be"
+  },
+  {
+   "id": "4IDn2r4MU5I-110",
+   "video": "4IDn2r4MU5I",
+   "start": 110,
+   "abschnitt": "Gehen in Firn und Eis (#04)",
+   "text": "Eis früh Steigeisen anziehen",
+   "notiz": "technik",
+   "ort": "technik.30e9a5deb5.0"
+  },
+  {
+   "id": "4IDn2r4MU5I-134",
+   "video": "4IDn2r4MU5I",
+   "start": 134,
+   "abschnitt": "Gehen in Firn und Eis (#04)",
+   "text": "Damit alle Zacken greifen",
+   "notiz": "technik",
+   "ort": "technik.30e9a5deb5.0"
+  },
+  {
+   "id": "4IDn2r4MU5I-164",
+   "video": "4IDn2r4MU5I",
+   "start": 164,
+   "abschnitt": "Gehen in Firn und Eis (#04)",
+   "text": "Frontalzackentechnik",
+   "notiz": "technik",
+   "ort": "technik.30e9a5deb5.0"
+  },
+  {
+   "id": "4IDn2r4MU5I-185",
+   "video": "4IDn2r4MU5I",
+   "start": 185,
+   "abschnitt": "Gehen in Firn und Eis (#04)",
+   "text": "Im tiefen Schnee Schaft tief einrammen",
+   "notiz": "technik",
+   "ort": "technik.30e9a5deb5.0"
+  },
+  {
+   "id": "4IDn2r4MU5I-218",
+   "video": "4IDn2r4MU5I",
+   "start": 218,
+   "abschnitt": "Gehen in Firn und Eis (#04)",
+   "text": "Zweite Hand stützt",
+   "notiz": "technik",
+   "ort": "technik.30e9a5deb5.0"
+  },
+  {
+   "id": "4IDn2r4MU5I-247",
+   "video": "4IDn2r4MU5I",
+   "start": 247,
+   "abschnitt": "Gehen in Firn und Eis (#04)",
+   "text": "Unter Zug nach unten hochsteigen",
+   "notiz": "technik",
+   "ort": "technik.30e9a5deb5.0"
+  },
+  {
+   "id": "4IDn2r4MU5I-28",
+   "video": "4IDn2r4MU5I",
+   "start": 28,
+   "abschnitt": "Gehen in Firn und Eis (#04)",
+   "text": "Flaches griffiges Eis",
+   "notiz": "technik",
+   "ort": "technik.30e9a5deb5.0"
+  },
+  {
+   "id": "4IDn2r4MU5I-280",
+   "video": "4IDn2r4MU5I",
+   "start": 280,
+   "abschnitt": "Gehen in Firn und Eis (#04)",
+   "text": "Sturz bremsen",
+   "notiz": "technik",
+   "ort": "technik.30e9a5deb5.0"
+  },
+  {
+   "id": "4IDn2r4MU5I-310",
+   "video": "4IDn2r4MU5I",
+   "start": 310,
+   "abschnitt": "Gehen in Firn und Eis (#04)",
+   "text": "Abstieg mit Steigeisen",
+   "notiz": "technik",
+   "ort": "technik.30e9a5deb5.0"
+  },
+  {
+   "id": "4IDn2r4MU5I-40",
+   "video": "4IDn2r4MU5I",
+   "start": 40,
+   "abschnitt": "Gehen in Firn und Eis (#04)",
+   "text": "Mäßig steil",
+   "notiz": "technik",
+   "ort": "technik.30e9a5deb5.0"
+  },
+  {
+   "id": "4IDn2r4MU5I-50",
+   "video": "4IDn2r4MU5I",
+   "start": 50,
+   "abschnitt": "Gehen in Firn und Eis (#04)",
+   "text": "Abstieg meist direkt in der Falllinie",
+   "notiz": "technik",
+   "ort": "technik.30e9a5deb5.0"
+  },
+  {
+   "id": "4IDn2r4MU5I-59",
+   "video": "4IDn2r4MU5I",
+   "start": 59,
+   "abschnitt": "Gehen in Firn und Eis (#04)",
+   "text": "Steil",
+   "notiz": "technik",
+   "ort": "technik.30e9a5deb5.0"
+  },
+  {
+   "id": "4IDn2r4MU5I-82",
+   "video": "4IDn2r4MU5I",
+   "start": 82,
+   "abschnitt": "Gehen in Firn und Eis (#04)",
+   "text": "Steile Querung",
+   "notiz": "technik",
+   "ort": "technik.30e9a5deb5.0"
+  },
+  {
+   "id": "4IDn2r4MU5I-96",
+   "video": "4IDn2r4MU5I",
+   "start": 96,
+   "abschnitt": "Gehen in Firn und Eis (#04)",
+   "text": "Harter Firn, kurze Stellen",
+   "notiz": "technik",
+   "ort": "technik.30e9a5deb5.0"
+  },
+  {
+   "id": "9ShNugKA6jA-113",
+   "video": "9ShNugKA6jA",
+   "start": 113,
+   "abschnitt": "Ankerstich",
+   "text": "Schlaghaken abbinden",
+   "notiz": "knoten",
+   "ort": "knoten.65f9db5d40"
+  },
+  {
+   "id": "9ShNugKA6jA-133",
+   "video": "9ShNugKA6jA",
+   "start": 133,
+   "abschnitt": "Ankerstich",
+   "text": "Bäume",
+   "notiz": "knoten",
+   "ort": "knoten.65f9db5d40"
+  },
+  {
+   "id": "9ShNugKA6jA-157",
+   "video": "9ShNugKA6jA",
+   "start": 157,
+   "abschnitt": "Ankerstich",
+   "text": "Selbstsicherungsschlinge am Gurt",
+   "notiz": "knoten",
+   "ort": "knoten.65f9db5d40"
+  },
+  {
+   "id": "9ShNugKA6jA-201",
+   "video": "9ShNugKA6jA",
+   "start": 201,
+   "abschnitt": "Ankerstich",
+   "text": "T-Anker",
+   "notiz": "knoten",
+   "ort": "knoten.65f9db5d40"
+  },
+  {
+   "id": "9ShNugKA6jA-267",
+   "video": "9ShNugKA6jA",
+   "start": 267,
+   "abschnitt": "Ankerstich",
+   "text": "Direkt in den Karabiner",
+   "notiz": "knoten",
+   "ort": "knoten.65f9db5d40"
+  },
+  {
+   "id": "9ShNugKA6jA-313",
+   "video": "9ShNugKA6jA",
+   "start": 313,
+   "abschnitt": "Ankerstich",
+   "text": "Südtiroler Stand",
+   "notiz": "knoten",
+   "ort": "knoten.65f9db5d40"
+  },
+  {
+   "id": "9ShNugKA6jA-34",
+   "video": "9ShNugKA6jA",
+   "start": 34,
+   "abschnitt": "Ankerstich",
+   "text": "Knüpfen",
+   "notiz": "knoten",
+   "ort": "knoten.65f9db5d40"
+  },
+  {
+   "id": "AsGtTvFyoL4-109",
+   "video": "AsGtTvFyoL4",
+   "start": 109,
+   "abschnitt": "Firn und Schnee",
+   "text": "Ersatz für den Pickel",
+   "notiz": "anker",
+   "ort": "anker.d7c8d43028.0"
+  },
+  {
+   "id": "AsGtTvFyoL4-11",
+   "video": "AsGtTvFyoL4",
+   "start": 11,
+   "abschnitt": "Grundsätze",
+   "text": "Im Fels am leichtesten",
+   "notiz": "anker",
+   "ort": "anker.2386fa9423.0"
+  },
+  {
+   "id": "AsGtTvFyoL4-123",
+   "video": "AsGtTvFyoL4",
+   "start": 123,
+   "abschnitt": "Firn und Schnee",
+   "text": "Zusätzlich kann man sich vor den T-Anker darauf stellen",
+   "notiz": "anker",
+   "ort": "anker.d7c8d43028.0"
+  },
+  {
+   "id": "AsGtTvFyoL4-149",
+   "video": "AsGtTvFyoL4",
+   "start": 149,
+   "abschnitt": "Firn und Schnee",
+   "text": "Eng nachsichern",
+   "notiz": "anker",
+   "ort": "anker.d7c8d43028.0"
+  },
+  {
+   "id": "AsGtTvFyoL4-189",
+   "video": "AsGtTvFyoL4",
+   "start": 189,
+   "abschnitt": "Grundsätze",
+   "text": "Sauber arbeiten",
+   "notiz": "anker",
+   "ort": "anker.2386fa9423.0"
+  },
+  {
+   "id": "AsGtTvFyoL4-37",
+   "video": "AsGtTvFyoL4",
+   "start": 37,
+   "abschnitt": "Firn und Schnee",
+   "text": "Mindestens 30 bis 40 cm",
+   "notiz": "anker",
+   "ort": "anker.d7c8d43028.0"
+  },
+  {
+   "id": "Bf1je4tz64U-172",
+   "video": "Bf1je4tz64U",
+   "start": 172,
+   "abschnitt": "Halbmastwurf (HMS)",
+   "text": "Schnellste Methode in Mehrseillängen",
+   "notiz": "knoten",
+   "ort": "knoten.7b14c4e46c"
+  },
+  {
+   "id": "Bf1je4tz64U-247",
+   "video": "Bf1je4tz64U",
+   "start": 247,
+   "abschnitt": "Halbmastwurf (HMS)",
+   "text": "Ablassen",
+   "notiz": "knoten",
+   "ort": "knoten.7b14c4e46c"
+  },
+  {
+   "id": "Bf1je4tz64U-52",
+   "video": "Bf1je4tz64U",
+   "start": 52,
+   "abschnitt": "Halbmastwurf (HMS)",
+   "text": "Knüpfen",
+   "notiz": "knoten",
+   "ort": "knoten.7b14c4e46c"
+  },
+  {
+   "id": "Bf1je4tz64U-95",
+   "video": "Bf1je4tz64U",
+   "start": 95,
+   "abschnitt": "Halbmastwurf (HMS)",
+   "text": "Einhändig",
+   "notiz": "knoten",
+   "ort": "knoten.7b14c4e46c"
+  },
+  {
+   "id": "CDid98Vh_sM-18",
+   "video": "CDid98Vh_sM",
+   "start": 18,
+   "abschnitt": "Ablauf im Aufstieg",
+   "text": "Climbing Tech Tips",
+   "notiz": "fixseil",
+   "ort": "fixseil.0772443d99.0"
+  },
+  {
+   "id": "CDid98Vh_sM-66",
+   "video": "CDid98Vh_sM",
+   "start": 66,
+   "abschnitt": "Ablauf im Aufstieg",
+   "text": "Damit kein Schlappseil entsteht",
+   "notiz": "fixseil",
+   "ort": "fixseil.0772443d99.0"
+  },
+  {
+   "id": "EeTD4yigLcY-109",
+   "video": "EeTD4yigLcY",
+   "start": 109,
+   "abschnitt": "Fels",
+   "text": "Klemmkeile und Friends",
+   "notiz": "anker",
+   "ort": "anker.ad346b7b53.0"
+  },
+  {
+   "id": "EeTD4yigLcY-202",
+   "video": "EeTD4yigLcY",
+   "start": 202,
+   "abschnitt": "Fels",
+   "text": "Prinzip",
+   "notiz": "anker",
+   "ort": "anker.ad346b7b53.0"
+  },
+  {
+   "id": "EeTD4yigLcY-241",
+   "video": "EeTD4yigLcY",
+   "start": 241,
+   "abschnitt": "Fels",
+   "text": "Am Stand",
+   "notiz": "anker",
+   "ort": "anker.ad346b7b53.0"
+  },
+  {
+   "id": "EeTD4yigLcY-27",
+   "video": "EeTD4yigLcY",
+   "start": 27,
+   "abschnitt": "Fels",
+   "text": "Bohrhaken",
+   "notiz": "anker",
+   "ort": "anker.ad346b7b53.0"
+  },
+  {
+   "id": "EeTD4yigLcY-300",
+   "video": "EeTD4yigLcY",
+   "start": 300,
+   "abschnitt": "Fels",
+   "text": "Zentralpunkt mit Sackstichschlinge",
+   "notiz": "anker",
+   "ort": "anker.ad346b7b53.0"
+  },
+  {
+   "id": "EeTD4yigLcY-371",
+   "video": "EeTD4yigLcY",
+   "start": 371,
+   "abschnitt": "Grundsätze",
+   "text": "Besser spitz",
+   "notiz": "anker",
+   "ort": "anker.2386fa9423.0"
+  },
+  {
+   "id": "EeTD4yigLcY-388",
+   "video": "EeTD4yigLcY",
+   "start": 388,
+   "abschnitt": "Fels",
+   "text": "Ankerstich im Zentralkarabiner",
+   "notiz": "anker",
+   "ort": "anker.ad346b7b53.0"
+  },
+  {
+   "id": "EeTD4yigLcY-463",
+   "video": "EeTD4yigLcY",
+   "start": 463,
+   "abschnitt": "Grundsätze",
+   "text": "Ein Stand an nur einem Fixpunkt muss gut begründet sein",
+   "notiz": "anker",
+   "ort": "anker.2386fa9423.0"
+  },
+  {
+   "id": "EeTD4yigLcY-470",
+   "video": "EeTD4yigLcY",
+   "start": 470,
+   "abschnitt": "Fels",
+   "text": "Felskopf und Felsblock",
+   "notiz": "anker",
+   "ort": "anker.ad346b7b53.0"
+  },
+  {
+   "id": "EeTD4yigLcY-499",
+   "video": "EeTD4yigLcY",
+   "start": 499,
+   "abschnitt": "Fels",
+   "text": "Sanduhr",
+   "notiz": "anker",
+   "ort": "anker.ad346b7b53.0"
+  },
+  {
+   "id": "EeTD4yigLcY-534",
+   "video": "EeTD4yigLcY",
+   "start": 534,
+   "abschnitt": "Fels",
+   "text": "Baum",
+   "notiz": "anker",
+   "ort": "anker.ad346b7b53.0"
+  },
+  {
+   "id": "EeTD4yigLcY-559",
+   "video": "EeTD4yigLcY",
+   "start": 559,
+   "abschnitt": "Fels",
+   "text": "Baum",
+   "notiz": "anker",
+   "ort": "anker.ad346b7b53.0"
+  },
+  {
+   "id": "EeTD4yigLcY-78",
+   "video": "EeTD4yigLcY",
+   "start": 78,
+   "abschnitt": "Fels",
+   "text": "Normalhaken (Schlaghaken)",
+   "notiz": "anker",
+   "ort": "anker.ad346b7b53.0"
+  },
+  {
+   "id": "JuEqVxLKUtM-138",
+   "video": "JuEqVxLKUtM",
+   "start": 138,
+   "abschnitt": "Weiches Auge",
+   "text": "Weiches Auge immer am unteren Haken",
+   "notiz": "knoten",
+   "ort": "knoten.591488b73c"
+  },
+  {
+   "id": "JuEqVxLKUtM-53",
+   "video": "JuEqVxLKUtM",
+   "start": 53,
+   "abschnitt": "Weiches Auge",
+   "text": "Knüpfen",
+   "notiz": "knoten",
+   "ort": "knoten.591488b73c"
+  },
+  {
+   "id": "LZ6Z9tLVVlY-40",
+   "video": "LZ6Z9tLVVlY",
+   "start": 40,
+   "abschnitt": "Weberknoten",
+   "text": "Knüpfen",
+   "notiz": "knoten",
+   "ort": "knoten.b1dc29e3ae"
+  },
+  {
+   "id": "LZ6Z9tLVVlY-99",
+   "video": "LZ6Z9tLVVlY",
+   "start": 99,
+   "abschnitt": "Weberknoten",
+   "text": "Seilpuppe am Rücken fixieren",
+   "notiz": "knoten",
+   "ort": "knoten.b1dc29e3ae"
+  },
+  {
+   "id": "Tt9NWS5sgd0-115",
+   "video": "Tt9NWS5sgd0",
+   "start": 115,
+   "abschnitt": "Eis",
+   "text": "Lange Eisschraube im 60°-Winkel eindrehen",
+   "notiz": "anker",
+   "ort": "anker.ad04a516ba.0"
+  },
+  {
+   "id": "Tt9NWS5sgd0-163",
+   "video": "Tt9NWS5sgd0",
+   "start": 163,
+   "abschnitt": "Eis",
+   "text": "Mit Sackstich verbinden",
+   "notiz": "anker",
+   "ort": "anker.ad04a516ba.0"
+  },
+  {
+   "id": "Tt9NWS5sgd0-20",
+   "video": "Tt9NWS5sgd0",
+   "start": 20,
+   "abschnitt": "Eis",
+   "text": "Morsches Eis wegkratzen bis ins kompakte Eis",
+   "notiz": "anker",
+   "ort": "anker.ad04a516ba.0"
+  },
+  {
+   "id": "Tt9NWS5sgd0-95",
+   "video": "Tt9NWS5sgd0",
+   "start": 95,
+   "abschnitt": "Grundsätze",
+   "text": "Bohrhaken auf Hochtour) reicht im Ausnahmefall",
+   "notiz": "anker",
+   "ort": "anker.2386fa9423.0"
+  },
+  {
+   "id": "U5H3S9bx5OI-116",
+   "video": "U5H3S9bx5OI",
+   "start": 116,
+   "abschnitt": "Sicherung im Fels (#08)",
+   "text": "Seiltransport",
+   "notiz": "technik",
+   "ort": "technik.f68e68d3f8.0"
+  },
+  {
+   "id": "U5H3S9bx5OI-130",
+   "video": "U5H3S9bx5OI",
+   "start": 130,
+   "abschnitt": "Sicherung im Fels (#08)",
+   "text": "Seiltransport",
+   "notiz": "technik",
+   "ort": "technik.f68e68d3f8.0"
+  },
+  {
+   "id": "U5H3S9bx5OI-160",
+   "video": "U5H3S9bx5OI",
+   "start": 160,
+   "abschnitt": "Fels",
+   "text": "Felskopf und Felsblock",
+   "notiz": "anker",
+   "ort": "anker.ad346b7b53.0"
+  },
+  {
+   "id": "U5H3S9bx5OI-201",
+   "video": "U5H3S9bx5OI",
+   "start": 201,
+   "abschnitt": "Fels",
+   "text": "Nachsteiger mit HMS",
+   "notiz": "anker",
+   "ort": "anker.ad346b7b53.0"
+  },
+  {
+   "id": "U5H3S9bx5OI-240",
+   "video": "U5H3S9bx5OI",
+   "start": 240,
+   "abschnitt": "Grundsätze",
+   "text": "",
+   "notiz": "anker",
+   "ort": "anker.2386fa9423.0"
+  },
+  {
+   "id": "U5H3S9bx5OI-259",
+   "video": "U5H3S9bx5OI",
+   "start": 259,
+   "abschnitt": "Sicherung im Fels (#08)",
+   "text": "Laufendes Seil",
+   "notiz": "technik",
+   "ort": "technik.f68e68d3f8.0"
+  },
+  {
+   "id": "U5H3S9bx5OI-304",
+   "video": "U5H3S9bx5OI",
+   "start": 304,
+   "abschnitt": "Sicherung im Fels (#08)",
+   "text": "Standplatzsicherung",
+   "notiz": "technik",
+   "ort": "technik.f68e68d3f8.0"
+  },
+  {
+   "id": "U5H3S9bx5OI-38",
+   "video": "U5H3S9bx5OI",
+   "start": 38,
+   "abschnitt": "Sicherung im Fels (#08)",
+   "text": "Umbinden am Grat",
+   "notiz": "technik",
+   "ort": "technik.f68e68d3f8.0"
+  },
+  {
+   "id": "U5H3S9bx5OI-46",
+   "video": "U5H3S9bx5OI",
+   "start": 46,
+   "abschnitt": "Sicherung im Fels (#08)",
+   "text": "Umbinden am Grat",
+   "notiz": "technik",
+   "ort": "technik.f68e68d3f8.0"
+  },
+  {
+   "id": "U5H3S9bx5OI-83",
+   "video": "U5H3S9bx5OI",
+   "start": 83,
+   "abschnitt": "Sicherung im Fels (#08)",
+   "text": "Seilverkürzung",
+   "notiz": "technik",
+   "ort": "technik.f68e68d3f8.0"
+  },
+  {
+   "id": "XPy-183IoPw-153",
+   "video": "XPy-183IoPw",
+   "start": 153,
+   "abschnitt": "Mastwurf",
+   "text": "Links",
+   "notiz": "knoten",
+   "ort": "knoten.9b2e5dcc91"
+  },
+  {
+   "id": "XPy-183IoPw-195",
+   "video": "XPy-183IoPw",
+   "start": 195,
+   "abschnitt": "Mastwurf",
+   "text": "Selbstsicherung am Stand",
+   "notiz": "knoten",
+   "ort": "knoten.9b2e5dcc91"
+  },
+  {
+   "id": "XPy-183IoPw-41",
+   "video": "XPy-183IoPw",
+   "start": 41,
+   "abschnitt": "Mastwurf",
+   "text": "Knüpfen",
+   "notiz": "knoten",
+   "ort": "knoten.9b2e5dcc91"
+  },
+  {
+   "id": "XPy-183IoPw-88",
+   "video": "XPy-183IoPw",
+   "start": 88,
+   "abschnitt": "Mastwurf",
+   "text": "Einhändig rechts",
+   "notiz": "knoten",
+   "ort": "knoten.9b2e5dcc91"
+  },
+  {
+   "id": "fDnzlWWHpTE-216",
+   "video": "fDnzlWWHpTE",
+   "start": 216,
+   "abschnitt": "Achterknoten",
+   "text": "Achterschlinge",
+   "notiz": "knoten",
+   "ort": "knoten.707868e631"
+  },
+  {
+   "id": "fDnzlWWHpTE-274",
+   "video": "fDnzlWWHpTE",
+   "start": 274,
+   "abschnitt": "Achterknoten",
+   "text": "Gletscher",
+   "notiz": "knoten",
+   "ort": "knoten.707868e631"
+  },
+  {
+   "id": "fDnzlWWHpTE-70",
+   "video": "fDnzlWWHpTE",
+   "start": 70,
+   "abschnitt": "Achterknoten",
+   "text": "Einfacher Achter",
+   "notiz": "knoten",
+   "ort": "knoten.707868e631"
+  },
+  {
+   "id": "fDnzlWWHpTE-97",
+   "video": "fDnzlWWHpTE",
+   "start": 97,
+   "abschnitt": "Achterknoten",
+   "text": "Gesteckter Achter",
+   "notiz": "knoten",
+   "ort": "knoten.707868e631"
+  },
+  {
+   "id": "fiR3RFjldiU-166",
+   "video": "fiR3RFjldiU",
+   "start": 166,
+   "abschnitt": "Firn und Schnee",
+   "text": "Auf den Pickel stellen",
+   "notiz": "anker",
+   "ort": "anker.d7c8d43028.0"
+  },
+  {
+   "id": "fiR3RFjldiU-234",
+   "video": "fiR3RFjldiU",
+   "start": 234,
+   "abschnitt": "Ablauf im Aufstieg",
+   "text": "Baut oben einen soliden Fixpunkt",
+   "notiz": "fixseil",
+   "ort": "fixseil.0772443d99.0"
+  },
+  {
+   "id": "fiR3RFjldiU-250",
+   "video": "fiR3RFjldiU",
+   "start": 250,
+   "abschnitt": "Firn und Schnee",
+   "text": "Vor dem Pickel nichts weggraben",
+   "notiz": "anker",
+   "ort": "anker.d7c8d43028.0"
+  },
+  {
+   "id": "fiR3RFjldiU-308",
+   "video": "fiR3RFjldiU",
+   "start": 308,
+   "abschnitt": "Wann",
+   "text": "Über die mehrere Personen müssen",
+   "notiz": "fixseil",
+   "ort": "fixseil.9d17049b93.0"
+  },
+  {
+   "id": "fiR3RFjldiU-329",
+   "video": "fiR3RFjldiU",
+   "start": 329,
+   "abschnitt": "Schleifknoten (nicht in der Reihe)",
+   "text": "Lastübergabe bei der Rettung",
+   "notiz": "knoten",
+   "ort": "knoten.723c9f2e5f"
+  },
+  {
+   "id": "fiR3RFjldiU-365",
+   "video": "fiR3RFjldiU",
+   "start": 365,
+   "abschnitt": "Ablauf im Aufstieg",
+   "text": "Damit das Fixseil nicht durchhängt",
+   "notiz": "fixseil",
+   "ort": "fixseil.0772443d99.0"
+  },
+  {
+   "id": "fiR3RFjldiU-370",
+   "video": "fiR3RFjldiU",
+   "start": 370,
+   "abschnitt": "Ablauf im Aufstieg",
+   "text": "Lose Enden mit Sackstichschlinge sichern",
+   "notiz": "fixseil",
+   "ort": "fixseil.0772443d99.0"
+  },
+  {
+   "id": "fiR3RFjldiU-397",
+   "video": "fiR3RFjldiU",
+   "start": 397,
+   "abschnitt": "Ablauf im Aufstieg",
+   "text": "Abstand zwischen den Personen mindestens 5 m",
+   "notiz": "fixseil",
+   "ort": "fixseil.0772443d99.0"
+  },
+  {
+   "id": "fiR3RFjldiU-418",
+   "video": "fiR3RFjldiU",
+   "start": 418,
+   "abschnitt": "Ablauf im Aufstieg",
+   "text": "Letzten mit HMS nachholen",
+   "notiz": "fixseil",
+   "ort": "fixseil.0772443d99.0"
+  },
+  {
+   "id": "fiR3RFjldiU-444",
+   "video": "fiR3RFjldiU",
+   "start": 444,
+   "abschnitt": "Variante A: HMS mit Schleifknoten (Alpenverein #07)",
+   "text": "Bequemer",
+   "notiz": "fixseil",
+   "ort": "fixseil.cca2ee197a.0"
+  },
+  {
+   "id": "fiR3RFjldiU-45",
+   "video": "fiR3RFjldiU",
+   "start": 45,
+   "abschnitt": "Sicherung in Firn und Eis (#07)",
+   "text": "Klassischer Pickel mit geradem Schaft ab 55 cm ist …",
+   "notiz": "technik",
+   "ort": "technik.00f4140adf.0"
+  },
+  {
+   "id": "fiR3RFjldiU-460",
+   "video": "fiR3RFjldiU",
+   "start": 460,
+   "abschnitt": "Ablauf im Abstieg",
+   "text": "Unten hält der Erste das Seil auf Spannung",
+   "notiz": "fixseil",
+   "ort": "fixseil.27a5521fb0.0"
+  },
+  {
+   "id": "fiR3RFjldiU-482",
+   "video": "fiR3RFjldiU",
+   "start": 482,
+   "abschnitt": "Ablauf im Abstieg",
+   "text": "Sie läuft nur in eine Richtung",
+   "notiz": "fixseil",
+   "ort": "fixseil.27a5521fb0.0"
+  },
+  {
+   "id": "fiR3RFjldiU-495",
+   "video": "fiR3RFjldiU",
+   "start": 495,
+   "abschnitt": "Wann",
+   "text": "Weil der Aufbau Zeit kostet",
+   "notiz": "fixseil",
+   "ort": "fixseil.9d17049b93.0"
+  },
+  {
+   "id": "fiR3RFjldiU-529",
+   "video": "fiR3RFjldiU",
+   "start": 529,
+   "abschnitt": "Eis",
+   "text": "Länge auf Hochtour 17 bis 19 cm",
+   "notiz": "anker",
+   "ort": "anker.ad04a516ba.0"
+  },
+  {
+   "id": "fiR3RFjldiU-553",
+   "video": "fiR3RFjldiU",
+   "start": 553,
+   "abschnitt": "Sicherung in Firn und Eis (#07)",
+   "text": "Spätestens beim Erreichen des Tiblocs baut der Erste …",
+   "notiz": "technik",
+   "ort": "technik.00f4140adf.0"
+  },
+  {
+   "id": "fiR3RFjldiU-621",
+   "video": "fiR3RFjldiU",
+   "start": 621,
+   "abschnitt": "Eis",
+   "text": "Alpenverein-Version mit Schraube ab 19 cm",
+   "notiz": "anker",
+   "ort": "anker.ad04a516ba.0"
+  },
+  {
+   "id": "fiR3RFjldiU-66",
+   "video": "fiR3RFjldiU",
+   "start": 66,
+   "abschnitt": "Firn und Schnee",
+   "text": "Davor setzen",
+   "notiz": "anker",
+   "ort": "anker.d7c8d43028.0"
+  },
+  {
+   "id": "jdpMW8D51BY-1054",
+   "video": "jdpMW8D51BY",
+   "start": 1054,
+   "abschnitt": "Gardaklemme (nicht in der Reihe)",
+   "text": "Selbstrettung ohne Seilklemme (Münchhausentechnik)",
+   "notiz": "knoten",
+   "ort": "knoten.b9098a6643"
+  },
+  {
+   "id": "jdpMW8D51BY-1117",
+   "video": "jdpMW8D51BY",
+   "start": 1117,
+   "abschnitt": "Spaltenbergung (#06)",
+   "text": "Beim Aufprusiken",
+   "notiz": "technik",
+   "ort": "technik.fc7bb1b9d5.0"
+  },
+  {
+   "id": "jdpMW8D51BY-117",
+   "video": "jdpMW8D51BY",
+   "start": 117,
+   "abschnitt": "Spaltenbergung (#06)",
+   "text": "Unkoordiniertes Ziehen kann den Gestürzten verletzen",
+   "notiz": "technik",
+   "ort": "technik.fc7bb1b9d5.0"
+  },
+  {
+   "id": "jdpMW8D51BY-1225",
+   "video": "jdpMW8D51BY",
+   "start": 1225,
+   "abschnitt": "Spaltenbergung (#06)",
+   "text": "Nahe am Rand",
+   "notiz": "technik",
+   "ort": "technik.fc7bb1b9d5.0"
+  },
+  {
+   "id": "jdpMW8D51BY-152",
+   "video": "jdpMW8D51BY",
+   "start": 152,
+   "abschnitt": "Spaltenbergung (#06)",
+   "text": "Einfacher Flaschenzug",
+   "notiz": "technik",
+   "ort": "technik.fc7bb1b9d5.0"
+  },
+  {
+   "id": "jdpMW8D51BY-169",
+   "video": "jdpMW8D51BY",
+   "start": 169,
+   "abschnitt": "Spaltenbergung (#06)",
+   "text": "Retter baut T-Anker",
+   "notiz": "technik",
+   "ort": "technik.fc7bb1b9d5.0"
+  },
+  {
+   "id": "jdpMW8D51BY-201",
+   "video": "jdpMW8D51BY",
+   "start": 201,
+   "abschnitt": "Spaltenbergung (#06)",
+   "text": "Last langsam übergeben",
+   "notiz": "technik",
+   "ort": "technik.fc7bb1b9d5.0"
+  },
+  {
+   "id": "jdpMW8D51BY-233",
+   "video": "jdpMW8D51BY",
+   "start": 233,
+   "abschnitt": "Spaltenbergung (#06)",
+   "text": "Kommt zum Anker",
+   "notiz": "technik",
+   "ort": "technik.fc7bb1b9d5.0"
+  },
+  {
+   "id": "jdpMW8D51BY-285",
+   "video": "jdpMW8D51BY",
+   "start": 285,
+   "abschnitt": "Spaltenbergung (#06)",
+   "text": "Lehnt sich als Backup nach hinten",
+   "notiz": "technik",
+   "ort": "technik.fc7bb1b9d5.0"
+  },
+  {
+   "id": "jdpMW8D51BY-347",
+   "video": "jdpMW8D51BY",
+   "start": 347,
+   "abschnitt": "Spaltenbergung (#06)",
+   "text": "Variante Seilrollenklemme",
+   "notiz": "technik",
+   "ort": "technik.fc7bb1b9d5.0"
+  },
+  {
+   "id": "jdpMW8D51BY-36",
+   "video": "jdpMW8D51BY",
+   "start": 36,
+   "abschnitt": "Spaltenbergung (#06)",
+   "text": "Wenn die Rettung scheitert oder jemand verletzt ist …",
+   "notiz": "technik",
+   "ort": "technik.fc7bb1b9d5.0"
+  },
+  {
+   "id": "jdpMW8D51BY-415",
+   "video": "jdpMW8D51BY",
+   "start": 415,
+   "abschnitt": "Spaltenbergung (#06)",
+   "text": "Der Strang zum Anker blockiert",
+   "notiz": "technik",
+   "ort": "technik.fc7bb1b9d5.0"
+  },
+  {
+   "id": "jdpMW8D51BY-461",
+   "video": "jdpMW8D51BY",
+   "start": 461,
+   "abschnitt": "Spaltenbergung (#06)",
+   "text": "Der Gestürzte zieht am eigenen Seil mit",
+   "notiz": "technik",
+   "ort": "technik.fc7bb1b9d5.0"
+  },
+  {
+   "id": "jdpMW8D51BY-498",
+   "video": "jdpMW8D51BY",
+   "start": 498,
+   "abschnitt": "Spaltenbergung (#06)",
+   "text": "Loser Verschlusskarabiner hinab",
+   "notiz": "technik",
+   "ort": "technik.fc7bb1b9d5.0"
+  },
+  {
+   "id": "jdpMW8D51BY-53",
+   "video": "jdpMW8D51BY",
+   "start": 53,
+   "abschnitt": "Spaltenbergung (#06)",
+   "text": "Einfachste Methode",
+   "notiz": "technik",
+   "ort": "technik.fc7bb1b9d5.0"
+  },
+  {
+   "id": "jdpMW8D51BY-592",
+   "video": "jdpMW8D51BY",
+   "start": 592,
+   "abschnitt": "Spaltenbergung (#06)",
+   "text": "Rücklaufsperre mit gefädeltem Prusik auf dem Strang aus …",
+   "notiz": "technik",
+   "ort": "technik.fc7bb1b9d5.0"
+  },
+  {
+   "id": "jdpMW8D51BY-675",
+   "video": "jdpMW8D51BY",
+   "start": 675,
+   "abschnitt": "Spaltenbergung (#06)",
+   "text": "Erste Wahl",
+   "notiz": "technik",
+   "ort": "technik.fc7bb1b9d5.0"
+  },
+  {
+   "id": "jdpMW8D51BY-696",
+   "video": "jdpMW8D51BY",
+   "start": 696,
+   "abschnitt": "Spaltenbergung (#06)",
+   "text": "Mit Seilklemmen",
+   "notiz": "technik",
+   "ort": "technik.fc7bb1b9d5.0"
+  },
+  {
+   "id": "jdpMW8D51BY-758",
+   "video": "jdpMW8D51BY",
+   "start": 758,
+   "abschnitt": "Spaltenbergung (#06)",
+   "text": "Umbau Münchhausen",
+   "notiz": "technik",
+   "ort": "technik.fc7bb1b9d5.0"
+  },
+  {
+   "id": "jdpMW8D51BY-79",
+   "video": "jdpMW8D51BY",
+   "start": 79,
+   "abschnitt": "Spaltenbergung (#06)",
+   "text": "Prusik etwa armlang",
+   "notiz": "technik",
+   "ort": "technik.fc7bb1b9d5.0"
+  },
+  {
+   "id": "jdpMW8D51BY-815",
+   "video": "jdpMW8D51BY",
+   "start": 815,
+   "abschnitt": "Spaltenbergung (#06)",
+   "text": "Knoten lösen",
+   "notiz": "technik",
+   "ort": "technik.fc7bb1b9d5.0"
+  },
+  {
+   "id": "jdpMW8D51BY-892",
+   "video": "jdpMW8D51BY",
+   "start": 892,
+   "abschnitt": "Spaltenbergung (#06)",
+   "text": "120-cm-Schlinge als Trittschlinge in den Bremsknoten",
+   "notiz": "technik",
+   "ort": "technik.fc7bb1b9d5.0"
+  },
+  {
+   "id": "jdpMW8D51BY-965",
+   "video": "jdpMW8D51BY",
+   "start": 965,
+   "abschnitt": "Spaltenbergung (#06)",
+   "text": "Zweite 3-m-Reepschnur als Trittschlinge",
+   "notiz": "technik",
+   "ort": "technik.fc7bb1b9d5.0"
+  },
+  {
+   "id": "k91mLcghznI-162",
+   "video": "k91mLcghznI",
+   "start": 162,
+   "abschnitt": "Prusik",
+   "text": "Absturzsicherung beim Abseilen mit Kurzprusik",
+   "notiz": "knoten",
+   "ort": "knoten.bc875efd24"
+  },
+  {
+   "id": "k91mLcghznI-190",
+   "video": "k91mLcghznI",
+   "start": 190,
+   "abschnitt": "Prusik",
+   "text": "Selbstsicherung bei der Spaltenrettung",
+   "notiz": "knoten",
+   "ort": "knoten.bc875efd24"
+  },
+  {
+   "id": "k91mLcghznI-218",
+   "video": "k91mLcghznI",
+   "start": 218,
+   "abschnitt": "Prusik",
+   "text": "Gefädelter Prusik",
+   "notiz": "knoten",
+   "ort": "knoten.bc875efd24"
+  },
+  {
+   "id": "k91mLcghznI-288",
+   "video": "k91mLcghznI",
+   "start": 288,
+   "abschnitt": "Prusik",
+   "text": "Gefädelter Prusik",
+   "notiz": "knoten",
+   "ort": "knoten.bc875efd24"
+  },
+  {
+   "id": "k91mLcghznI-37",
+   "video": "k91mLcghznI",
+   "start": 37,
+   "abschnitt": "Prusik",
+   "text": "Knüpfen",
+   "notiz": "knoten",
+   "ort": "knoten.bc875efd24"
+  },
+  {
+   "id": "k91mLcghznI-97",
+   "video": "k91mLcghznI",
+   "start": 97,
+   "abschnitt": "Prusik",
+   "text": "Aufprusiken mit zwei 3-m-Reepschnüren",
+   "notiz": "knoten",
+   "ort": "knoten.bc875efd24"
+  },
+  {
+   "id": "kXNC59rplPw-104",
+   "video": "kXNC59rplPw",
+   "start": 104,
+   "abschnitt": "Gletscherseilschaft (#05)",
+   "text": "Seilabstand 8, 10, 12",
+   "notiz": "technik",
+   "ort": "technik.d093794aba.0"
+  },
+  {
+   "id": "kXNC59rplPw-125",
+   "video": "kXNC59rplPw",
+   "start": 125,
+   "abschnitt": "Gletscherseilschaft (#05)",
+   "text": "Bei 2er- und 3er-Seilschaften",
+   "notiz": "technik",
+   "ort": "technik.d093794aba.0"
+  },
+  {
+   "id": "kXNC59rplPw-146",
+   "video": "kXNC59rplPw",
+   "start": 146,
+   "abschnitt": "Gletscherseilschaft (#05)",
+   "text": "Letzter im Rucksack",
+   "notiz": "technik",
+   "ort": "technik.d093794aba.0"
+  },
+  {
+   "id": "kXNC59rplPw-153",
+   "video": "kXNC59rplPw",
+   "start": 153,
+   "abschnitt": "Gletscherseilschaft (#05)",
+   "text": "Ab 6 Personen",
+   "notiz": "technik",
+   "ort": "technik.d093794aba.0"
+  },
+  {
+   "id": "kXNC59rplPw-31",
+   "video": "kXNC59rplPw",
+   "start": 31,
+   "abschnitt": "Gletscherseilschaft (#05)",
+   "text": "Auf schneebedeckten Gletschern immer anseilen",
+   "notiz": "technik",
+   "ort": "technik.d093794aba.0"
+  },
+  {
+   "id": "kXNC59rplPw-51",
+   "video": "kXNC59rplPw",
+   "start": 51,
+   "abschnitt": "Gletscherseilschaft (#05)",
+   "text": "Weniger Personen heißt mehr Mitreißgefahr",
+   "notiz": "technik",
+   "ort": "technik.d093794aba.0"
+  },
+  {
+   "id": "kXNC59rplPw-68",
+   "video": "kXNC59rplPw",
+   "start": 68,
+   "abschnitt": "Gletscherseilschaft (#05)",
+   "text": "Seildisziplin",
+   "notiz": "technik",
+   "ort": "technik.d093794aba.0"
+  },
+  {
+   "id": "kXNC59rplPw-81",
+   "video": "kXNC59rplPw",
+   "start": 81,
+   "abschnitt": "Gletscherseilschaft (#05)",
+   "text": "Einbinden",
+   "notiz": "technik",
+   "ort": "technik.d093794aba.0"
+  },
+  {
+   "id": "lcz8ZhYnLLo-232",
+   "video": "lcz8ZhYnLLo",
+   "start": 232,
+   "abschnitt": "Gardaklemme (nicht in der Reihe)",
+   "text": "",
+   "notiz": "knoten",
+   "ort": "knoten.b9098a6643"
+  },
+  {
+   "id": "rRRJIK0hIxI-102",
+   "video": "rRRJIK0hIxI",
+   "start": 102,
+   "abschnitt": "Risiken kennen (#01)",
+   "text": "Anders sichern",
+   "notiz": "technik",
+   "ort": "technik.08f70aefc8.0"
+  },
+  {
+   "id": "rRRJIK0hIxI-117",
+   "video": "rRRJIK0hIxI",
+   "start": 117,
+   "abschnitt": "Risiken kennen (#01)",
+   "text": "Schlechte Planung",
+   "notiz": "technik",
+   "ort": "technik.08f70aefc8.0"
+  },
+  {
+   "id": "rRRJIK0hIxI-147",
+   "video": "rRRJIK0hIxI",
+   "start": 147,
+   "abschnitt": "Risiken kennen (#01)",
+   "text": "Neuschnee nach Kaltfront",
+   "notiz": "technik",
+   "ort": "technik.08f70aefc8.0"
+  },
+  {
+   "id": "rRRJIK0hIxI-180",
+   "video": "rRRJIK0hIxI",
+   "start": 180,
+   "abschnitt": "Risiken kennen (#01)",
+   "text": "Wächten",
+   "notiz": "technik",
+   "ort": "technik.08f70aefc8.0"
+  },
+  {
+   "id": "rRRJIK0hIxI-213",
+   "video": "rRRJIK0hIxI",
+   "start": 213,
+   "abschnitt": "Risiken kennen (#01)",
+   "text": "Seracs (Eislawinen)",
+   "notiz": "technik",
+   "ort": "technik.08f70aefc8.0"
+  },
+  {
+   "id": "rRRJIK0hIxI-238",
+   "video": "rRRJIK0hIxI",
+   "start": 238,
+   "abschnitt": "Risiken kennen (#01)",
+   "text": "Tauenden Permafrost zu",
+   "notiz": "technik",
+   "ort": "technik.08f70aefc8.0"
+  },
+  {
+   "id": "rRRJIK0hIxI-264",
+   "video": "rRRJIK0hIxI",
+   "start": 264,
+   "abschnitt": "Risiken kennen (#01)",
+   "text": "Wetter",
+   "notiz": "technik",
+   "ort": "technik.08f70aefc8.0"
+  },
+  {
+   "id": "rRRJIK0hIxI-288",
+   "video": "rRRJIK0hIxI",
+   "start": 288,
+   "abschnitt": "Risiken kennen (#01)",
+   "text": "Wetter",
+   "notiz": "technik",
+   "ort": "technik.08f70aefc8.0"
+  },
+  {
+   "id": "rRRJIK0hIxI-351",
+   "video": "rRRJIK0hIxI",
+   "start": 351,
+   "abschnitt": "Risiken kennen (#01)",
+   "text": "Gewitter",
+   "notiz": "technik",
+   "ort": "technik.08f70aefc8.0"
+  },
+  {
+   "id": "rRRJIK0hIxI-72",
+   "video": "rRRJIK0hIxI",
+   "start": 72,
+   "abschnitt": "Risiken kennen (#01)",
+   "text": "Ursache meist fehlende oder falsche Partnersicherung",
+   "notiz": "technik",
+   "ort": "technik.08f70aefc8.0"
+  },
+  {
+   "id": "z2bG2odDRVI-128",
+   "video": "z2bG2odDRVI",
+   "start": 128,
+   "abschnitt": "Sackstich und Sackstichschlinge",
+   "text": "Zentralpunkt am Abseilstand (Ring 8 bis 10 cm)",
+   "notiz": "knoten",
+   "ort": "knoten.21667fc0b5"
+  },
+  {
+   "id": "z2bG2odDRVI-160",
+   "video": "z2bG2odDRVI",
+   "start": 160,
+   "abschnitt": "Sackstich und Sackstichschlinge",
+   "text": "Bremsknoten am Gletscher",
+   "notiz": "knoten",
+   "ort": "knoten.21667fc0b5"
+  },
+  {
+   "id": "z2bG2odDRVI-229",
+   "video": "z2bG2odDRVI",
+   "start": 229,
+   "abschnitt": "Sackstich und Sackstichschlinge",
+   "text": "Zwei Abseilseile verbinden (Enden mindestens 30 cm)",
+   "notiz": "knoten",
+   "ort": "knoten.21667fc0b5"
+  },
+  {
+   "id": "z2bG2odDRVI-40",
+   "video": "z2bG2odDRVI",
+   "start": 40,
+   "abschnitt": "Sackstich und Sackstichschlinge",
+   "text": "Knüpfen",
+   "notiz": "knoten",
+   "ort": "knoten.21667fc0b5"
+  },
+  {
+   "id": "z2bG2odDRVI-84",
+   "video": "z2bG2odDRVI",
+   "start": 84,
+   "abschnitt": "Sackstich und Sackstichschlinge",
+   "text": "Sackstichschlinge",
+   "notiz": "knoten",
+   "ort": "knoten.21667fc0b5"
+  },
+  {
+   "id": "z8_A6QpuQIc-46",
+   "video": "z8_A6QpuQIc",
+   "start": 46,
+   "abschnitt": "Fels",
+   "text": "Felskopf und Felsblock",
+   "notiz": "anker",
+   "ort": "anker.ad346b7b53.0"
+  },
+  {
+   "id": "z8_A6QpuQIc-83",
+   "video": "z8_A6QpuQIc",
+   "start": 83,
+   "abschnitt": "Fels",
+   "text": "Sanduhr",
+   "notiz": "anker",
+   "ort": "anker.ad346b7b53.0"
+  },
+  {
+   "id": "zfmZOUFu-I0-107",
+   "video": "zfmZOUFu-I0",
+   "start": 107,
+   "abschnitt": "Spierenstich und doppelter Spierenstich",
+   "text": "Seilverkürzung abbinden am Grat",
+   "notiz": "knoten",
+   "ort": "knoten.ea56086a93"
+  },
+  {
+   "id": "zfmZOUFu-I0-149",
+   "video": "zfmZOUFu-I0",
+   "start": 149,
+   "abschnitt": "Spierenstich und doppelter Spierenstich",
+   "text": "Fixer Abseilstand",
+   "notiz": "knoten",
+   "ort": "knoten.ea56086a93"
+  },
+  {
+   "id": "zfmZOUFu-I0-44",
+   "video": "zfmZOUFu-I0",
+   "start": 44,
+   "abschnitt": "Spierenstich und doppelter Spierenstich",
+   "text": "Knüpfen",
+   "notiz": "knoten",
+   "ort": "knoten.ea56086a93"
+  }
+ ]
+}
