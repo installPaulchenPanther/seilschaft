@@ -28,12 +28,8 @@ YT = re.compile(r"\[([^\]]+)\]\(https://www\.youtube\.com/watch\?v=([A-Za-z0-9_-
 WIKI = re.compile(r"\[\[([^\]|]+)(?:\|([^\]]+))?\]\]")
 LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)]+)\)")
 
-# Persönliche Bezüge aus den Notizen neutral formulieren (das Repo ist öffentlich)
-ERSETZEN = [
-    ("So wie Sie es gelernt haben.", "Kursvariante."),
-    ("Die Variante mit zwei Mastwürfen entspricht dem, was Julian im Kurs gelernt hat.",
-     "Die Variante mit zwei Mastwürfen ist die Kursvariante."),
-]
+# Persönliche Bezüge stehen nicht mehr in den Notizen. Hier bei Bedarf (alt, neu) ergänzen.
+ERSETZEN = []
 
 
 def clip_id(video, sek):

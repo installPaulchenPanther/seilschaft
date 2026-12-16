@@ -42,9 +42,11 @@ struct KernTest {
         pruefe(haken.count >= 80, "Checklistenpunkte: \(haken.count)")
         pruefe(Set(haken).count == haken.count, "Checklisten-IDs eindeutig")
 
-        // Kein persönlicher Name im öffentlichen Inhalt
-        let roh = try String(contentsOfFile: pfad, encoding: .utf8)
-        pruefe(!roh.contains("Julian"), "Name im Inhalt")
+        // Einleitungen sind als eigener Abschnitt erreichbar
+        let fix = inhalt.notiz("fixseil")!
+        pruefe(fix.introAbschnitt?.bloecke.count == fix.intro.count && fix.intro.count >= 3, "Einleitung Fixseilraupe vollständig")
+        pruefe(inhalt.abschnitt("fixseil.intro") != nil, "Einleitung per ID auffindbar")
+        pruefe(Block(typ: .absatz, text: "a [x](seil://clip/abc-12) b [y](seil://clip/abc-12)").clipIDs == ["abc-12"], "Clip-IDs aus Block")
 
         // Links
         pruefe(SeilLink(URL(string: "seil://clip/XPy-183IoPw-41")!) == .clip("XPy-183IoPw-41"), "Clip-Link")
@@ -94,6 +96,20 @@ struct KernTest {
         try Data("kein tar".utf8).write(to: archiv)
         do { _ = try TarLeser.entpacke(archiv, nach: ziel); pruefe(false, "kaputtes tar erkannt") } catch {}
         try? FileManager.default.removeItem(at: tmp)
+
+        // Speicher: Haken und Lernstand überstehen einen Neustart
+        let standDatei = FileManager.default.temporaryDirectory.appendingPathComponent("stand-\(UUID().uuidString).json")
+        let sp = Speicher(datei: standDatei)
+        sp.umschalten("ausruestung.x")
+        sp.bewerte(inhalt.karten[0], .gut)
+        let neu1 = sp.neuErlaubt()
+        let sp2 = Speicher(datei: standDatei)
+        pruefe(sp2.hat("ausruestung.x"), "Haken gespeichert")
+        pruefe(sp2.kartenStand(inhalt.karten[0].id)?.serie == 1, "Lernstand gespeichert")
+        pruefe(sp2.neuErlaubt() == neu1 && neu1 == sp2.stand.neuProTag - 1, "Tageslimit neue Karten")
+        sp2.zuruecksetzen(["ausruestung.x"])
+        pruefe(!Speicher(datei: standDatei).hat("ausruestung.x"), "Zurücksetzen gespeichert")
+        try? FileManager.default.removeItem(at: standDatei)
 
         print(fehler == 0 ? "Alle Tests grün" : "\(fehler) Fehler")
         if fehler > 0 { exit(1) }

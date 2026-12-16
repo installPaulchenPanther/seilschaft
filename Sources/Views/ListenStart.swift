@@ -17,11 +17,11 @@ struct ListenStart: View {
         var l: [Liste] = []
         if let n = inhalt.notiz("ausruestung") {
             l.append(Liste(id: "ausruestung", titel: "Ausrüstung", untertitel: "Packliste Gletscher und Grat",
-                           abschnitte: n.gruppen.flatMap(\.abschnitte)))
+                           abschnitte: [n.introAbschnitt].compactMap { $0 } + n.gruppen.flatMap(\.abschnitte)))
         }
         if let n = inhalt.notiz("erstehilfe") {
             l.append(Liste(id: "erstehilfe", titel: "Erste-Hilfe-Set", untertitel: "Große und kleine Fassung",
-                           abschnitte: n.gruppen.flatMap(\.abschnitte)))
+                           abschnitte: [n.introAbschnitt].compactMap { $0 } + n.gruppen.flatMap(\.abschnitte)))
         }
         if let n = inhalt.notiz("technik"), let g = n.gruppen.first(where: { $0.titel.hasPrefix("Können") }) {
             l.append(Liste(id: "koennen", titel: "Können-Checkliste", untertitel: "Was sitzen muss, mit Clips",

@@ -13,6 +13,7 @@ struct Inhalt: Codable {
     /// Abschnitt mit seiner Notiz, z.B. für Sprünge aus Clips oder der Suche.
     func abschnitt(_ id: String) -> (Notiz, Abschnitt)? {
         for n in notizen {
+            if let i = n.introAbschnitt, i.id == id { return (n, i) }
             for g in n.gruppen {
                 if let a = g.abschnitte.first(where: { $0.id == id }) { return (n, a) }
             }
@@ -40,6 +41,13 @@ struct Notiz: Codable, Identifiable, Hashable {
     var kurz: String
     var intro: [Block]
     var gruppen: [Gruppe]
+
+    /// Einleitung der Notiz als eigener Abschnitt, damit sie in jeder Liste erreichbar ist.
+    var introAbschnitt: Abschnitt? {
+        guard !intro.isEmpty else { return nil }
+        return Abschnitt(id: id + ".intro", titel: "Worum es geht", ebene: 2, bloecke: intro,
+                         clips: intro.flatMap(\.clipIDs))
+    }
 
     /// Alle Checklistenpunkte der Notiz, die abgehakt werden können.
     var checkPunkte: [Punkt] {
@@ -78,6 +86,24 @@ struct Block: Codable, Hashable {
     var punkte: [Punkt]?
     var kopf: [String]?
     var zeilen: [[String]]?
+
+    /// Clip-Kennungen aus den Links im Block, in Reihenfolge, ohne Doppelte.
+    var clipIDs: [String] {
+        var teile: [String] = []
+        if let text { teile.append(text) }
+        teile += (punkte ?? []).map(\.text)
+        teile += (zeilen ?? []).flatMap { $0 }
+        var ids: [String] = []
+        let muster = try! NSRegularExpression(pattern: #"seil://clip/([A-Za-z0-9_-]+-\d+)"#)
+        for t in teile {
+            let ns = t as NSString
+            for m in muster.matches(in: t, range: NSRange(location: 0, length: ns.length)) {
+                let id = ns.substring(with: m.range(at: 1))
+                if !ids.contains(id) { ids.append(id) }
+            }
+        }
+        return ids
+    }
 
     var suchText: String {
         var teile: [String] = []

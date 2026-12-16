@@ -49,6 +49,9 @@ struct TechnikStart: View {
                 ForEach(["anker", "fixseil", "technik"], id: \.self) { id in
                     if let n = inhalt.notiz(id) {
                         Section {
+                            if let intro = n.introAbschnitt {
+                                NavigationLink(value: intro) { AbschnittZeile(abschnitt: intro) }
+                            }
                             ForEach(n.gruppen) { g in
                                 ForEach(g.abschnitte) { a in
                                     NavigationLink(value: a) { AbschnittZeile(abschnitt: a, gruppe: g.hatUnter ? g.titel : nil) }
@@ -103,7 +106,8 @@ struct SuchErgebnisse: View {
     var body: some View {
         let q = Klartext.normal(suche)
         let treffer: [(Notiz, Abschnitt)] = inhalt.notizen.flatMap { n in
-            n.gruppen.flatMap { $0.abschnitte }.filter { Klartext.normal($0.suchText).contains(q) }.map { (n, $0) }
+            ([n.introAbschnitt].compactMap { $0 } + n.gruppen.flatMap { $0.abschnitte })
+                .filter { Klartext.normal($0.suchText).contains(q) }.map { (n, $0) }
         }
         if treffer.isEmpty {
             ContentUnavailableView.search(text: suche)

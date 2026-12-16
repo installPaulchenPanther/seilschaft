@@ -49,12 +49,17 @@ enum TarLeser {
                 var rest = groesse
                 while rest > 0 {
                     let n = Int(min(rest, 1 << 20))
-                    guard let stueck = try fh.read(upToCount: n), stueck.count == n else {
+                    // Je Stück eigener Pool, sonst wächst der Speicher beim 850-MB-Paket bis zum Abbruch
+                    let ok = try autoreleasepool { () throws -> Bool in
+                        guard let stueck = try fh.read(upToCount: n), stueck.count == n else { return false }
+                        try out.write(contentsOf: stueck)
+                        return true
+                    }
+                    guard ok else {
                         try? out.close()
                         try? FileManager.default.removeItem(at: tmp)
                         throw Fehler.kaputt("Archiv endet mitten in \(voll)")
                     }
-                    try out.write(contentsOf: stueck)
                     rest -= Int64(n)
                     gelesen += Int64(n)
                     fortschritt?(min(1, Double(gelesen) / gesamt))

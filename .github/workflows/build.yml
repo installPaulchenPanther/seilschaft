@@ -27,7 +27,7 @@ jobs:
 
       - name: Logik-Tests (ohne Xcode-Projekt)
         run: |
-          xcrun --sdk macosx swiftc Sources/Core/*.swift Tests/KernTest.swift -o /tmp/kern
+          xcrun --sdk macosx swiftc -target "$(uname -m)-apple-macos14" Sources/Core/*.swift Sources/Services/Speicher.swift Tests/KernTest.swift -o /tmp/kern
           /tmp/kern Resources/inhalt.json
 
       - name: XcodeGen installieren

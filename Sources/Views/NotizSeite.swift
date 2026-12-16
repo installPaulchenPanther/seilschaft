@@ -21,7 +21,7 @@ struct NotizSeite: View {
             if suchText.isEmpty {
                 if !n.intro.isEmpty {
                     Section {
-                        BloeckeAnsicht(bloecke: Array(n.intro.prefix(1)))
+                        BloeckeAnsicht(bloecke: n.intro)
                             .listRowBackground(Theme.surface)
                     }
                 }
@@ -173,8 +173,6 @@ struct CheckZeile: View {
                 .padding(.top, 16)
                 .padding(.bottom, 8)
                 .frame(maxWidth: .infinity, alignment: .leading)
-                .contentShape(Rectangle())
-                .onTapGesture { withAnimation(Theme.feder) { speicher.umschalten(id) } }
         }
         .padding(.leading, -12)
     }
