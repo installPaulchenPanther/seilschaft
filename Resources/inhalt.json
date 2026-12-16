@@ -2202,7 +2202,7 @@
    "intro": [
     {
      "typ": "absatz",
-     "text": "Packliste für eine klassische Hochtour (Gletscher, Firn, kombinierter Grat). Grundlage: Playlist \"SicherAmBerg Hochtouren\" des Österreichischen Alpenvereins ([YouTube](https://youtube.com/playlist?list=PLVvDUrPM_IwXVZxnMnbKwlwUyhcfItsdO), 9 Videos, ausgewertet am 15.12.2026), vor allem #03 Ausrüstung und Material. Die Mengen beim Rettungsmaterial stammen aus #06 und #07. Punkte mit \"Ergänzung\" stehen nicht in den Videos. Techniken dazu: [Hochtouren Techniken](seil://notiz/technik). Übersicht: Bergsport."
+     "text": "Packliste für eine klassische Hochtour (Gletscher, Firn, kombinierter Grat). Grundlage: Playlist \"SicherAmBerg Hochtouren\" des Österreichischen Alpenvereins ([YouTube](https://youtube.com/playlist?list=PLVvDUrPM_IwXVZxnMnbKwlwUyhcfItsdO), 9 Videos, ausgewertet am 15.12.2026), vor allem #03 Ausrüstung und Material. Die Mengen beim Rettungsmaterial stammen aus #06 und #07. Punkte mit \"Ergänzung\" stehen nicht in den Videos. Produktempfehlungen (\"Empfehlung\") stammen aus einer Recherche vom 16.12.2026 in Tests von OutdoorGearLab, Bergzeit, testberichte.de, bergsteigen.com und Hinweisen des DAV. Ohne unabhängigen Test steht das dabei. Preise schwanken, deshalb keine. Techniken dazu: [Hochtouren Techniken](seil://notiz/technik). Übersicht: Bergsport."
     }
    ],
    "gruppen": [
@@ -2236,9 +2236,21 @@
            "ebene": 1
           },
           {
+           "text": "Empfehlung steigeisenfest: La Sportiva Nepal Cube GTX (Testsieger bei [Switchback Travel](https://switchbacktravel.com/best-mountaineering-boots)), Asolo Eiger XT GV Evo ([OutdoorGearLab](https://outdoorgearlab.com/topics/climbing/best-mountaineering-boot), Test von 2023)",
+           "ebene": 1
+          },
+          {
+           "text": "Empfehlung bedingt steigeisenfest: Mammut Kento Advanced High GTX, Lowa Cevedale Pro GTX (beide gut im Bergsteiger-Test 2025, [testberichte.de](https://www.testberichte.de/sportbekleidung/1861/wanderschuhe/testberichte/bergsteiger/2025-07-01.html)). Immer mit dem eigenen Steigeisen im Laden probieren.",
+           "ebene": 1
+          },
+          {
            "text": "**Steigeisen** aus Stahl, 10 oder 12 Zacken, mit Antistollplatte, auf den Schuh angepasst. Kombi-Bindung ist der Standard. Alu-Steigeisen nur für Schnee und Firn (Skihochtour). Vertikale Frontalzacken sind für Eisklettern gebaut und für klassische Hochtouren ungeeignet.",
            "ebene": 0,
            "id": "ausruestung.9b32bcd92f"
+          },
+          {
+           "text": "Empfehlung: Petzl Vasak Leverlock (Note 1,2, 872 g, gilt als bestes klassisches Hochtoureisen, [testberichte.de](https://www.testberichte.de/bergsport/2606/steigeisen-schuhketten-spikes-4.html)). Blue Ice Harfang (ISPO Award 2022, sehr leicht, im [Bergzeit-Test](https://www.bergzeit.de/magazin/blue-ice-steigeisen-harfang-test/) auch im Eis gut). Beim Harfang auf die Variante achten: die Alu-Version Tour nur für Firn, für Blankeis die Stahlvariante.",
+           "ebene": 1
           },
           {
            "text": "**Pickel**, 55 bis 65 cm, gerader oder leicht gebogener Schaft, Stahlhaue, ohne Handschlaufe. Für T-Anker und Pickelsicherung ist ein gerader Schaft ab 55 cm deutlich besser.",
@@ -2246,14 +2258,26 @@
            "id": "ausruestung.283605ff0c"
           },
           {
+           "text": "Empfehlung: Black Diamond Raven (gerader Schaft, klassischer Gletscherpickel, Best Buy), Petzl Summit Evo (Testsieger), Grivel Air Tech Evolution ([OutdoorGearLab](https://www.outdoorgearlab.com/topics/snow-sports/best-ice-axe))",
+           "ebene": 1
+          },
+          {
            "text": "**Helm**",
            "ebene": 0,
            "id": "ausruestung.90c17fe82f"
           },
           {
+           "text": "Empfehlung: Black Diamond Vision MIPS (Testsieger 2025), Petzl Meteor (leicht, gut belüftet, Preis-Leistung) ([OutdoorGearLab](https://www.outdoorgearlab.com/topics/climbing/best-climbing-helmet))",
+           "ebene": 1
+          },
+          {
            "text": "**Hüftgurt** ohne Polster, leicht, Beinschlaufen zum Öffnen (Anziehen mit Steigeisen)",
            "ebene": 0,
            "id": "ausruestung.555e122289"
+          },
+          {
+           "text": "Empfehlung: Petzl Altitude (mit Steigeisen an den Füßen anziehbar, [Bergzeit](https://www.bergzeit.de/expertentipps/petzl-altitude-hochtourengurt/5053087/)), Blue Ice Choucas Pro (ultraleicht, [bergsteigen.com](https://www.bergsteigen.com/produkte/test-blue-ice-choucas-pro-klettergurt/))",
+           "ebene": 1
           },
           {
            "text": "**Teleskopstöcke** für flaches und mäßig steiles Gelände",
@@ -2286,9 +2310,17 @@
            "id": "ausruestung.cb810ac933"
           },
           {
+           "text": "Empfehlung: Edelrid HMS Bulletproof Triple FG (Automatik, Stahleinlage gegen Abrieb, Top Pick bei [OutdoorGearLab](https://www.outdoorgearlab.com/topics/climbing/best-locking-carabiner))",
+           "ebene": 1
+          },
+          {
            "text": "1 Seilrollenklemme (für Spaltenbergung und Selbstrettung)",
            "ebene": 0,
            "id": "ausruestung.759c6316e8"
+          },
+          {
+           "text": "Empfehlung: Petzl Micro Traxion (85 g, sichere Sperre) oder Edelrid Spoc (60 g), beide vom [DAV](https://www.alpenverein.de/artikel/ausruestung-auf-hochtour_e20bb2a0-ccb0-4312-bfa7-8d1b2ccb9812) genannt. Achtung: Beim Nachsichern mit Sturz hat der DAV 2025 an der Spoc Seilschäden gemessen ([DAV](https://www.alpenverein.de/artikel/ruecklaufgesperrte-rollen-nachsichern_2888e959-4b41-4548-b479-79b9b7507bcd)). Für die Spaltenbergung kein Problem.",
+           "ebene": 1
           },
           {
            "text": "1 Tibloc oder ähnliche kleine Seilklemme",
@@ -2296,9 +2328,17 @@
            "id": "ausruestung.5ba6dcc435"
           },
           {
+           "text": "Empfehlung: Petzl Tibloc (Standard). Nur mit passendem Karabiner, kann Spuren am Mantel machen ([Petzl](https://www.petzl.com/DE/de/Sport/Aufstieg-mit-straffem-Seil-mit-einer-TIBLOC)).",
+           "ebene": 1
+          },
+          {
            "text": "2 Reepschnüre je 3 m, 5 bis 6 mm, am besten mit Kern aus Dyneema oder Aramid (Kevlar). Eine für die Selbstsicherung, eine als Trittschlinge.",
            "ebene": 0,
            "id": "ausruestung.304a0b75d2"
+          },
+          {
+           "text": "Empfehlung: Für den Prusik am Seil Polyamid 5 bis 6 mm (klemmt gutmütig, lässt sich knoten). Für T-Anker, Fädeln und Kanten Aramid, z.B. Edelrid Aramid Cord 6 mm (22 kN). Der DAV rät beim Neukauf zu hochfestem Kern. Mehr im Abschnitt \"Reepschnur mit oder ohne Aramid\" unten.",
+           "ebene": 1
           },
           {
            "text": "1 Kurzprusik, rund 1 m Reepschnur",
@@ -2316,9 +2356,17 @@
            "id": "ausruestung.23882c04c2"
           },
           {
+           "text": "Empfehlung: Polyamid statt Dyneema für Schlingen, die man knotet oder zur Selbstsicherung nutzt. Dyneema schmilzt schon bei etwa 130 °C und verliert mit Knoten stark an Festigkeit ([DAV](https://services.alpenverein.de/chameleon/public/024d1252-e1bc-7a86-81e4-b557080e5661/Panorama-4-2015-Sicherheitsforschung-Bandschlingen-Gebrauchsdauer_26105.pdf)).",
+           "ebene": 1
+          },
+          {
            "text": "3 bis 4 Verschlusskarabiner, davon mindestens einer HMS und einer oval (für die Tibloc-Technik)",
            "ebene": 0,
            "id": "ausruestung.6b16cfda06"
+          },
+          {
+           "text": "Empfehlung: Petzl Attache als HMS (Testsieger bei [OutdoorGearLab](https://www.outdoorgearlab.com/topics/climbing/best-locking-carabiner)). Für den ovalen Karabiner keinen Test gefunden.",
+           "ebene": 1
           },
           {
            "text": "2 baugleiche Schnappkarabiner (für den Gardaknoten) und 1 weiterer Schnapper",
@@ -2329,6 +2377,10 @@
            "text": "1 Eisschraube pro Person, rund 19 cm (17 bis 19 cm), Alu-Schaft spart Gewicht",
            "ebene": 0,
            "id": "ausruestung.976fbb54e8"
+          },
+          {
+           "text": "Empfehlung: Black Diamond Ultralight (leichter) oder Petzl Laser Speed Light, im [Bergzeit-Test](https://www.bergzeit.de/magazin/black-diamond-ultralight-eisschraube-test/) gleichwertig. Black Diamond Express aus Stahl dreht sich in nassem Eis leichter ein.",
+           "ebene": 1
           },
           {
            "text": "Ergänzung: Abalakov-Fädelhaken für Eissanduhren",
@@ -2359,6 +2411,10 @@
            "text": "Einfachseil rund 9 mm, 50 m, imprägniert. Reicht für 2er- und 3er-Seilschaften, große Gletscherseilschaften und Abseilstellen bis 25 m.",
            "ebene": 0,
            "id": "ausruestung.be57a821c7"
+          },
+          {
+           "text": "Empfehlung: Edelrid Swift Eco Dry 8,9 mm oder Beal Opera 8,5 mm, beide dreifach zertifiziert (Einfach-, Halb- und Zwillingsseil) und als Alpinseil empfohlen ([OutdoorGearLab](https://www.outdoorgearlab.com/topics/climbing/best-climbing-rope))",
+           "ebene": 1
           }
          ]
         }
@@ -2384,6 +2440,10 @@
            "text": "Leichter Rucksack, rund 30 l, liegt nah am Körper, mit Pickelhalter",
            "ebene": 0,
            "id": "ausruestung.e85518c7ed"
+          },
+          {
+           "text": "Empfehlung: Black Diamond Blitz 28 (Best Buy), Arc'teryx Alpha FL 30 (sehr leicht) ([OutdoorGearLab](https://outdoorgearlab.com/topics/climbing/best-mountaineering-backpack), Test von 2023)",
+           "ebene": 1
           }
          ]
         }
@@ -2436,6 +2496,10 @@
            "id": "ausruestung.31fc786b22"
           },
           {
+           "text": "Empfehlung: Black Diamond Spot 400 (Empfehlung bei [REI](https://www.rei.com/learn/expert-advice/best-headlamps.html), kein unabhängiger Test)",
+           "ebene": 1
+          },
+          {
            "text": "Papierkarte (\"da geht der Saft nie aus\") und Höhenmesser",
            "ebene": 0,
            "id": "ausruestung.54eb1cd4ea"
@@ -2469,6 +2533,10 @@
            "text": "Wasserdichte Hardshelljacke (Gore-Tex o.ä.), auch im Sommer",
            "ebene": 0,
            "id": "ausruestung.5272226ccd"
+          },
+          {
+           "text": "Empfehlung: Mammut Taiss HS (Best Buy), Arc'teryx Beta AR (beweglich), Norrøna Trollveggen GTX Pro Light (Testsieger) ([OutdoorGearLab](https://www.outdoorgearlab.com/topics/clothing-mens/best-hardshell-jacket))",
+           "ebene": 1
           },
           {
            "text": "Ergänzung: Hardshellhose, Isolationsjacke (Daune oder Kunstfaser), Funktionsunterwäsche, Fleece, Mütze, Buff",
@@ -2516,9 +2584,49 @@
            "id": "ausruestung.531d46d6b7"
           },
           {
+           "text": "Empfehlung: Julbo Explorer 2.0 Spectron 4 (rund 40 g, nur Händlerangaben). Kategorie 4 ist zum Autofahren nicht zugelassen.",
+           "ebene": 1
+          },
+          {
            "text": "Ergänzung: Proviant für einen langen Tag, Hüttenschlafsack, Ausweis, Alpenvereinsausweis, Bargeld für die Hütte",
            "ebene": 0,
            "id": "ausruestung.86892c9eb5"
+          }
+         ]
+        }
+       ],
+       "clips": []
+      }
+     ],
+     "hatUnter": false
+    },
+    {
+     "id": "ausruestung.99a93f2ef9",
+     "titel": "Reepschnur mit oder ohne Aramid",
+     "abschnitte": [
+      {
+       "id": "ausruestung.99a93f2ef9.0",
+       "titel": "Reepschnur mit oder ohne Aramid",
+       "ebene": 2,
+       "bloecke": [
+        {
+         "typ": "liste",
+         "punkte": [
+          {
+           "text": "**Aramid (Kevlar)**: sehr hohe Bruchkraft (Edelrid Aramid Cord 6 mm: 22 kN laut Hersteller), kantenfest, schmilzt nicht. Aber steif, schwer zu knoten, Knoten schwächen es im Mittel um 64 Prozent ([Edelrid](https://edelrid.com/fr-fr/knowledge/knowledge-base/strength-reduction-of-textile-materials-by-knots)). Zur Alterung widersprechen sich Studien, Händler raten zum Tausch nach 3 bis 5 Jahren.",
+           "ebene": 0
+          },
+          {
+           "text": "**Polyamid**: gutmütig beim Knoten, dehnt sich, günstig. 6 mm hält rund 7 kN (EN 564).",
+           "ebene": 0
+          },
+          {
+           "text": "**Wofür was**: Prusik und Klemmknoten am Seil eher Polyamid. T-Anker, Fädeln an Kanten, Abalakov und Material eher Aramid. Ob Aramid am dünnen Seil gut klemmt, hat kein Test belegt. Vor der Tour am eigenen Seil ausprobieren.",
+           "ebene": 0
+          },
+          {
+           "text": "Der [DAV](https://www.alpenverein.de/artikel/ausruestung-auf-hochtour_e20bb2a0-ccb0-4312-bfa7-8d1b2ccb9812) empfiehlt beim Neukauf Reepschnur mit hochfestem Kern, meist 6 mm.",
+           "ebene": 0
           }
          ]
         }
